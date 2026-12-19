@@ -51,6 +51,21 @@ Thật ra, phần mất thời gian nhất diễn ra từ mấy hôm trước. C
 
 Những cuộc trò chuyện riêng ấy chính là **根回し**. Khi nghe ai đó bảo “nhớ 根回し trước nhé”, bạn sẽ biết gửi lịch mời họp thôi thì vẫn còn thiếu một việc.
 
+### Có một kiểu tra từ rất khó. Mình còn chẳng biết phải gõ gì.
+
+Bạn định nhắn cho chị một câu rất đơn giản. “Em vẫn nhớ hôm đầu tiên chị bắt chuyện với em.”
+
+Bạn nhớ mang máng trong cách nói ấy có chữ **声**. Tra ra “giọng nói”. Đúng rồi, nhưng còn cái từ đi với nó là gì nhỉ?
+
+Đến đây, thử mở **Kết hợp từ** và tìm trong các câu ví dụ với **声**. Biết đâu bạn sẽ nhận ra ngay cái cụm đã ở đầu lưỡi mình suốt từ nãy.
+
+> **初めて声をかけてくれた日のこと、今でも覚えています。**<br>
+> Em vẫn nhớ hôm đầu tiên chị bắt chuyện với em.
+
+*À, 声をかける!*
+
+Có lúc mình biết một từ mà quên mất từ đi cùng nó. Có lúc mình chỉ nhớ cảm giác của ngày hôm ấy. Himalaya có cả [từ điển liên tưởng và những cách tra giúp bạn tìm lại lời mình muốn nói](#tim-loi). Mình sẽ cùng bạn viết tiếp tin nhắn này ở mục 05.
+
 ### Có những từ gợi nhớ cả một buổi sáng
 
 **Himalaya gợi ý bài báo dựa trên vốn từ và những điều bạn quan tâm.** Nếu hay đọc tin kinh tế, có thể một hôm bạn sẽ gặp lại **属人化** trong bài báo về những doanh nghiệp đang loay hoay bàn giao công việc khi nhiều nhân viên lâu năm cùng đến tuổi nghỉ hưu.
@@ -79,7 +94,7 @@ Nhưng cũng có hôm, chỉ một chữ **検** trong **車両点検** thôi c�
 
 *“Người Nhật đọc cả câu này nghe thế nào? Nếu đổi một từ thì ý có khác đi không?”* Bấm loa để **nghe phát âm**, mở các câu ví dụ để đối chiếu hoặc nhờ **AI giải thích** ngay chỗ bạn còn phân vân.
 
-Đó là cái thú của việc có cả một [thư viện từ điển đồ sộ](#nguon-du-lieu) trong tay. Từ nghĩa tiếng Việt, lời giải thích bằng tiếng Nhật, âm Hán Việt, cấu tạo chữ cho tới những cụm từ thường đi cùng nhau, bạn có thể chọn những bộ từ điển mình cần và mở từng phần theo điều mình muốn biết. Và khi quay lại câu chuyện đang đọc dở, bạn chợt nhận ra chữ trên nút tìm kiếm, chữ trên tờ giấy khám bệnh và chữ ở nhà máy hóa ra là một.
+Đó là cái thú của việc có cả một [thư viện từ điển đồ sộ](#nguon-du-lieu) trong tay. Từ nghĩa tiếng Việt, lời giải thích bằng tiếng Nhật, âm Hán Việt, cấu tạo chữ cho tới những cụm từ thường đi cùng nhau, bạn có thể chọn những bộ từ điển mình cần và mở từng phần theo điều mình muốn biết. Và khi quay lại câu chuyện đang đọc dở, bạn chợt nhận ra chữ trên nút tìm kiếm, chữ trên tờ giấy khám bệnh và chữ trong bản tin đường sắt hóa ra là một.
 
 **[Cài ứng dụng](#bat-dau)　·　[Thử tra từ đầu tiên](#tra-tu)　·　[Đọc ngay đoạn văn ở nhà máy](#reader)　·　[Xem mục lục](#muc-luc)**
 
@@ -350,6 +365,90 @@ Có lẽ bạn cũng từng bỏ qua một câu ví dụ vì trong câu ấy cò
 
 ## 05 · Khi một bản dịch chưa đủ
 
+<a name="tim-loi"></a>
+
+### Viết tiếp tin nhắn còn dở
+
+Bạn đã viết được câu đầu tiên. Giờ bạn muốn kể cho chị nghe một điều mà hồi ấy chị chưa biết.
+
+*“Hôm mới vào công ty, cứ gần đến giờ ăn trưa là em lại lo.”*
+
+Lo chuyện gì ư? Công việc buổi sáng có anh ngồi cạnh chỉ cho từng chút. Đến trưa, mọi người tự kéo ghế đứng dậy, gọi nhau đi ăn. Chỉ có mình bạn ngồi nhìn đồng hồ, vờ như vẫn còn dở việc.
+
+**“Cô đơn” thì hơi quá. “Lo lắng” nghe cũng chưa hẳn đúng.**
+
+#### Khi chỉ nhớ một cảm giác, thử tra một từ gần với nó
+
+Bắt đầu bằng **寂しい**（さびしい）, một chữ bạn đã biết. Nếu đã cài **日本語大シソーラス**, hãy tìm dòng **Liên tưởng từ「寂しい」** trong kết quả tra. Đọc lướt tên từng nhóm rồi dừng lại ở nhóm gần với cảm giác bạn đang tìm. Gặp chữ trông quen mà chưa nhớ cách đọc, thử bấm **Hiện cách đọc** nếu có.
+
+Hãy thử đặt mình vào hai buổi trưa khác nhau.
+
+> **一人で食べるのは、ちょっと寂しい。**<br>
+> Ăn một mình cũng hơi buồn.
+>
+> **入社したばかりで、知っている人が一人もいなくて、心細かった。**<br>
+> Hồi mới vào công ty, chẳng quen một ai, em thấy bơ vơ lắm.
+
+Có lẽ điều bạn nhớ nhất hôm ấy là cảm giác chẳng biết bám víu vào ai giữa một căn phòng đông người. Nếu vậy, thử tra tiếp **心細い**（こころぼそい）.
+
+Đấy là cái hay của từ điển liên tưởng. Bạn có thể bắt đầu bằng chữ mình biết, dù chính bạn cũng biết chữ ấy chưa thật đúng ý.
+
+*Các câu trong mục này là ví dụ để bạn thử tra. Từng bộ từ điển có cách nhóm từ riêng. Nếu chưa gặp từ in đậm trong danh sách gợi ý, bạn có thể gõ thẳng từ ấy để đọc tiếp.*
+
+#### Khi nhớ cách nói “chị tốt bụng”, nhưng muốn viết “lòng tốt của chị”
+
+Bạn thuộc **優しい**（やさしい）từ những bài tiếng Nhật đầu tiên. Thế rồi đến lúc viết “Em vẫn nhớ lòng tốt của chị”, bạn lại phải dừng ở chữ “lòng”.
+
+Tra **優しい**, mở **Gốc từ · Chia từ · Từ liên quan**, kéo đến **TỪ LIÊN QUAN**. Đọc thử ba dòng này thành tiếng.
+
+- **優しい人**（やさしいひと）· một người dịu dàng, tốt bụng.
+- **優しく声をかけてくれた**（やさしくこえをかけてくれた）· chị đã dịu dàng bắt chuyện với em.
+- **あの時の優しさ**（あのときのやさしさ）· lòng tốt của chị khi ấy.
+
+Chỉ cần gặp lại **優しさ** trong danh sách, bạn đã có thể viết nốt câu của mình. Chạm vào từ được gợi ý để tra tiếp nếu bạn muốn xem thêm cách dùng.
+
+#### Khi nhớ cả hai từ mà vẫn chưa chọn được từ nào
+
+Bạn viết **安心しました**, rồi nhớ ra mình từng nghe người Nhật nói **ほっとしました**. Cả hai đều có thể dịch là “em thấy yên tâm”. Chọn câu nào đây?
+
+Mở **Đồng nghĩa · 類語** để tìm thêm cách diễn đạt. Sau đó, nếu có mục **Phân biệt cách dùng · 類語例解**, hãy xem người ta đặt mỗi từ vào tình huống nào.
+
+> **知っている人がいると、安心します。**<br>
+> Có người quen ở đấy thì em thấy yên tâm.
+>
+> **「一緒に食べない？」って声をかけてもらって、ほっとしました。**<br>
+> Nghe chị rủ “Đi ăn cùng chị không?”, em thở phào.
+
+Cả hai cách nói đều có thể dùng trong câu chuyện này. Nhưng nếu muốn chị hình dung đúng cái khoảnh khắc bạn thôi nhìn đồng hồ, **ほっとしました** diễn tả thật khéo cảm giác nhẹ cả người ấy.
+
+#### Khi biết từng chữ, chỉ thiếu từ đi cùng
+
+Bạn đã tìm lại được **声をかける** ở đầu bài. Giờ thử dịch câu *“Nghe chị nói thế, em cũng bớt căng thẳng”*. Bạn biết căng thẳng là **緊張**（きんちょう）. Còn “bớt” thì nói thế nào?
+
+Tra **緊張**, mở **Kết hợp từ** (Collocations) và để ý cả trợ từ đứng giữa danh từ và động từ. Thử đọc hai cụm sau trong câu.
+
+> **緊張がほぐれました。**<br>
+> Em đã bớt căng thẳng.
+>
+> **先輩が冗談を言って、私の緊張をほぐしてくれました。**<br>
+> Chị nói đùa một câu giúp em bớt căng thẳng.
+
+Một lần là **緊張がほぐれる**, một lần là **緊張をほぐす**. Lưu cả cụm vào [sổ tay](#so-tay) nhé. Lần tới khi kể chuyện, có khi chính chữ **が** hay **を** mới là chỗ khiến bạn ngập ngừng.
+
+#### Khi chỉ nhớ được từ có nghĩa ngược lại
+
+Bạn nhớ hôm về nước, chị nhắn một câu xin lỗi vì không ra ga tiễn bạn được. Khổ nỗi, cứ nghĩ đến nhà ga là trong đầu lại hiện ra **迎える**（むかえる）, “đón”. Đón thì nhớ rất rõ. Tiễn là gì ấy nhỉ?
+
+Thử tra **迎える** rồi mở **Trái nghĩa · 対義語**. Từ đi đôi với **迎える** trong cảnh đón và tiễn người ở sân ga là **見送る**（みおくる）. Đọc hai câu cạnh nhau, bạn sẽ thấy lần này hai chữ ấy dễ nhớ hơn hẳn.
+
+> **日本に来た日、駅まで迎えに来てくれたのは先輩でした。**<br>
+> Ngày em đến Nhật, người ra ga đón em là chị.
+>
+> **あの日、駅まで見送りに行けなくてごめんね。**<br>
+> Hôm ấy chị không ra ga tiễn em được, chị xin lỗi nhé.
+
+Hồi ấy, đọc tin nhắn của chị, bạn chỉ kịp trả lời **大丈夫です**. Bây giờ thì bạn đã có cả một lá thư để viết cho chị.
+
 ### Từ “kiểm tra” trong tiếng Nhật nói thế nào?
 
 > **工場では、作業を始める前に機械を点検します。**<br>
@@ -388,7 +487,7 @@ Thử tìm **折衝を重ねる** trong các câu ví dụ. Chữ **重ねる** 
 
 ### Học cả cụm để biết mình sẽ nói gì tiếp theo
 
-**Tra 責任.** Bạn đã biết nghĩa là “trách nhiệm”. Khi cần viết thư công việc, câu hỏi thường là nên dùng động từ nào.
+Một đơn hàng bị giao chậm. Bạn định viết trong thư rằng mình sẽ chịu trách nhiệm. Tra **責任** thì đúng là “trách nhiệm” rồi, nhưng nếu chọn nhầm động từ, câu “tôi xin chịu trách nhiệm” có thể thành “tôi sẽ truy cứu trách nhiệm”. Hãy thử tìm trong **Kết hợp từ** rồi đối chiếu với những cụm dưới đây.
 
 | Collocation | Ý nghĩa |
 |---|---|
@@ -406,6 +505,8 @@ Thử tìm **折衝を重ねる** trong các câu ví dụ. Chữ **重ねる** 
 |---|---|
 | Nghĩa nhanh, cách đọc, âm Hán Việt | Nhật – Việt, dữ liệu học tập và mục Hán tự |
 | Từ có dùng tự nhiên trong câu này? | Kết hợp từ, ví dụ của 研究社, 用例.jp hoặc Tatoeba |
+| Chỉ nhớ một từ gần với ý mình muốn nói | Liên tưởng từ trong 日本語大シソーラス, [thử với 寂しい](#tim-loi) |
+| Nhớ tính từ nhưng cần danh từ hoặc trạng từ | Gốc từ · Chia từ · Từ liên quan |
 | Hai từ gần nghĩa khác nhau ở đâu? | Đồng nghĩa, trái nghĩa, phân biệt cách dùng và định nghĩa Nhật – Nhật |
 | Một chữ có những nghĩa nào? | Hồ sơ Kanji, Kodansha và các nguồn Hán Việt có dữ liệu |
 | Từ dùng trong tin tức thế nào? | **Tìm bài báo**, ví dụ báo Nhật và liên kết tới bài gốc |
@@ -1474,7 +1575,7 @@ Gói dữ liệu đang dùng …
 
 Bạn còn nhớ chị đồng nghiệp hay rủ mình đi ăn trưa không?
 
-Giả sử tối nay, trong lúc xem lại ảnh cũ, bạn tìm thấy tấm hình hai chị em ngồi ăn ở quán quen. Bạn mở điện thoại, tìm tên chị và gõ.
+Tối nay, trong lúc xem lại ảnh cũ, bạn tìm thấy tấm hình hai chị em ngồi ăn ở quán quen. Bạn đính kèm tấm hình ấy vào tin nhắn mình đã viết ở [mục 05](#tim-loi). Trước khi bấm gửi, bạn thêm hai câu.
 
 > **あの頃、いつもお昼に誘ってくれて、ありがとうございました。**<br>
 > **実は、あの頃のお昼休みが、一日の中でいちばん楽しみな時間でした。**
