@@ -550,16 +550,16 @@ Các mục từ điển có thể gồm Kodansha, Thiều Chửu, Trần Văn Ch
 
 <a name="so-sanh"></a>
 
-## 09 · Tìm chữ qua cấu tạo, so sánh và luyện nét
+## 09 · Tìm Kanji theo thành phần, xem thứ tự nét và so sánh chữ
 
 Có lần bạn biết mình đã gặp chữ này, thậm chí còn nhớ nó đứng ở đâu trên một tấm biển, nhưng ngồi trước ô tìm kiếm thì chẳng biết gõ gì. Hãy bắt đầu bằng phần bạn còn vẽ được trong đầu. Với **清**, chỉ cần nhớ ba chấm nước ở bên trái và một phần trông giống **青** là đã có thể thử tìm.
 
 ### Tìm chữ khi chỉ nhớ một phần
 
-Nhìn **清** thì nhận ra ngay, vậy mà cầm bút viết đến nửa bên phải lại phân vân nét nào trước. Hãy viết thử ra giấy, rồi xem lại đúng chỗ mình khựng tay.
+Bạn nhớ chữ vừa thấy có **青** bên phải. Nhưng bên trái là ba chấm nước như **清**, mặt trời như **晴**, hay bộ tâm như **情**? Chỉ cần nhớ phần **青** là bạn đã có thể bắt đầu tìm.
 
 1. Từ hồ sơ 清, mở **Cấu tạo**. Xem chữ mẫu, số nét và các thành phần nếu có.
-2. Chọn **Viết từng nét** để xem lại thứ tự viết. Với chữ thiếu dữ liệu nét, ứng dụng dùng chữ tĩnh.
+2. Nếu muốn xem từng nét của **清** hiện ra theo thứ tự, bấm **▷ Viết từng nét** để phát hình minh họa. Chữ chưa có dữ liệu thứ tự nét chỉ hiện hình tĩnh.
 3. Ở **Tìm theo thành phần**, chọn 青. Thêm 氵 để thu hẹp danh sách. Chạm lần nữa để bỏ một điều kiện, hoặc **Xóa chọn** để làm lại.
 4. Bật **Tính cả biến thể** nếu muốn tìm cả 水 và 氵, 心 và 忄, 手 và 扌. Nếu quá nhiều kết quả, tắt tùy chọn này rồi thử lại.
 5. Chạm một chữ trong danh sách để chuyển sang cấu tạo của chữ đó. Dùng **Tra cứu đầy đủ** khi cần đọc mục từ.
@@ -596,7 +596,7 @@ Mở **So sánh** từ hồ sơ hoặc **Cấu tạo**. Chọn một nhóm gợi
 > 今週末の予定はまだ未定です。
 > Kế hoạch cuối tuần này vẫn chưa chốt.
 
-Đặt **末** và **未** cạnh nhau. Trong **週末**, nét ngang trên của **末** dài hơn. Trong **未定**, nét ngang dưới của **未** dài hơn. Che hai chữ lại, đọc câu tiếng Việt rồi thử tự viết. Khi đã có một câu của riêng mình, bạn có thể nhớ lại nó ngay cả khi không có bảng so sánh bên cạnh.
+Đặt **末** và **未** cạnh nhau. Trong **週末**, nét ngang trên của **末** dài hơn. Trong **未定**, nét ngang dưới của **未** dài hơn. Thử đọc **週末の予定はまだ未定です** (Kế hoạch cuối tuần vẫn chưa xác định). Bạn có nhận ra cả hai chữ trong cùng một câu không?
 
 **So sánh ba chữ, năm chữ hoặc tám chữ cùng thành phần**
 
@@ -620,7 +620,7 @@ Mở **So sánh** từ hồ sơ hoặc **Cấu tạo**. Chọn một nhóm gợi
 
 **Bài tập thử.** Che phần nghĩa bằng tay. Tìm chữ chỉ trời quang trong **清・晴・情**. Đáp án là **晴**, có 日. Liên hệ 氵 với 清 trong 清潔 và 忄 với 情 trong 感情. Đây là mẹo nhớ hình dạng của nhóm này. Với **未・末**, hãy nhìn độ dài hai nét ngang trên cùng thay vì tìm một bộ khác biệt.
 
-**Đổi từ nhận diện sang sử dụng.** Tìm chữ cần điền trong **来週の予定はまだ○定です**. Đáp án là 未 trong 未定, nghĩa là chưa xác định. Đến cuối tuần, thử viết lại **週末** và chỉ ra nét giúp bạn chọn 末.
+**Đổi từ nhận diện sang sử dụng.** Tìm chữ cần điền trong **来週の予定はまだ○定です**. Đáp án là 未 trong 未定, nghĩa là chưa xác định. Nhìn lại **週末** và chỉ ra nét giúp bạn nhận ra 末.
 
 **Thử chọn chữ còn thiếu trong một từ ghép**
 
@@ -1373,7 +1373,7 @@ Tự hỏi điều gì cần làm **trước khi bắt đầu** và điều gì 
 
 1. Vào **Lịch sử → Kanji**, tìm một chữ thường nhầm. Nếu chưa có, tra một từ chứa chữ đó và mở hồ sơ từ nền trống của thẻ.
 2. Chọn **So sánh → Nhập chữ**, nhập **未末**. Quan sát vị trí nét ngang dài rồi đọc 未定 và 週末.
-3. Bấm **Luyện phân biệt**. Nếu vẫn nhầm, quay lại Cấu tạo, xem nét rồi viết hai chữ cạnh nhau.
+3. Bấm **Luyện phân biệt**. Nếu vẫn nhầm, mở lại **So sánh** và tìm nét ngang dài hơn ở mỗi chữ.
 4. Mở lần lượt hai hồ sơ và lưu vào một sổ, ví dụ **Dễ nhầm**. Chọn hai vòng nhỏ trong sổ, tạo bài **Điền Kanji còn thiếu** nếu có từ ghép phù hợp.
 5. Sau vài ngày, làm lại từ một câu mới. Tiêu chí hoàn thành là chọn được chữ trong từ ghép, không cần nhìn hai hình bên cạnh nhau.
 
