@@ -1,47 +1,41 @@
 <a name="dau-trang"></a>
 
-# Himalaya · Để một ngày, bạn nói được điều mình từng phải tra
+# Himalaya · Từ những chữ bạn tra đến những câu chuyện bạn nhớ
 
 *Hướng dẫn sử dụng trên Android · Android 11 trở lên · Giao diện tiếng Việt*
 
 ![Một chuyến tàu băng qua những nếp gấp của cuốn sách mở dưới dãy Himalaya](docs/guide/himalaya-v64.jpg)
 
-**Có những câu tiếng Nhật mình đọc thì hiểu hết. Vậy mà đến lượt mình nói, chỉ một chữ thôi cũng khiến mình ngập ngừng.**
+> **形骸化**（けいがいか）<br>
+> Hình thức hóa.
 
-Bạn thử đọc câu này nhé.
+Đọc đến đây, mình lại muốn có thêm một cuốn từ điển nữa. Để tra tiếng Việt.
 
-> **工場では、作業を始める前に機械を点検します。**<br>
-> Ở nhà máy, trước khi bắt đầu công việc, người ta sẽ kiểm tra máy móc.
+Giả sử bạn đang đọc một bài báo và gặp câu **安全点検が形骸化していた。** Dịch ra là “Việc kiểm tra an toàn đã bị hình thức hóa”. Vậy rốt cuộc, ở nhà máy ấy người ta có kiểm tra an toàn hay không?
 
-Bây giờ, bạn thử che dòng tiếng Nhật đi và nói lại xem. Đến hai chữ “kiểm tra”, bạn sẽ chọn **点検** hay **確認**?
+Bạn thử hình dung thế này nhé.
 
-### Hiểu bản dịch rồi, có khi mình vẫn chưa hiểu từ
+Ngày trước, cứ đầu ca là có người đi một vòng quanh xưởng, xem dây điện có bị sờn, ốc vít có bị lỏng. Kiểm tra xong, người ấy ký tên vào phiếu. Dần dà, ai cũng bận. Có hôm chưa kịp đi xem máy, người ta đã ký. Rồi việc ấy thành lệ.
 
-Nếu tra cả hai từ và đều thấy nghĩa “kiểm tra”, hẳn bạn sẽ muốn hỏi thêm “Thế lúc nào thì dùng từ nào?”. **Himalaya giải nghĩa từ cho bạn**, để lần sau, khi cần kể lại với đồng nghiệp mình vừa kiểm tra những gì, bạn biết mình muốn dùng chữ nào.
+**Tờ phiếu ngày nào cũng đủ chữ ký. Chỉ có chiếc máy là chẳng còn ai đến xem.**
 
-> **機械を点検しました。**<br>
-> Tôi đã kiểm tra máy.
->
-> **機械の電源が切れていることを確認しました。**<br>
-> Tôi đã xác nhận rằng máy đã tắt nguồn.
+Đó là **形骸化**. Thủ tục vẫn còn nguyên, còn cái việc mà người ta đặt ra thủ tục ấy để làm thì đã mất đi.
 
-Một người thợ xem dây có bị sờn, ốc có bị lỏng, máy có chỗ nào bất thường. Việc anh xem xét tình trạng của máy là **点検**. Trước khi rời đi, anh nhìn lại để chắc chắn nguồn điện đã tắt. Điều anh vừa làm là **確認**.
+Đấy là lý do Himalaya dành nhiều chỗ cho việc **giải nghĩa từ**. Có khi bạn hiểu từng chữ trong bản dịch mà vẫn chưa hiểu người viết đang muốn nói gì. Một lời giải thích đúng chỗ có thể giúp bạn hình dung được cả câu chuyện. Lần sau, nếu đọc thấy người ta nói một cuộc họp hay một quy định đã **形骸化**, có lẽ bạn sẽ nhớ ngay đến tờ phiếu ấy.
 
-Trong tiếng Việt, cả hai lần anh đều có thể nói gọn “Tôi kiểm tra rồi”. Nhưng bây giờ, có lẽ bạn đã hình dung được **người thợ đã làm gì** ở mỗi câu.
-
-### Có những từ gợi nhớ cả một buổi sáng
+### Rồi một hôm, bạn gặp lại một phần của câu ấy ở sân ga
 
 **Himalaya gợi ý bài báo dựa trên vốn từ của bạn và những điều bạn quan tâm.** Có hôm, lý do bạn muốn đọc hết một bản tin tiếng Nhật rất đơn giản. Bạn muốn biết vì sao sáng nay cả đoàn tàu của mình phải dừng lại lâu đến thế.
 
-Rồi giữa bản tin, bạn bắt gặp **車両点検**. Vẫn là hai chữ **点検** vừa gặp ở nhà máy. Lần này, thứ cần kiểm tra là những toa tàu.
+Rồi giữa bản tin, bạn bắt gặp **車両点検**. Vẫn là **点検** trong **安全点検**, nghĩa là “kiểm tra”. Lần này, thứ cần kiểm tra là những toa tàu.
 
 Điều mình thích ở việc học tiếng Nhật qua tin thời sự là nhiều tháng sau, có khi bạn đã quên tiêu đề bài báo ấy, nhưng vẫn nhớ buổi sáng đứng ở sân ga, tay gõ vội lời nhắn xin đến muộn. Và lạ lắm, bạn nhớ luôn cả **点検**.
 
-### “Từ này mình tra mấy lần rồi nhỉ?”
+### “Giá mà có ai nhớ giúp mình những từ mình hay quên”
 
 Có lẽ bạn cũng từng vừa mở từ điển ra đã muốn đóng lại ngay. *Ôi, từ này mình biết mà!*
 
-Himalaya có thể trả lời câu hỏi ấy cho bạn. Mở [hồ sơ của một từ](#diem), bạn sẽ thấy mình tra nó lần đầu từ bao giờ, đã gặp nó trong những câu nào, làm đúng mấy lần, sai mấy lần. Có khi bạn cứ ngỡ mình học mãi chẳng vào. Nhìn lại mới thấy hồi tháng trước lần nào cũng phải tra, còn mấy lần gần đây bạn đã tự trả lời đúng rồi.
+Bạn nhớ rõ mình đã tra từ này. Nhưng lần đầu là bao giờ? Đã bao nhiêu lần bạn nhầm nó với một từ khác? Mở [hồ sơ của một từ](#diem), bạn sẽ thấy mình tra nó lần đầu từ bao giờ, đã gặp nó trong những câu nào, làm đúng mấy lần, sai mấy lần. Có khi bạn cứ ngỡ mình học mãi chẳng vào. Nhìn lại mới thấy hồi tháng trước lần nào cũng phải tra, còn mấy lần gần đây bạn đã tự trả lời đúng rồi.
 
 **Từ lịch sử tra cứu và kết quả luyện tập, Himalaya thống kê quá trình học, ước tính độ thành thạo của bạn với từng từ và gợi ý bài ôn phù hợp.** Những từ bạn hay quên được ưu tiên hơn. Từ vừa ôn ít có khả năng bị hỏi lại ngay. Nếu chỉ có năm phút trước khi tàu đến, bạn có thể dành cả năm phút ấy cho những từ đáng ôn nhất hôm nay.
 
@@ -283,6 +277,8 @@ Khi mới mở một từ có nhiều kết quả, bạn có thể chỉ đọc 
 
 ### Từ một câu dài về dạng từ điển
 
+Bạn nhận ra chữ 届 trên tin nhắn giao hàng, nhưng cả đoạn **届かなかったので** dính liền vào nhau. Nếu phải biết sẵn chỗ nào để ngắt, đuôi nào để bỏ thì mới tra được, hẳn bạn đã đọc gần xong câu rồi. Cứ đưa cả câu vào Himalaya.
+
 Thử dán **部品が届かなかったので、作業を延期しました。** Mở **Phân tích câu** hoặc **Gốc từ · Chia từ · Từ liên quan**, tùy kết quả.
 
 - Tìm 届かなかった rồi đối chiếu với 届く. Dạng này diễn tả việc hàng **đã không tới**.
@@ -325,6 +321,25 @@ Có lẽ bạn cũng từng bỏ qua một câu ví dụ vì trong câu ấy cò
 <a name="nguon-du-lieu"></a>
 
 ## 05 · Khi một bản dịch chưa đủ
+
+### Từ “kiểm tra” trong tiếng Nhật nói thế nào?
+
+> **工場では、作業を始める前に機械を点検します。**<br>
+> Ở nhà máy, trước khi bắt đầu công việc, người ta sẽ kiểm tra máy móc.
+
+Bây giờ, bạn thử che dòng tiếng Nhật đi và nói lại xem. Đến hai chữ “kiểm tra”, bạn sẽ chọn **点検** hay **確認**?
+
+Nếu tra cả hai từ và đều thấy nghĩa “kiểm tra”, hẳn bạn sẽ muốn hỏi thêm “Thế lúc nào thì dùng từ nào?” **Himalaya giải nghĩa từ cho bạn**, để lần sau, khi cần kể lại với đồng nghiệp mình vừa kiểm tra những gì, bạn biết mình muốn dùng chữ nào.
+
+> **機械を点検しました。**<br>
+> Tôi đã kiểm tra máy.
+>
+> **機械の電源が切れていることを確認しました。**<br>
+> Tôi đã xác nhận rằng máy đã tắt nguồn.
+
+Một người thợ xem dây có bị sờn, ốc có bị lỏng, máy có chỗ nào bất thường. Việc anh xem xét tình trạng của máy là **点検**. Trước khi rời đi, anh nhìn lại để chắc chắn nguồn điện đã tắt. Điều anh vừa làm là **確認**.
+
+Trong tiếng Việt, cả hai lần anh đều có thể nói gọn “Tôi kiểm tra rồi”. Nhưng bây giờ, có lẽ bạn đã hình dung được **người thợ đã làm gì** ở mỗi câu.
 
 ### Bạn có thể hỏi tiếp đến khi hiểu
 
@@ -378,6 +393,8 @@ Thử tìm **折衝を重ねる** trong các câu ví dụ. Chữ **重ねる** 
 
 ### Yourei có sẵn khi mất mạng không?
 
+Tàu vừa vào hầm. Bạn đang muốn xem người Nhật dùng **延期** với những động từ nào, còn trang web thì cứ quay mãi. Nếu hay học trên đường đi, bạn có thể mang theo cả kho câu ví dụ trong điện thoại.
+
 Gói **Himalaya-Yourei-v57.zip** cung cấp dữ liệu **用例.jp · Yourei** cho thẻ tra cứu. Ngân hàng câu hỏi trong gói cơ bản cũng có câu từ Yourei để luyện điền từ. Hai nguồn phục vụ hai việc khác nhau. Bạn có thể gặp câu Yourei trong bài tập dù chưa cài thẻ tra cứu riêng. Mở liên kết về trang gốc vẫn cần mạng.
 
 Muốn mở rộng vốn từ quanh một ý, thử tra lần lượt các mục sau và tự viết một câu cho mỗi mục.
@@ -396,7 +413,7 @@ Muốn mở rộng vốn từ quanh một ý, thử tra lần lượt các mục
 
 ## 06 · Chạm để đọc, nhấn giữ để tra tiếp
 
-### Khi ngón tay chạm vào một chữ
+### Khi chỉ thiếu cách đọc để hiểu cả câu
 
 Bạn đang đọc trôi chảy thì vướng một chữ. Nếu bạn nhận ra từ đó ngay khi nghe cách đọc, chỉ cần chạm một lần rồi đọc tiếp. Nếu đã đọc thành tiếng mà câu vẫn chưa rõ, hãy nhấn giữ và chọn đúng phần cần tra. Hai thao tác này giúp bạn tự quyết định mình muốn dừng lại bao lâu.
 
@@ -463,6 +480,8 @@ Nếu Android chỉ hiện vài ứng dụng, mở danh sách chia sẻ đầy �
 Bạn vừa tra **点検**. Thử mở chữ **検** rồi tìm **検査** và **車検** trong danh sách từ ghép. Có thể bạn đã gặp **車検** trên giấy tờ xe từ lâu. Lúc ấy, chữ từng trông rất khó nhớ bỗng có một chỗ quen thuộc để bạn tìm về.
 
 ### Mình đang lưu một từ hay một chữ?
+
+Bạn muốn ôn cách nói “ra khỏi nhà”, nhưng đến lúc mở sổ lại chỉ thấy một chữ **出** với rất nhiều cách đọc. Ngay từ lúc lưu, hãy nhìn lại phần đang được chọn.
 
 Khi tra **学校**, bạn có thể học ba mục riêng là cả từ **学校**, chữ **学** và chữ **校**. Hãy chọn đúng phần của thẻ.
 
@@ -537,6 +556,8 @@ Có lần bạn biết mình đã gặp chữ này, thậm chí còn nhớ nó �
 
 ### Tìm chữ khi chỉ nhớ một phần
 
+Nhìn **清** thì nhận ra ngay, vậy mà cầm bút viết đến nửa bên phải lại phân vân nét nào trước. Hãy viết thử ra giấy, rồi xem lại đúng chỗ mình khựng tay.
+
 1. Từ hồ sơ 清, mở **Cấu tạo**. Xem chữ mẫu, số nét và các thành phần nếu có.
 2. Chọn **Viết từng nét** để xem lại thứ tự viết. Với chữ thiếu dữ liệu nét, ứng dụng dùng chữ tĩnh.
 3. Ở **Tìm theo thành phần**, chọn 青. Thêm 氵 để thu hẹp danh sách. Chạm lần nữa để bỏ một điều kiện, hoặc **Xóa chọn** để làm lại.
@@ -565,6 +586,8 @@ Có lần bạn biết mình đã gặp chữ này, thậm chí còn nhớ nó �
 </p>
 
 ### So sánh tối đa tám chữ
+
+Mở **未** lên thì thấy rất rõ nó khác **末**. Chuyển qua xem **末** một lúc, bạn lại quên mất nét ngang bên kia dài đến đâu. Lúc này chỉ cần cho hai chữ đứng cạnh nhau.
 
 Mở **So sánh** từ hồ sơ hoặc **Cấu tạo**. Chọn một nhóm gợi ý hoặc dùng **Nhập chữ**. Chạm từng chữ để thêm hoặc bỏ, xem các nét chung rồi đọc phần **Ghi nhớ**. Chọn **Luyện phân biệt** khi đã biết cần nhìn vào đâu.
 
@@ -613,7 +636,9 @@ Mở **So sánh** từ hồ sơ hoặc **Cấu tạo**. Chọn một nhóm gợi
 
 ### Đọc lại câu chuyện ở nhà máy
 
-Đến đây, mời bạn quay lại câu đầu tiên của cuốn hướng dẫn. Lần này có thêm hai câu phía sau. Hãy thử đọc một lượt và để ý xem tác giả dùng **点検** ở đâu, **確認** ở đâu.
+Tra xong từ cuối cùng thì quên mất đầu câu nói gì. Nếu từng phải chuyển qua lại giữa bài đọc và từ điển đến mức ấy, bạn thử đọc trọn đoạn sau trong một màn hình nhé.
+
+Mời bạn đọc lại câu về việc kiểm tra máy ở mục 05. Lần này có thêm hai câu phía sau. Hãy thử đọc một lượt và để ý xem tác giả dùng **点検** ở đâu, **確認** ở đâu.
 
 > 工場では、作業を始める前に機械を点検します。異常が見つかった場合は、すぐに担当者に連絡してください。毎日の小さな確認が、大きな事故を防ぎます。
 
@@ -648,6 +673,8 @@ Câu đầu nói đến một công việc cụ thể là **点検する**, xem 
 
 ### Đọc mà vẫn giữ chỗ
 
+Đọc xong một bài dài, bạn muốn ghi lại đúng mấy từ vừa khiến mình phải dừng. Chẳng lẽ bây giờ lại kéo từ đầu bài xuống để tìm từng chữ? Bạn có thể để việc ấy đến cuối buổi và mở danh sách **Từ đã tra trong bài**.
+
 1. Bấm **Aa** để chỉnh cỡ chữ và giãn dòng. Dùng **Nghe** khi cần đối chiếu với giọng đọc.
 2. Chạm từ trong tiêu đề hoặc nội dung để xem cách đọc. Nhấn giữ để **Tra tiếp**. Dùng Quay lại để trở về bài.
 3. Trong **⋮ → Từ đã tra trong bài**, xem những từ thực sự khiến bạn dừng lại. **Thêm các từ đã tra vào sổ tay** sẽ yêu cầu chọn sổ đích.
@@ -659,6 +686,8 @@ Câu đầu nói đến một công việc cụ thể là **点検する**, xem 
 Một ngày bận rộn, có lẽ bạn chỉ đọc hết ba câu trên. Vậy cũng được. Hôm sau, bạn có thể mở lại đoạn ấy và thử đọc liền một mạch, để xem lần này mình dừng ở đâu.
 
 ### Luyện đọc theo nhịp với Speed reader
+
+Lúc làm đề ở nhà, bạn đọc đi đọc lại một dòng ba lần cho chắc. Vào phòng thi, đến đoạn cuối mới phát hiện chẳng còn mấy phút. Hãy thử một lượt đọc có nhịp để xem ở tốc độ nào bạn vẫn theo kịp ý tác giả.
 
 Nhấn **Speed reader**, nhập **Tốc độ mục tiêu (ký tự/phút)** và **Số ký tự tối đa mỗi lần tô**. Thử 250 ký tự/phút và 5 ký tự mỗi lần. Sau khi bấm **Bắt đầu**, bạn có 3 giây chuẩn bị. Từ dài hơn giới hạn được tô riêng để tránh cắt đôi.
 
@@ -673,7 +702,7 @@ Nhấn **Tạm dừng** nếu bị hụt. Chọn **Tiếp tục**, **Đọc lạ
 
 ### Hiểu các gạch chân
 
-Gạch chân theo mức thành thạo giúp bạn nhận ra từ đã học, từ chưa vững và từ cần chú ý mà văn bản vẫn tự nhiên, dễ đọc.
+Bạn định tranh thủ đọc lại bài hôm qua trước khi xuống tàu. Giữa cả trang chữ dày đặc, từ nào hôm qua mình còn lúng túng nhỉ? Bật gạch chân theo mức thành thạo để mắt bạn tìm đến những từ ấy trước.
 
 | Điểm thành thạo | Gạch chân khi bật tính năng |
 |---|---|
@@ -685,6 +714,8 @@ Gạch chân theo mức thành thạo giúp bạn nhận ra từ đã học, t�
 Không có gạch cũng có thể do từ chưa được tách hoặc bạn đã tắt hiển thị. Đổi trạng thái trong **⋮ → Bật/Bỏ gạch chân màu theo độ thành thạo**. Nhãn độ khó ước tính tỷ lệ từ có điểm trên 100 trong nhóm ứng dụng nhận diện. Từ 80% là **Dễ**, từ 50% đến dưới 80% là **Vừa sức**, dưới 50% là **Thử thách**. Đây là ước lượng theo hồ sơ cá nhân, không quy đổi trực tiếp sang JLPT.
 
 ### Sách và bài nhiều trang
+
+Bạn đang đọc đến chương ba của một cuốn tiểu thuyết. Cứ mỗi lần gặp từ mới lại phải chọn chữ, sao chép, đổi ứng dụng rồi tìm đúng dòng vừa đọc thì câu chuyện hay mấy cũng dễ mất hứng. Hãy thử mở luôn tệp sách trong Reader.
 
 - **PDF** cần Android 15 trở lên để trích văn bản và tệp phải có lớp chữ. Bản quét chỉ chứa ảnh cần được nhận dạng chữ trước bằng công cụ khác.
 - **EPUB** được đọc theo thứ tự các phần của sách. **MOBI** hỗ trợ văn bản không nén hoặc PalmDOC, phần văn bản tối đa 12 MB. Giới hạn tệp đầu vào là 150 MB.
@@ -730,6 +761,8 @@ Trong **Bài đọc cá nhân**, thử chủ đề **Công nghệ · Sản xuấ
 
 ### Chọn đúng công cụ AI
 
+Bạn hiểu hết từng câu trong bài đọc N1 mà vẫn chọn sai. Điều bạn muốn hỏi lúc này là “Chi tiết nào trong bài khiến đáp án mình chọn nghe rất xuôi tai mà vẫn sai?”. Hãy chọn bài đọc hiểu rồi quay lại đối chiếu lời giải với chính câu văn ấy.
+
 Khi đã hiểu từng chữ mà vẫn băn khoăn, hãy nói rõ chỗ khiến bạn phân vân. Với đoạn ở nhà máy, bạn có thể hỏi như sau.
 
 > Trong câu đầu, nếu đổi 機械を点検します thành 機械を確認します, người nghe còn biết chắc tôi đã xem xét tình trạng máy không? Hãy cho một tình huống mà mỗi câu sẽ tự nhiên hơn.
@@ -754,6 +787,8 @@ Khi đã hiểu từng chữ mà vẫn băn khoăn, hãy nói rõ chỗ khiến 
 Với mẫu mặc định cho **liên kết**, yêu cầu gồm ba câu hỏi tiếng Nhật, mỗi câu bốn lựa chọn, sau đó giải thích bằng tiếng Việt. Hãy trả lời trước khi kéo tới phần lời giải. Nếu Google không đọc được trang, hãy dùng phần văn bản bạn có quyền chia sẻ. Câu hỏi do dịch vụ bên ngoài tạo có thể thiếu hoặc sai dữ kiện.
 
 ### Chỉnh riêng năm mẫu yêu cầu
+
+Lần nào tra một từ bạn cũng phải gõ thêm “Cho mình một ví dụ nói với đồng nghiệp và một ví dụ viết cho khách hàng”. Bạn có thể dặn một lần ở mẫu giải nghĩa từ, còn mẫu đọc báo vẫn để nguyên.
 
 Vào **⋮ → AI · Hướng dẫn và prompt → Sửa prompt**. Chọn đúng dòng, sửa nội dung rồi bấm **Lưu**. Để quay về mẫu gốc, dùng **Mặc định** hoặc nút khôi phục trong trình sửa rồi lưu lại.
 
@@ -857,6 +892,8 @@ Từ vựng và Kanji dùng cùng một bố cục. Vòng điểm ở bên trái
 
 ### Chọn cả sổ để sao chép, xóa, tách hoặc ghép
 
+Ngày mới học, gom hết vào một sổ “N1” thật tiện. Đến khi sổ có năm trăm từ, mỗi tối mở ra lại thấy ngại. Bạn có thể sao chép để giữ bản gốc, rồi tách bản sao thành những sổ nhỏ, mỗi sổ vừa một buổi ôn.
+
 Trở ra danh sách **Sổ tay**. Tích ô bên trái hoặc nhấn giữ một thẻ sổ. Thanh thao tác hiện thành **một hàng ở đáy màn hình**. Chạm thêm các thẻ để đổi lựa chọn. Dùng **Bỏ chọn tất cả** để kết thúc. Muốn mở sổ, chạm dấu **›** bên phải.
 
 | Thao tác | Khi nào dùng | Điều xảy ra |
@@ -877,6 +914,8 @@ Trở ra danh sách **Sổ tay**. Tích ô bên trái hoặc nhấn giữ một 
 **Thử ghép.** Sổ A có 橋 và 箸, sổ B có 橋 và 川. Sổ mới có **3 thẻ** là 橋, 箸 và 川. Thẻ 橋 chỉ xuất hiện một lần. 橋 và 箸 cùng đọc はし nhưng là hai từ riêng. Thứ tự bạn chọn sổ không ảnh hưởng đến kết quả.
 
 ### Nhập từ hàng loạt
+
+Bạn đã bỏ cả tối đánh máy danh sách từ của lớp vào bảng tính. Đừng gõ lại từng từ trên điện thoại. Hãy xuất một tệp nhỏ với vài dòng trước để kiểm tra xem chữ và cách đọc có vào đúng chỗ không.
 
 - **Tạo sổ tay → Từ tệp CSV hoặc TXT** để bắt đầu sổ mới, hoặc mở sổ có sẵn rồi bấm **Nhập CSV / TXT**.
 - Nếu tệp đã có mỗi dòng một mục, để trống cả hai ô quét. Ứng dụng lấy cột đầu CSV hoặc từ đầu mỗi dòng TXT.
@@ -953,6 +992,8 @@ Có khi bạn vừa nhìn **点検** đã hiểu, nhưng đến lúc đọc cho 
 | Chọn nghĩa nào cũng thấy có lý | **Điền vào chỗ trống** | Xem danh từ và trợ từ ngay trước chỗ trống. |
 
 ### Trắc nghiệm và nối từ dùng chung ba kiểu bài
+
+Có hôm bạn muốn dừng thật lâu trước một câu để nghĩ xem vì sao mình chọn sai. Hôm khác, bạn chỉ muốn tranh thủ ghép nhanh mấy cặp từ trong lúc đợi xe. Hãy thử **Trắc nghiệm** cho buổi đầu và **Nối từ** cho buổi sau.
 
 Mở một sổ bạn đã tạo rồi bấm **Kiểm tra**. Nếu dùng sổ có sẵn **Luyện tập**, hãy chọn **Kiểm tra từ cần ôn**. Bạn cũng có thể [chọn riêng vài thẻ](#chon-nhieu). Chọn **Trắc nghiệm** hoặc **Nối từ**, chọn điều bạn muốn nhớ rồi bấm **Bắt đầu**.
 
@@ -1104,6 +1145,8 @@ Số từ ở biểu đồ và số dòng của lịch sử một ngày có th�
 
 ## 17 · Tạo thẻ AnkiDroid có câu ví dụ
 
+Bạn đã ôn bằng AnkiDroid từ lâu. Bây giờ gặp một câu ví dụ thật hay, bạn muốn giữ cả câu trên thẻ mà ngại chép lại từng chữ, điền cách đọc rồi chuyển sang ô nghĩa. Hãy thiết lập một lần để Himalaya đưa từng phần vào đúng ô bạn vẫn dùng.
+
 Sổ tay trong Himalaya dùng để gom từ theo bài hoặc chủ đề. Trong AnkiDroid, **deck** là bộ thẻ, còn **kiểu note** quy định các trường có thể điền. Hãy xuất thử một từ trước khi thiết lập thêm nhanh.
 
 ### Một tấm thẻ gợi lại đúng lúc mình cần nói
@@ -1202,6 +1245,8 @@ Nếu đã cài nhưng chưa thấy thẻ, kiểm tra công tắc, chiều tra v
 
 ### Thêm một nguồn web riêng
 
+Có một trang chuyên ngành bạn tin dùng, nhưng cứ đến tên linh kiện là phải mở trình duyệt rồi gõ lại cả mã và tên tiếng Nhật. Nếu trang ấy đặt từ khóa trong địa chỉ tìm kiếm, bạn có thể đưa nó vào trang tra cứu của mình.
+
 Mở **Nhập từ điển → Thêm từ điển online**. Dùng **Chọn từ điển có sẵn** hoặc tự nhập tên và địa chỉ HTTPS.
 
 1. Tra thử trên website. Trong liên kết kết quả, thay từ đang tra bằng `{word}`. Ví dụ mẫu cho Jisho là `https://jisho.org/search/{word}`.
@@ -1232,6 +1277,8 @@ Trong **Sắp xếp màn hình tra cứu**, dùng **Xuất cấu hình từ đi�
 </p>
 
 ### Giao diện và giọng đọc
+
+Đêm đã khuya, người bên cạnh vừa ngủ. Mở điện thoại tra một chữ mà cả màn hình sáng bừng lên thì ngại quá. Bạn có thể để Himalaya tự đổi giao diện theo giờ.
 
 Trong **⋮ → Giao diện**, chọn **Sáng**, **Tối**, **Theo hệ thống** hoặc **Theo giờ**. Chế độ theo giờ chuyển tối từ 20 giờ đến 6 giờ. Nếu nút loa im lặng, kiểm tra âm lượng đa phương tiện, dịch vụ chuyển văn bản thành giọng nói và dữ liệu giọng tiếng Nhật trên Android.
 
@@ -1264,6 +1311,10 @@ Nếu chưa bắt đầu chuyển, hãy giữ nguyên ứng dụng trên máy c�
 <a name="ngoai-tuyen"></a>
 
 ## 20 · Học ngoại tuyến và chọn nội dung gửi ra ngoài
+
+### Trước một chuyến đi dài
+
+Nếu định học trên máy bay, hãy thử bật chế độ máy bay ngay từ nhà. Tra một từ, mở câu ví dụ và thử nghe một lượt. Bạn sẽ biết mình còn cần tải thêm dữ liệu nào khi vẫn có Wi-Fi.
 
 ### Khi câu bạn muốn tra nằm trong thư của người khác
 
@@ -1393,17 +1444,15 @@ Gói dữ liệu đang dùng …
 
 ## Trước khi bạn khép cuốn hướng dẫn này
 
-Lúc đầu, mình có nhờ bạn che câu tiếng Nhật đi và thử nói lại. Bây giờ mình cùng thử một lần nữa nhé.
+Bạn thử đọc lại câu này một lần nữa nhé.
 
-*Ở nhà máy, trước khi bắt đầu công việc, người ta sẽ kiểm tra máy móc.*
+> **安全点検が形骸化していた。**
 
-Bạn vừa nghĩ đến từ nào?
+Lần này, điều gì hiện ra trong đầu bạn trước? Cụm từ “bị hình thức hóa”, hay tờ phiếu đầy chữ ký bên cạnh chiếc máy đã lâu chẳng ai ngó ngàng?
 
-> 工場では、作業を始める前に機械を点検します。
+Nếu bạn nhớ đến tờ phiếu, thử kể cho một người bạn nghe chuyện gì đã xảy ra trong nhà máy ấy. Cứ kể bằng lời của bạn, như lúc hai người ngồi ăn cơm với nhau. Bạn có thể chẳng dùng đến mấy chữ “hình thức hóa” mà người nghe vẫn hiểu ngay.
 
-Nếu lần đầu bạn dừng ở **点検**, bây giờ hãy thử đọc đến hết câu mà không chạm vào màn hình. Rồi thử nói câu tiếp theo theo cách của mình. Bạn sẽ báo cho ai nếu thấy điều bất thường?
-
-Có thể ngày mai bạn lại phải tra **点検**. Cứ tra lại nhé. Lần này, bạn đã có một câu chuyện để nhớ cùng với từ ấy. Bạn nhớ chiếc máy, nhớ việc phải làm trước giờ vào ca và có lẽ còn nhớ cả người đồng nghiệp mình sẽ tìm đến.
+Mình mong bạn cũng sẽ có cảm giác ấy khi đọc tiếng Nhật. Đọc một lá thư thì nghe được giọng của người viết. Đọc một mẩu tin thì hình dung được chuyện gì vừa xảy ra. Đọc truyện thì đến đoạn buồn, mình kịp thấy buồn cùng nhân vật.
 
 Rồi một hôm, giữa lúc đang bận, bạn đọc được một lời nhắn bằng tiếng Nhật, hiểu ngay người kia cần gì và trả lời họ. Mãi đến sau đó bạn mới nhận ra hôm nay mình đã chẳng cần mở từ điển.
 
