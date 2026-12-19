@@ -6,30 +6,58 @@
 
 ![Một chuyến tàu băng qua những nếp gấp của cuốn sách mở dưới dãy Himalaya](docs/guide/himalaya-v64.jpg)
 
-> **形骸化**（けいがいか）<br>
-> Hình thức hóa.
+> **心残り**（こころのこり）<br>
+> Tiếc nuối, vương vấn.
 
-Đọc đến đây, mình lại muốn có thêm một cuốn từ điển nữa. Để tra tiếng Việt.
+Tiếc vì hôm qua không kịp mua đôi giày đang giảm giá. Tiếc vì ngày rời Nhật, mình chưa kịp nói lời cảm ơn với người đã giúp mình nhiều nhất.
 
-Giả sử bạn đang đọc một bài báo và gặp câu **安全点検が形骸化していた。** Dịch ra là “Việc kiểm tra an toàn đã bị hình thức hóa”. Vậy rốt cuộc, ở nhà máy ấy người ta có kiểm tra an toàn hay không?
+Cả hai lần, tiếng Việt mình đều nói “tiếc”. Vậy cả hai lần đều dùng **心残り** được chứ?
 
-Bạn thử hình dung thế này nhé.
+Đây là lúc mình mong một cuốn từ điển chịu khó nói thêm vài câu nữa.
 
-Ngày trước, cứ đầu ca là có người đi một vòng quanh xưởng, xem dây điện có bị sờn, ốc vít có bị lỏng. Kiểm tra xong, người ấy ký tên vào phiếu. Dần dà, ai cũng bận. Có hôm chưa kịp đi xem máy, người ta đã ký. Rồi việc ấy thành lệ.
+### 心残り · Lời cảm ơn cứ để dành đến ngày mai
 
-**Tờ phiếu ngày nào cũng đủ chữ ký. Chỉ có chiếc máy là chẳng còn ai đến xem.**
+Hồi bạn mới sang Nhật, có một chị đồng nghiệp cứ đến giờ nghỉ trưa là ghé qua bàn hỏi “Đi ăn cùng chị không?”. Mãi sau này, khi đã quen hết mọi người trong phòng, bạn mới biết dạo ấy chị thường mang cơm hộp. Chị rủ bạn đi ăn ngoài vì sợ bạn ngồi một mình.
 
-Đó là **形骸化**. Thủ tục vẫn còn nguyên, còn cái việc mà người ta đặt ra thủ tục ấy để làm thì đã mất đi.
+Bạn định hôm cuối đi làm sẽ kể cho chị nghe những bữa trưa ấy có ý nghĩa với mình thế nào. Hôm ấy chị lại nghỉ. Về nước rồi, mỗi lần nhớ đến quãng thời gian ở Nhật, bạn vẫn nghĩ *giá mà hôm đó mình gặp được chị*.
 
-Đấy là lý do Himalaya dành nhiều chỗ cho việc **giải nghĩa từ**. Có khi bạn hiểu từng chữ trong bản dịch mà vẫn chưa hiểu người viết đang muốn nói gì. Một lời giải thích đúng chỗ có thể giúp bạn hình dung được cả câu chuyện. Lần sau, nếu đọc thấy người ta nói một cuộc họp hay một quy định đã **形骸化**, có lẽ bạn sẽ nhớ ngay đến tờ phiếu ấy.
+> **ちゃんとお礼を言えなかったことが、今でも心残りです。**<br>
+> Đến giờ mình vẫn còn tiếc vì chưa kịp cảm ơn chị cho đàng hoàng.
 
-### Rồi một hôm, bạn gặp lại một phần của câu ấy ở sân ga
+**心残り** là điều mình vẫn vương vấn sau khi một dịp đã qua, vì có chuyện muốn làm mà chưa làm được cho trọn. Tiếc một món hời vừa bỏ lỡ, bạn có thể buột miệng nói **残念！** Còn nếu sau bao lâu, lời cảm ơn chưa nói ấy vẫn theo bạn về tận nhà, bạn đã hiểu cái “tiếc” trong **心残り** rồi đấy.
 
-**Himalaya gợi ý bài báo dựa trên vốn từ của bạn và những điều bạn quan tâm.** Có hôm, lý do bạn muốn đọc hết một bản tin tiếng Nhật rất đơn giản. Bạn muốn biết vì sao sáng nay cả đoàn tàu của mình phải dừng lại lâu đến thế.
+Đó là điều **Himalaya** muốn làm khi [giải nghĩa một từ](#nguon-du-lieu). Bên cạnh bản dịch, bạn có thể đọc lời giải thích, xem từ ấy xuất hiện trong những câu nào và nhờ AI phân biệt với một từ khác mà tiếng Việt mình cũng dịch y như vậy.
 
-Rồi giữa bản tin, bạn bắt gặp **車両点検**. Vẫn là **点検** trong **安全点検**, nghĩa là “kiểm tra”. Lần này, thứ cần kiểm tra là những toa tàu.
+### 属人化（ぞくじんか）· “Hay là… gọi điện hỏi chị ấy?”
 
-Điều mình thích ở việc học tiếng Nhật qua tin thời sự là nhiều tháng sau, có khi bạn đã quên tiêu đề bài báo ấy, nhưng vẫn nhớ buổi sáng đứng ở sân ga, tay gõ vội lời nhắn xin đến muộn. Và lạ lắm, bạn nhớ luôn cả **点検**.
+Quay lại những ngày hai chị em còn làm chung. Có lần chị xin nghỉ phép. Đến chiều, khách gọi hỏi đơn hàng tháng này đã được tính chiết khấu chưa. Ai trong phòng cũng mở được bảng tính. Con số cuối cùng nằm ngay đó. Nhưng vì sao riêng khách này được giảm thêm 3% thì chỉ mình chị biết.
+
+Một anh trong phòng cầm điện thoại lên định gọi. Rồi lại ngập ngừng. Chị ấy đi nghỉ cả năm mới được mấy hôm…
+
+> **この業務は属人化している。**
+
+Nếu chỉ đọc “công việc này đã được cá nhân hóa”, có lẽ bạn còn tưởng công ty vừa làm được một việc khá hay.
+
+**属人化** là khi cách làm, kinh nghiệm hoặc những thông tin cần thiết để xử lý một công việc nằm ở một người cụ thể, đến mức người khác khó thay họ làm tiếp. Cả phòng đều có bảng tính. Cái còn thiếu trong bảng tính ấy là lý do của con số 3%.
+
+### 根回し（ねまわし）· Cuộc họp chỉ kéo dài mười phút
+
+Bạn đề nghị từ tháng sau, mỗi khi có ngoại lệ về giá, người phụ trách ghi thêm lý do ngay bên cạnh con số. Bạn nghĩ chắc phải mất cả buổi mới thống nhất được cách làm. Vậy mà vào họp, ai cũng gật đầu.
+
+Thật ra, phần mất thời gian nhất diễn ra từ mấy hôm trước. Chị đã ngồi với bên kinh doanh để hỏi họ ngại ghi thêm những gì, bàn với kế toán xem cần giữ thông tin nào, rồi cùng bạn sửa mẫu bảng sao cho mỗi lần chỉ mất thêm vài giây.
+
+> **会議の前に、関係者に根回しをしておいた。**<br>
+> Trước cuộc họp, chị đã trao đổi với những người liên quan để mọi người dễ đi đến thống nhất.
+
+Những cuộc trò chuyện riêng ấy chính là **根回し**. Khi nghe ai đó bảo “nhớ 根回し trước nhé”, bạn sẽ biết gửi lịch mời họp thôi thì vẫn còn thiếu một việc.
+
+### Có những từ gợi nhớ cả một buổi sáng
+
+**Himalaya gợi ý bài báo dựa trên vốn từ và những điều bạn quan tâm.** Nếu hay đọc tin kinh tế, có thể một hôm bạn sẽ gặp lại **属人化** trong bài báo về những doanh nghiệp đang loay hoay bàn giao công việc khi nhiều nhân viên lâu năm cùng đến tuổi nghỉ hưu.
+
+Cũng có hôm, lý do bạn muốn đọc hết một bản tin tiếng Nhật rất đơn giản. Bạn muốn biết vì sao sáng nay cả đoàn tàu của mình phải dừng lại lâu đến thế. Giữa bản tin có cụm **車両点検**. Hóa ra người ta phải kiểm tra toa tàu.
+
+Điều mình thích ở việc học tiếng Nhật qua tin thời sự là nhiều tháng sau, có khi bạn đã quên tiêu đề bài báo ấy, nhưng vẫn nhớ buổi sáng đứng ở sân ga, tay gõ vội lời nhắn xin đến muộn. Và lạ lắm, bạn nhớ luôn cả **点検** (kiểm tra).
 
 ### “Giá mà có ai nhớ giúp mình những từ mình hay quên”
 
@@ -43,7 +71,7 @@ Bạn nhớ rõ mình đã tra từ này. Nhưng lần đầu là bao giờ? Đ�
 
 Đang đọc dở một câu chuyện hay, có khi bạn chỉ mong biết mỗi cách đọc của một chữ để còn xem chuyện gì xảy ra tiếp theo. Trong [Reader](#reader), bạn **chạm nhẹ để thấy furigana**, rồi cứ thế đọc tiếp.
 
-Nhưng cũng có hôm, chỉ một chữ **検** thôi cũng đủ khiến bạn ngồi lại rất lâu.
+Nhưng cũng có hôm, chỉ một chữ **検** trong **車両点検** thôi cũng đủ khiến bạn ngồi lại rất lâu.
 
 *“Hình như chữ này mình gặp ở đâu rồi?”* Chọn **Tìm từ chứa 検**. Giữa những từ hiện ra, biết đâu bạn nhận ngay ra **検査** trên tờ kết quả khám sức khỏe, hay **検索** trên nút tìm kiếm mình vẫn bấm hằng ngày.
 
@@ -1444,18 +1472,18 @@ Gói dữ liệu đang dùng …
 
 ## Trước khi bạn khép cuốn hướng dẫn này
 
-Bạn thử đọc lại câu này một lần nữa nhé.
+Bạn còn nhớ chị đồng nghiệp hay rủ mình đi ăn trưa không?
 
-> **安全点検が形骸化していた。**
+Giả sử tối nay, trong lúc xem lại ảnh cũ, bạn tìm thấy tấm hình hai chị em ngồi ăn ở quán quen. Bạn mở điện thoại, tìm tên chị và gõ.
 
-Lần này, điều gì hiện ra trong đầu bạn trước? Cụm từ “bị hình thức hóa”, hay tờ phiếu đầy chữ ký bên cạnh chiếc máy đã lâu chẳng ai ngó ngàng?
+> **あの頃、いつもお昼に誘ってくれて、ありがとうございました。**<br>
+> **実は、あの頃のお昼休みが、一日の中でいちばん楽しみな時間でした。**
+>
+> Hồi ấy, cảm ơn chị vì trưa nào cũng rủ em đi ăn cùng.<br>
+> Thật ra, giờ nghỉ trưa là khoảng thời gian em mong chờ nhất trong ngày.
 
-Nếu bạn nhớ đến tờ phiếu, thử kể cho một người bạn nghe chuyện gì đã xảy ra trong nhà máy ấy. Cứ kể bằng lời của bạn, như lúc hai người ngồi ăn cơm với nhau. Bạn có thể chẳng dùng đến mấy chữ “hình thức hóa” mà người nghe vẫn hiểu ngay.
+Lúc bắt đầu đọc, mình đi tìm nghĩa của **心残り**. Đến đây, có lẽ điều bạn muốn tra nhất lại là cách nói “Hồi ấy em vui lắm, chị biết không?”.
 
-Mình mong bạn cũng sẽ có cảm giác ấy khi đọc tiếng Nhật. Đọc một lá thư thì nghe được giọng của người viết. Đọc một mẩu tin thì hình dung được chuyện gì vừa xảy ra. Đọc truyện thì đến đoạn buồn, mình kịp thấy buồn cùng nhân vật.
-
-Rồi một hôm, giữa lúc đang bận, bạn đọc được một lời nhắn bằng tiếng Nhật, hiểu ngay người kia cần gì và trả lời họ. Mãi đến sau đó bạn mới nhận ra hôm nay mình đã chẳng cần mở từ điển.
-
-Mong bạn sẽ có thật nhiều những ngày như thế.
+Mình mong Himalaya có thể giúp bạn cả hai lần. Lần đầu, để hiểu điều người khác viết. Lần sau, để nói được điều mình đã để trong lòng từ lâu.
 
 [Quay lại đầu trang](#dau-trang)　·　[Mục lục](#muc-luc)　·　[Mã nguồn v64-r4](https://github.com/quyhoang/Yomigotae/tree/v64-r4)
