@@ -84,6 +84,8 @@ Bạn nhớ rõ mình đã tra từ này. Nhưng lần đầu là bao giờ? Đ�
 
 **Từ lịch sử tra cứu và kết quả luyện tập, Himalaya thống kê quá trình học, ước tính độ thành thạo của bạn với từng từ và gợi ý bài ôn phù hợp.** Những từ bạn hay quên được ưu tiên hơn. Từ vừa ôn ít có khả năng bị hỏi lại ngay. Nếu chỉ có năm phút trước khi tàu đến, bạn có thể dành cả năm phút ấy cho những từ đáng ôn nhất hôm nay.
 
+Có một cách rất dễ để biết mình còn nhớ **点検** đến đâu. Thử cất điện thoại đi và kể cho ai đó bằng tiếng Nhật vì sao sáng nay tàu dừng. Nếu câu chuyện trôi chảy đến đúng chỗ “kiểm tra toa tàu” rồi bạn bỗng im bặt, cứ giữ lại hai chữ ấy trong [sổ tay](#so-tay). Tối nay, mình sẽ thử nhớ lại một lần nữa.
+
 ### Một thư viện đủ rộng để bạn cứ việc tò mò
 
 Đang đọc dở một câu chuyện hay, có khi bạn chỉ mong biết mỗi cách đọc của một chữ để còn xem chuyện gì xảy ra tiếp theo. Trong [Reader](#reader), bạn **chạm nhẹ để thấy furigana**, rồi cứ thế đọc tiếp.
@@ -584,7 +586,7 @@ Trong phần giải thích tiếng Anh, nếu gặp **miss**, bạn thử nhấn
 
 Mới nãy mình còn đang ngồi nhớ quán cơm, vậy mà bây giờ đã học được cách giải thích với đồng nghiệp vì sao mình đến muộn!
 
-Bấm **Quay lại** để lần lượt trở về các mục trước. Nếu hôm nay bạn chỉ muốn giữ một câu trong [sổ tay](#so-tay), mình đoán đó là câu **また先輩に会いたいです**.
+Bấm **Quay lại** để lần lượt trở về các mục trước. Trước khi rời màn hình này, thử tự hỏi một câu. *Mai nếu lại lỡ tàu, mình có nói được lý do bằng tiếng Nhật không?* Nếu bạn vừa phải liếc lên trên một chút, mình cùng [cất hai từ về chuyến tàu vào sổ](#so-tay) nhé.
 
 *Các câu trên là ví dụ minh họa. Tùy bộ từ điển đã cài, bạn có thể gặp những từ khác. Nếu cần, đổi [chiều tra](#tra-tu) ở ô tìm kiếm. Bạn cũng có thể [tải thêm dữ liệu từ điển](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link) để tra giữa tiếng Nhật, tiếng Việt và tiếng Anh.*
 
@@ -1021,6 +1023,23 @@ Chuyển giữa **Từ vựng**, **Bài đọc** và **Kanji** khi đang lọc �
 
 ## 13 · Sổ tay của bạn
 
+### Tối hôm ấy, bạn vẫn nhớ quán cơm. Còn hai từ về chuyến tàu thì sao?
+
+Bạn còn nhớ chị đã nhắn gì khi nhận được tấm ảnh. Nhớ cả chuyện mình đang tra chữ **懐かしい** thì đi một vòng qua tiếng Anh, rồi chẳng hiểu sao lại ra đến tận sân ga.
+
+Giờ thử kể lại hai chuyện này bằng tiếng Nhật, chưa cần kéo lên xem đáp án nhé.
+
+- Bạn chạy xuống sân ga vừa đúng lúc cửa tàu đóng lại.
+- Bạn lên tàu rồi, mải đọc tin nhắn của chị, đến lúc ngẩng lên thì đã đi quá ga cần xuống.
+
+Nếu bạn chỉ nhớ cả hai từ đều bắt đầu bằng **乗り**, thế là mình đã biết tối nay nên ôn gì rồi.
+
+Mở [Lịch sử](#lich-su), chọn ngày hôm nay rồi tìm **乗り遅れる** và **乗り過ごす**. Nếu thiếu từ nào, bạn gõ lại từ ấy vào ô tra cứu. Mở kết quả của từ đầu tiên, bấm ngôi sao, chọn **Tạo sổ** và đặt tên **Chuyện hôm nay**. Lưu từ còn lại vào cùng sổ ấy.
+
+Để cùng thử bài nối từ ở mục 15, hãy lưu thêm **懐かしい・覚える・思い出す・忘れる**. Sáu từ trong một buổi tối, có từ gợi nhớ một người, có từ nhắc đến chuyến tàu. Vài tuần sau, chỉ cần nhìn tên quán trong tấm ảnh, biết đâu bạn sẽ kể lại được cả câu chuyện bằng tiếng Nhật.
+
+**Trước khi đóng sổ, thử nhìn ra chỗ khác.** Nói một câu về lúc cửa tàu đóng. Rồi đổi cảnh, lần này bạn đang ngồi trên tàu. Chỗ nào còn ngập ngừng, cứ mở ra xem lại. Sáng mai, mình sẽ [thử hai câu ấy lần nữa](#luyen-tap).
+
 ### Bạn muốn gặp lại những từ nào?
 
 Trong **Lịch sử** có cả những từ bạn chỉ cần dùng đúng một lần. Còn trong **Sổ tay**, bạn có thể tự chọn những từ mình muốn gặp lại. Nếu chưa biết đặt tên sổ thế nào, thử nghĩ đến lần sau bạn sẽ mở nó ở đâu.
@@ -1121,6 +1140,8 @@ Với tệp này, để trống hai ô quét. Cột thứ hai là ghi chú để
 
 ## 14 · Chọn nhiều từ và Kanji trong một sổ
 
+Khi sổ **Chuyện hôm nay** đã có vài chục từ, bạn vẫn có thể ôn riêng những từ mình đã tra tối ấy. Chọn sáu từ về quán cơm và chuyến tàu rồi bấm **Thao tác → Tạo bài kiểm tra**. Những từ khác cứ để nguyên trong sổ.
+
 Giả sử sổ “Công việc” đã có 50 mục. Mai bạn cần trao đổi với đồng nghiệp về một lần kiểm tra thiết bị. Tối nay, hãy chọn **点検・確認・異常・連絡**. Bốn mục ấy đã đủ để thử kể lại chuyện gì xảy ra, mình đã kiểm tra điều gì và đã báo cho ai.
 
 **Chọn sổ** ở màn hình trước để quản lý cả sổ. **Chọn thẻ** bên trong sổ để học một nhóm nhỏ.
@@ -1153,7 +1174,32 @@ Giả sử sổ “Công việc” đã có 50 mục. Mai bạn cần trao đổ
 
 ## 15 · Chọn bài theo điều bạn hay quên
 
-Nếu chỉ còn vài phút trước giờ vào ca, cứ bắt đầu với những từ Himalaya gợi ý ôn. Nếu có một câu lát nữa bạn muốn nói với đồng nghiệp, hãy dành lượt ôn này cho câu ấy trước. Bạn biết rõ hơn ai hết hôm nay mình cần dùng tiếng Nhật vào việc gì.
+### Sáng hôm sau, khi đứng đợi tàu
+
+Có tiếng chuông báo tàu sắp chạy. Một người hớt hải chạy xuống cầu thang. Nhìn cảnh ấy, bạn có nhớ ngay từ tối qua không?
+
+Khoan mở sổ. Thử nói thầm câu bạn sẽ nhắn cho đồng nghiệp nếu người chạy xuống cầu thang là mình. Cứ để mình có vài giây tự tìm từ trước khi màn hình đưa ra gợi ý.
+
+**Lượt đầu, thử xem mình còn phân biệt được hai tình huống không.** Mở **Chuyện hôm nay → Kiểm tra → Nối từ → Nghĩa** rồi bấm **Bắt đầu**. Mỗi khi gặp một trong hai thẻ có chữ **乗**, thử hình dung xem lúc ấy mình đang đứng trên sân ga hay ngồi trong toa. Sau đó mới chọn thẻ nghĩa tương ứng.
+
+**Nếu hiểu mà vẫn ngập ngừng khi đọc**, lần tới chọn **Trắc nghiệm → Cách đọc**. Khi cách đọc phía trên từ được ẩn đi, bạn thử đọc thành tiếng trước khi nhìn xuống các lựa chọn. Có khi điều bạn quên chỉ là mấy âm ngay sau **のり**.
+
+**Khi đã ghép đúng cả hai**, thử cất điện thoại. Đổi vai một chút nhé. Chị nhắn hỏi sao bạn chưa tới. Bạn sẽ trả lời thế nào trong mỗi trường hợp?
+
+<details>
+<summary>Đã thử nói xong? Mở xem hai lời nhắn gợi ý</summary>
+
+> **ごめんなさい、電車に乗り遅れました。次の電車で行きます。**<br>
+> Em xin lỗi, em lỡ tàu rồi. Em sẽ đi chuyến sau.
+>
+> **ごめんなさい、降りる駅を乗り過ごしました。今から戻ります。**<br>
+> Em xin lỗi, em đi quá ga rồi. Giờ em quay lại đây.
+
+Có một mẹo nhỏ nếu bạn vẫn hay nhầm. Thử nhớ câu phía sau. Phải đợi chuyến tiếp theo thì bạn đã **乗り遅れた**. Phải quay ngược lại thì bạn đã **乗り過ごした**.
+
+</details>
+
+Nếu hôm nay bạn vẫn nhầm, hãy để ý xem mình nhầm ở đâu. Vài ngày nữa, [hồ sơ của từng từ](#diem) sẽ giúp bạn nhìn lại cả những lần chọn sai lẫn những lần đã tự nhớ ra.
 
 ### Mình quên phần nào của từ này?
 
@@ -1276,7 +1322,23 @@ Giả sử bạn đã chọn **確認** trong khi câu mẫu dùng **点検**. T
 
 ## 16 · Điểm thành thạo, hồ sơ và thống kê
 
-Một ngày bạn làm đúng liên tiếp mười câu quen thuộc. Hôm khác, bạn chỉ làm được ba câu vì đã dành gần hết giờ nghỉ để tìm hiểu một chữ trong thư của khách hàng. Con số trên màn hình kể được một phần của hai ngày ấy. Còn bạn biết hôm nào mình đã đủ tự tin để tự viết thư trả lời.
+### “Sao mình học từ này mãi mà vẫn quên?”
+
+Vài hôm sau, bạn lại phải tra **乗り過ごす**. Cảm giác đầu tiên có lẽ là hơi nản. *Mới học hôm nọ cơ mà.*
+
+Trong sổ **Chuyện hôm nay**, chạm vào **vòng điểm** bên cạnh từ ấy. Xem ngày tra đầu tiên, lần gần nhất và số lần trả lời đúng, sai. Ở **Câu hỏi đã làm**, chọn **Sai** để xem hồi ấy mình đã chọn nhầm gì. Rồi thử chuyển sang **Đúng**.
+
+Biết đâu lần đầu bạn đã ghép nhầm hai nghĩa, lần sau ghép đúng nhưng đọc sai, còn hôm nay bạn chỉ mở ra để kiểm tra xem mình nhớ có đúng không. Hôm trước bạn còn nhầm nghĩa. Hôm nay bạn đã tự nói được cả câu, chỉ còn muốn nghe lại cách đọc cho chắc. Chỉ bạn mới biết lần nào mình đã nhớ ra trước khi chạm vào màn hình.
+
+### Vì sao vừa làm đúng mà điểm chỉ nhích lên một chút?
+
+Giả sử bạn vừa tra **乗り過ごす**, đóng kết quả rồi trả lời đúng ngay. Vài ngày sau, bạn gặp lại đúng câu hỏi ấy và vẫn chọn đúng. Nếu các điều kiện khác như nhau, lần sau bạn được cộng nhiều điểm thành thạo hơn. Himalaya tính đến cả khoảng thời gian kể từ lần gần nhất bạn tra hoặc làm bài với từ đó.
+
+Khi gợi ý ôn, Himalaya ưu tiên những từ có điểm thấp hơn và giảm khả năng hỏi lại ngay những từ vừa luyện. Vì vậy, dù bạn đã lưu hai từ cùng một tối, bạn có thể gặp **乗り過ごす** thường hơn **乗り遅れる** nếu bạn hay nhầm cách nói “đi quá ga”.
+
+**Nếu chỉ có một phút**, mở **Sổ tay → Luyện tập → Kiểm tra từ cần ôn**. Khi bạn trả lời sai một từ tiếng Nhật, Himalaya tự thêm từ ấy vào sổ **Luyện tập**. Bạn có thể quay lại đúng chỗ mình từng vấp mà khỏi phải ghi riêng một danh sách nữa.
+
+### Lần sau, thử để ý xem mình đã làm được gì
 
 Khi xem thống kê, bạn có thể bắt đầu từ một câu hỏi rất cụ thể. **Có từ nào mình đã tra đi tra lại mà vẫn chưa dùng được không?** Mở hồ sơ từ ấy và xem lại những câu đã gặp trước khi quyết định ôn gì hôm nay.
 
@@ -1628,6 +1690,12 @@ Tối nay, trong lúc xem lại ảnh cũ, bạn tìm thấy tấm hình hai ch�
 >
 > Hồi ấy, cảm ơn chị vì trưa nào cũng rủ em đi ăn cùng.<br>
 > Thật ra, giờ nghỉ trưa là khoảng thời gian em mong chờ nhất trong ngày.
+
+Chị nhắn lại một câu thật ngắn.
+
+> **懐かしいね。あのお店、まだあるよ。**
+
+Lần này, bạn có dừng lại ở **懐かしい** nữa không? Hay bạn đã kịp nghĩ đến chuyện lần sau sang Nhật, hai chị em sẽ lại rủ nhau đi ăn ở quán ấy?
 
 Lúc bắt đầu đọc, mình đi tìm nghĩa của **心残り**. Đến đây, có lẽ điều bạn muốn tra nhất lại là cách nói “Hồi ấy em vui lắm, chị biết không?”.
 
