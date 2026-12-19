@@ -4,6 +4,8 @@
 
 *Hướng dẫn sử dụng trên Android · Android 11 trở lên · Giao diện tiếng Việt*
 
+**[Tải tệp cài đặt APK và toàn bộ dữ liệu từ điển](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link)**　·　[Hướng dẫn cài đặt](#bat-dau)
+
 ![Một chuyến tàu băng qua những nếp gấp của cuốn sách mở dưới dãy Himalaya](docs/guide/himalaya-v64.jpg)
 
 > **心残り**（こころのこり）<br>
@@ -93,6 +95,10 @@ Nhưng cũng có hôm, chỉ một chữ **検** trong **車両点検** thôi c�
 *“Khoan, thế chữ trong 危険 có phải chữ này không?”* Bạn có thể [đặt **検** và **険** cạnh nhau](#so-sanh). Che phần bên trái đi, chúng giống nhau đến thế cơ mà. Lần sau, nếu quên cả cách đọc, chỉ còn nhớ bên trái có chữ **木**, bạn vẫn có thể tìm Kanji theo thành phần mình nhớ.
 
 *“Người Nhật đọc cả câu này nghe thế nào? Nếu đổi một từ thì ý có khác đi không?”* Bấm loa để **nghe phát âm**, mở các câu ví dụ để đối chiếu hoặc nhờ **AI giải thích** ngay chỗ bạn còn phân vân.
+
+Có hôm bạn chỉ định tra **懐かしい** trong lời nhắn của một người bạn cũ. Đọc đến chữ “nhớ”, bạn bỗng tự hỏi *“Nhớ một người, nhớ một kỷ niệm, nhớ mua sữa trên đường về… tiếng Nhật nói thế nào nhỉ?”*
+
+**Nhấn giữ ngay chữ “nhớ” để mở menu ngữ cảnh, rồi chọn [Tra tiếp](#cu-chi).** Trong kết quả mới, cứ gặp từ tiếng Nhật, tiếng Việt hay tiếng Anh nào khiến bạn tò mò, bạn lại có thể nhấn giữ và tra tiếp. Có khi đến lúc quay lại tin nhắn, bạn đã có cả một trang sổ đầy những từ mà năm phút trước mình còn chẳng nghĩ đến chuyện đi tìm.
 
 Đó là cái thú của việc có cả một [thư viện từ điển đồ sộ](#nguon-du-lieu) trong tay. Từ nghĩa tiếng Việt, lời giải thích bằng tiếng Nhật, âm Hán Việt, cấu tạo chữ cho tới những cụm từ thường đi cùng nhau, bạn có thể chọn những bộ từ điển mình cần và mở từng phần theo điều mình muốn biết. Và khi quay lại câu chuyện đang đọc dở, bạn chợt nhận ra chữ trên nút tìm kiếm, chữ trên tờ giấy khám bệnh và chữ trong bản tin đường sắt hóa ra là một.
 
@@ -199,26 +205,27 @@ Lần này, người nói quyết định tạm hoãn việc khởi hành vì th
 
 ## 02 · Cài Himalaya và thử tra từ đầu tiên
 
-**Himalaya là tên mới của Yomigotae.** Nếu bạn vừa đổi điện thoại và còn giữ máy cũ, hãy đọc [cách sao lưu](#sao-luu) trước. Nếu đây là lần đầu bạn dùng ứng dụng, hãy chuẩn bị hai tệp trong bảng bên dưới. Các bộ từ điển chuyên sâu có thể để sau.
+**[Mở trang tải Himalaya trên Notion](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link)**
 
-**[Tải Himalaya-v64.apk · 45,1 MB](https://github.com/quyhoang/Yomigotae/releases/download/v64-r4/Himalaya-v64.apk)** · Liên kết này dành cho tài khoản có quyền vào kho riêng của dự án.
+Bạn có thể tải **tệp cài đặt APK và toàn bộ các gói dữ liệu từ điển** ngay trên trang này. Nếu mới bắt đầu, hãy tải APK và gói dữ liệu cơ bản trước. Khi muốn đọc thêm ví dụ, tra từ liên tưởng hay học cả tiếng Anh, bạn cứ quay lại đường dẫn trên để lấy thêm bộ từ điển mình cần.
+
+**Himalaya là tên mới của Yomigotae.** Nếu đang chuyển sang điện thoại mới, hãy [sao lưu](#sao-luu) trên máy cũ trước.
 
 ### Nếu bạn đã có bản cũ
 
 1. Vào **⋮ → Xuất toàn bộ dữ liệu**. Giữ tệp ZIP ở nơi khác với thư mục ứng dụng. Giữ cả các tệp từ điển đã nhập.
-2. Mở [bản phát hành v64-r4](https://github.com/quyhoang/Yomigotae/releases/tag/v64-r4), tải **Himalaya-v64.apk** và mở tệp trên Android. Chọn **Cập nhật** nếu được hỏi.
+2. Tải tệp APK từ [trang tải Himalaya](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link), mở tệp trên Android rồi chọn **Cập nhật** nếu được hỏi.
 3. Mở một sổ quen thuộc và một bài từng đọc. Kiểm tra các thẻ từ điển. Nếu máy báo xung đột chữ ký, **dừng trước khi gỡ ứng dụng** để tránh mất dữ liệu.
-4. Nếu máy đã có một bản thử v64, dùng đúng tệp ở liên kết trên. Các lần đóng gói v64 có thể hiển thị cùng số phiên bản. Có thể đối chiếu [SHA256SUMS](https://github.com/quyhoang/Yomigotae/releases/download/v64-r4/SHA256SUMS).
 
 ### Nếu đây là lần đầu
 
 | Tệp | Bạn làm gì với tệp này? |
 |---|---|
-| **Himalaya-v64.apk** | Mở bằng trình cài đặt Android. Tệp ZIP mã nguồn trên GitHub không dùng để cài ứng dụng. |
-| **Himalaya-Core-v57.zip** hoặc bộ cơ bản tương thích | Giữ nguyên ZIP, chọn từ bên trong Himalaya. Số 57 là phiên bản gói dữ liệu. Ứng dụng vẫn là v64. |
+| **Tệp cài đặt (.apk)** | Mở tệp trên điện thoại Android rồi chọn **Cài đặt**. |
+| **Himalaya-Core-v57.zip** hoặc bộ cơ bản tương thích | Giữ nguyên ZIP, chọn từ bên trong Himalaya. Số phiên bản gói dữ liệu có thể khác số phiên bản ứng dụng. |
 | Gói từ điển chuyên sâu | Nhập sau khi đã tra thử thành công. [Xem cách chọn gói](#nguon-du-lieu). |
 
-1. Mở ứng dụng. Khi thấy **Cài dữ liệu cơ bản**, chọn **Nhập từ tệp · Chọn một hoặc nhiều tệp** và tìm gói cơ bản đã nhận cùng bộ cài. Nếu bạn chỉ có APK, hãy lấy thêm gói cơ bản từ người cung cấp bộ cài.
+1. Mở ứng dụng. Khi thấy **Cài dữ liệu cơ bản**, chọn **Nhập từ tệp · Chọn một hoặc nhiều tệp** rồi mở tệp ZIP cơ bản vừa tải về.
 2. Đảm bảo có **Nhật – Việt** và **Học tập**. Khi màn hình chính đã mở, bạn có thể nhập thêm qua **⋮ → Nhập từ điển**.
 3. Ở **Nguồn trực tuyến**, chọn **Ngoại tuyến** để bắt đầu bằng dữ liệu trên máy. Có thể bật từng nguồn sau.
 4. Tra **学校** theo chiều **Nhật → Việt**. Bạn cần thấy **がっこう** và nghĩa “trường học”. Thử mở hồ sơ **学**. Nếu thiếu nội dung, [kiểm tra gói đã cài](#su-co).
@@ -541,6 +548,45 @@ Muốn mở rộng vốn từ quanh một ý, thử tra lần lượt các mục
 <a name="cu-chi"></a>
 
 ## 06 · Chạm để đọc, nhấn giữ để tra tiếp
+
+### Ban đầu mình chỉ định tra mỗi từ 懐かしい
+
+Thử hình dung sau khi bạn gửi cho chị đồng nghiệp tấm ảnh quán cơm ngày trước, điện thoại chợt rung. Chị nhắn lại ngay.
+
+> **懐かしいね。あのお店、まだあるよ。**<br>
+> Nhớ hồi ấy quá nhỉ. Quán đó vẫn còn đấy em ạ.
+
+Bạn định trả lời “Em cũng nhớ chị lắm”. Vừa gõ được mấy chữ, bạn chợt khựng lại. Chị đang nhớ những buổi trưa ngày ấy. Còn mình thì nhớ một người. Dùng lại **懐かしい** có nói được điều mình muốn nói không?
+
+**Thử tra tiếp ngay trong lời giải nghĩa.** Ở phần văn bản cho phép chọn chữ, nhấn giữ từ bạn muốn tìm. Khi menu ngữ cảnh hiện ra, kéo hai đầu vùng chọn cho vừa từ hoặc cụm rồi bấm **Tra tiếp**. Ngay trong kết quả vừa mở, bạn có thể làm lại động tác ấy bao nhiêu lần tùy thích.
+
+#### Từ tiếng Nhật sang tiếng Việt, rồi từ một chữ tiếng Việt trở lại bao nhiêu câu tiếng Nhật
+
+Thử chọn chữ **nhớ** trong lời giải nghĩa rồi tra theo chiều **Việt → Nhật**. Mình cùng đọc thử mấy câu xem chữ “nhớ” đưa mình đi xa đến đâu nhé.
+
+| Điều bạn muốn nói | Một cách nói bằng tiếng Nhật |
+|---|---|
+| Em vẫn nhớ tên quán. | お店の名前は今も**覚えています**。 |
+| Nhìn ảnh, em bỗng nhớ lại những buổi trưa ấy. | 写真を見て、あの頃のお昼休みを**思い出しました**。 |
+| Em nhớ chị quá, muốn gặp lại chị. | また先輩に**会いたいです**。 |
+| Nhớ mua sữa trên đường về nhé. | 帰りに牛乳を買うのを**忘れないでね**。 |
+
+Đến câu cuối, chữ “nhớ” quen thuộc của mình lại được nói bằng cách dặn nhau “đừng quên”.
+
+#### Rồi bạn bắt gặp một chữ tiếng Anh
+
+Trong phần giải thích tiếng Anh, nếu gặp **miss**, bạn thử nhấn giữ chữ ấy, chọn **Tra tiếp** và xem các ví dụ theo chiều **Anh → Nhật**. *I miss you* thì mình vừa tìm được cách nói rồi. Thế còn *I missed the train*?
+
+> **電車に乗り遅れた。**<br>
+> Mình bị lỡ tàu.
+
+Đến đây bạn lại có thể nhấn giữ **乗り遅れた** để tra **乗り遅れる**（のりおくれる）. Rồi thử so sánh với **乗り過ごす**（のりすごす）. Một đằng bạn còn đứng trên sân ga nhìn tàu chạy mất. Một đằng bạn đang ngồi trên tàu, ngẩng lên mới biết mình đã đi quá ga cần xuống.
+
+Mới nãy mình còn đang ngồi nhớ quán cơm, vậy mà bây giờ đã học được cách giải thích với đồng nghiệp vì sao mình đến muộn!
+
+Bấm **Quay lại** để lần lượt trở về các mục trước. Nếu hôm nay bạn chỉ muốn giữ một câu trong [sổ tay](#so-tay), mình đoán đó là câu **また先輩に会いたいです**.
+
+*Các câu trên là ví dụ minh họa. Tùy bộ từ điển đã cài, bạn có thể gặp những từ khác. Nếu cần, đổi [chiều tra](#tra-tu) ở ô tìm kiếm. Bạn cũng có thể [tải thêm dữ liệu từ điển](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link) để tra giữa tiếng Nhật, tiếng Việt và tiếng Anh.*
 
 ### Khi chỉ thiếu cách đọc để hiểu cả câu
 
@@ -1543,7 +1589,7 @@ Bạn có thể thử lại bằng **学校** trước. Nếu từ này hiện �
 
 | Hiện tượng | Thử theo thứ tự này |
 |---|---|
-| GitHub báo 404 khi tải | Kiểm tra tài khoản có quyền vào kho riêng. Mở [trang phát hành](https://github.com/quyhoang/Yomigotae/releases/tag/v64-r4) rồi chọn tệp APK trong **Assets**. |
+| Đường dẫn tải cũ báo lỗi 404 hoặc bạn chỉ có APK | Vào [trang tải Himalaya trên Notion](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link) để lấy bộ cài và các gói từ điển. |
 | Máy yêu cầu dữ liệu dù đã cài APK | [Nhập gói cơ bản](#bat-dau). Kiểm tra **Nhật – Việt** và **Học tập** trước. |
 | Thiếu một thẻ từ điển | Kiểm tra gói, chiều tra và công tắc trong **Sắp xếp màn hình tra cứu**. Thử một mục khác có trong nguồn. |
 | Không hiện âm Hán Việt | Kiểm tra từ có Kanji không, nguồn có âm không và bạn có đang làm bài hỏi âm Hán Việt không. |
