@@ -1,0 +1,46 @@
+name: Publish signed Himalaya v74
+on:
+  push:
+    branches: [publish-v74]
+    paths: ['.github/workflows/publish-v74.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'quyhoang/Himalaya' && github.ref == 'refs/heads/publish-v74'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHA: bcc6e56bba17c9a6e5d7529c0f0da64055e0fa20183035883e97ae618d9219bc
+      TARGET: 737094c5d62c874df6de5ca8b06f4a3f444e866f
+    steps:
+      - name: Receive only the verified v74 release asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          trap 'rm -f recipient.key address.txt payload.der' EXIT
+          openssl req -x509 -newkey rsa:3072 -nodes -days 1 -subj '/CN=Himalaya-v74' -keyout recipient.key -out recipient.crt 2>/dev/null
+          base="repos/$GITHUB_REPOSITORY/contents"
+          gh api -X PUT "$base/recipient-$GITHUB_RUN_ID.crt" -f message="Public certificate for v74 publishing job $GITHUB_RUN_ID" -f branch=publish-v74 -f content="$(base64 -w0 recipient.crt)" --silent
+          for i in {1..150}; do
+            if gh api "$base/delivery-$GITHUB_RUN_ID.txt?ref=publish-v74" -H 'Accept: application/vnd.github.raw+json' >delivery.txt 2>/dev/null; then break; fi
+            sleep 5
+          done
+          base64 -d delivery.txt >payload.der
+          openssl cms -decrypt -binary -inform DER -in payload.der -recip recipient.crt -inkey recipient.key -out address.txt
+          grep -Eq '^https://release-assets\.githubusercontent\.com/github-production-release-asset/[0-9]+/' address.txt
+          curl --proto '=https' -fs --max-time 120 --output Himalaya.apk "$(cat address.txt)"
+          echo "$SHA  Himalaya.apk" | sha256sum -c -
+          gh release create v74 -R "$GITHUB_REPOSITORY" --target "$TARGET" --title 'Himalaya v74' --notes 'Tra từng từ trong câu, mở rộng sau 5 dòng. Lịch sử không còn giới hạn 30.000 từ. Thêm nhanh vào sổ tay và hoàn tác trong 2 giây. Chọn cấu hình Anki khi thêm thẻ. Giữ và kéo hai chiều để chọn từ, tự cuộn khi chạm mép danh sách.' --latest Himalaya.apk
+      - name: Verify public metadata and download
+        run: |
+          set -euo pipefail
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e --arg sha "sha256:$SHA" '.tag_name=="v74" and (.assets|length)==1 and .assets[0].name=="Himalaya.apk" and .assets[0].digest==$sha' &&
+              curl -fsSL --proto '=https' "https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk" -o public.apk && echo "$SHA  public.apk" | sha256sum -c -; then exit 0; fi
+            sleep 5
+          done
+          exit 1
