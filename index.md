@@ -2,7 +2,7 @@
 
 # Himalaya · Từ những chữ bạn tra đến những câu chuyện bạn nhớ
 
-*Hướng dẫn sử dụng trên Android · Android 11 trở lên · Giao diện tiếng Việt*
+*Hướng dẫn sử dụng Himalaya v79 · Android 11 trở lên · Giao diện tiếng Việt*
 
 **[Tải tệp cài đặt APK và toàn bộ dữ liệu từ điển](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link)**　·　[Hướng dẫn cài đặt](#bat-dau)
 
@@ -148,8 +148,9 @@ Chạm vào ảnh để xem ở kích thước lớn hơn. Một số ảnh ch�
 | Học chữ Hán | [08 Hồ sơ](#kanji) · [09 Nét và cấu tạo](#so-sanh) |
 | Đọc hằng ngày | [10 Reader và sách](#reader) · [11 Báo và AI](#bao-ai) · [12 Lịch sử theo ngày](#lich-su) |
 | Ôn tập | [13 Quản lý sổ](#so-tay) · [14 Chọn nhiều thẻ](#chon-nhieu) · [15 Bài kiểm tra](#luyen-tap) · [16 Điểm và thống kê](#diem) |
+| Khám phá Himalaya v79 | [Trình duyệt](#web70) · [Thư viện](#thu-vien) · [Văn nói hay văn viết](#tan-suat) · [Luyện lại câu sai](#luyen-them) · [Sổ Thành thạo](#so-thanh-thao) |
 | Cá nhân hóa | [17 AnkiDroid](#anki) · [18 Cài từ điển](#cai-dat) · [19 Sao lưu](#sao-luu) · [20 Ngoại tuyến](#ngoai-tuyen) |
-| Tìm thêm | [21 Lịch học gợi ý](#quy-trinh) · [22 Từ v52 đến v64](#doi-chieu) · [23 Xử lý sự cố](#su-co) |
+| Tìm thêm | [21 Lịch học gợi ý](#quy-trinh) · [22 Từ v52 đến v79](#doi-chieu) · [23 Xử lý sự cố](#su-co) |
 
 <a name="triet-ly"></a>
 
@@ -218,6 +219,8 @@ Bạn có thể tải **tệp cài đặt APK và toàn bộ các gói dữ li�
 1. Vào **⋮ → Xuất toàn bộ dữ liệu**. Giữ tệp ZIP ở nơi khác với thư mục ứng dụng. Giữ cả các tệp từ điển đã nhập.
 2. Tải tệp APK từ [trang tải Himalaya](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link), mở tệp trên Android rồi chọn **Cập nhật** nếu được hỏi.
 3. Mở một sổ quen thuộc và một bài từng đọc. Kiểm tra các thẻ từ điển. Nếu máy báo xung đột chữ ký, **dừng trước khi gỡ ứng dụng** để tránh mất dữ liệu.
+
+Himalaya có thể kiểm tra bản cập nhật hằng ngày và xác minh gói cập nhật. Khi nâng cấp, giữ lại bản sao lưu cho đến khi đã mở thử sổ, lịch sử và một bài đọc cũ.
 
 ### Nếu đây là lần đầu
 
@@ -733,6 +736,8 @@ Có lần bạn biết mình đã gặp chữ này, thậm chí còn nhớ nó �
 
 ### Tìm chữ khi chỉ nhớ một phần
 
+Nếu bạn còn nhớ một phần nằm bên phải chữ, hãy bắt đầu từ đó. Dữ liệu phân tích cấu tạo của BabelStone giúp bạn lần theo các thành phần nhỏ hơn trong cây cấu tạo. Chẳng hạn, tìm 青 rồi đối chiếu phần bên trái của 清, 晴 và 情. Muốn xem tay mình phải đi từ đâu đến đâu, hãy chuyển sang **Viết từng nét**. Cây cấu tạo và hình nét trả lời hai câu hỏi khác nhau.
+
 Bạn nhớ chữ vừa thấy có **青** bên phải. Nhưng bên trái là ba chấm nước như **清**, mặt trời như **晴**, hay bộ tâm như **情**? Chỉ cần nhớ phần **青** là bạn đã có thể bắt đầu tìm.
 
 1. Từ hồ sơ 清, mở **Cấu tạo**. Xem chữ mẫu, số nét và các thành phần nếu có.
@@ -913,6 +918,16 @@ Sau bài đọc ở nhà máy, hãy thử tìm **点検** trong tin tức. Có t
 
 Nếu bài báo dài, hãy đọc tiêu đề và câu có từ bạn đang tìm. Tự hỏi “Ai kiểm tra cái gì?” rồi đọc thêm câu ngay trước hoặc sau nếu vẫn chưa rõ.
 
+<a name="web70"></a>
+
+### Mở một trang báo rồi vẫn còn nhớ mình đọc đến đâu
+
+Sáng nay bạn lên tàu muộn. Đọc tin về tuyến mình vẫn đi, bạn thấy **運転を見合わせています**. Lần trước bạn đã tra 見合わせる trong một bài về kế hoạch kinh doanh. Liệu tàu có chạy nữa không?
+
+Trong trình duyệt Himalaya, chọn cả cụm để tra tại chỗ. Trong thông báo đường sắt này, nhà tàu đang tạm ngừng chạy tàu. Thử thu vùng chọn về **見合わせる**, xem thêm ví dụ rồi lưu từ vào sổ **Chuyện hôm nay**. Khi cần quay lại thông báo, mở dấu trang đã lưu hoặc tìm lại trong lịch sử đọc. Nếu muốn hỏi về hàm ý của cả đoạn, chọn phần liên quan rồi dùng công cụ AI với nội dung được phép chia sẻ.
+
+Bạn cũng có thể bắt đầu từ một câu ngắn. Himalaya có **1.000 câu châm ngôn Nhật – Việt** thuộc sáu chủ đề. Trong **Khác**, bật tùy chọn chỉ hiện tiếng Nhật. Đọc xong, thử kể một chuyện nhỏ mà câu ấy làm bạn nhớ đến rồi mới xem lại nghĩa tiếng Việt.
+
 ### Đi từ một từ khóa đến một câu thật
 
 | Mục tiêu | Thao tác |
@@ -1002,6 +1017,8 @@ Nếu chỉ nhớ chủ đề, thử mở **Bài đọc** trước. Nhìn lại 
 - **Từ trang chủ hoặc Thống kê học tập** · Chạm ô ngày trên lịch. Himalaya mở **Lịch sử** với ngày đầu và ngày cuối cùng là ngày vừa chạm.
 - **Từ biểu tượng đồng hồ** · Mở **Lịch sử**, chọn bộ lọc ngày rồi chọn ngày cần xem. Nếu chọn một khoảng, cả hai đầu mốc đều được tính.
 
+Lịch sử dài được chia thành từng trang. Nếu bạn muốn ôn những từ của riêng thứ Sáu, hãy lọc ngày trước, chọn nhóm từ rồi tạo bài kiểm tra. Giữ và kéo dọc cột chọn để đánh dấu nhiều dòng. Kéo ngược để thu hẹp vùng chọn. Dừng một chút ở mép màn hình để danh sách tự cuộn, kể cả khi chuyển sang trang tiếp theo.
+
 | Thẻ | Ghi nhận điều gì? | Khi nào nên dùng? |
 |---|---|---|
 | **Từ vựng** | Một dòng gần nhất cho mỗi mục tra phù hợp. Câu dài được phân tích không mặc nhiên trở thành một mục từ. | Tìm lại cách viết hoặc xuất danh sách TXT. |
@@ -1056,7 +1073,7 @@ Bạn có thể giữ một từ ở nhiều sổ. Chẳng hạn **確認** có 
 
 1. Tra **点検**. Bấm biểu tượng sổ có dấu cộng trong danh sách hoặc ngôi sao ở kết quả.
 2. Trong hộp chọn sổ, đánh dấu một hoặc nhiều sổ. Dùng **Tạo sổ**, nhập **Bảo trì**, rồi chọn **Tạo** nếu chưa có sổ phù hợp.
-3. Khi chọn sổ có sẵn, bấm **Lưu**. Lần sau, bấm biểu tượng sổ vẫn mở hộp chọn, kể cả khi bạn vừa lưu vào một sổ khác.
+3. Bấm **Lưu** sau khi chọn sổ. Khi muốn lưu tiếp vào sổ vừa dùng, chọn thao tác thêm nhanh. Muốn đổi sổ, mở lại hộp chọn.
 4. Muốn bỏ từ khỏi một sổ, bỏ dấu chọn ở riêng sổ đó rồi lưu. **Hủy** nếu chưa muốn thay đổi.
 
 **Mở danh sách sổ và chọn cách tạo sổ mới**
@@ -1084,18 +1101,65 @@ Từ vựng và Kanji dùng cùng một bố cục. Vòng điểm ở bên trái
   <a href="docs/guide/sotaybjt.png"><img src="docs/guide/sotaybjt.png" width="280" alt="Các thẻ từ và nút thao tác trong sổ BJT"></a>
 </p>
 
+<a name="thu-vien"></a>
+
+### Cả lớp dùng chung một cuốn, mỗi người lại gạch chân một chỗ
+
+Bạn nhận được bộ từ vựng của lớp. Trong bài về đi tàu có năm mươi từ. Bạn đã biết gần hết, riêng hai từ **乗り遅れる** và **乗り過ごす** thì lần nào cũng phải dừng lại nghĩ. Có cần chép cả năm mươi từ vào sổ cá nhân không?
+
+1. Chạm biểu tượng **ba cuốn sách** giữa Sổ tay và menu. Chọn **Nhập thư viện**, mở nguyên gói ZIP rồi đối chiếu tên, số sổ và số mục.
+2. Giữ **Tạo nhóm theo gợi ý của gói** để theo bố cục giáo trình. Bỏ chọn nếu muốn từng sổ đứng riêng. Bạn có thể học và làm bài ngay trong sổ thư viện.
+3. Mở bài về đi tàu, chạm ô chọn cạnh hai từ hoặc kéo dọc cột trái. Sao chép chúng sang **Chuyện hôm nay**. Nếu sổ đích đã có một từ, ghi chú cá nhân của bạn vẫn được giữ.
+4. Ngày mai, khi cả lớp chuyển sang bài mới, hai từ ấy vẫn ở trong sổ của bạn. Bạn có thể ghép chúng với những từ vừa gặp trên đường đi làm.
+
+**Thư viện giữ bản gốc ở chế độ chỉ đọc.** Muốn tự chỉnh nội dung, hãy dùng bản sao trong Sổ tay. Khi đang lọc, **Chọn tất cả** lấy các mục khớp bộ lọc. Nếu chưa chọn mục nào, **Sao chép cả sổ** lấy cả những dòng đang bị ẩn.
+
+Trong **Quản lý gói**, chạm tên gói để ẩn, hiện, cập nhật hoặc gỡ. Bản cập nhật phải có cùng mã gói. Chỉ các sổ mới được xếp theo nhóm gợi ý khi cập nhật. Gỡ gói vẫn giữ tệp ZIP gốc, bản sao cá nhân, lịch sử và điểm học. Mỗi gói chứa tối đa **500 sổ và 200.000 mục**, mỗi sổ tối đa **50.000 mục**. Nếu gói chỉ có từ đầu mục, hãy nhập thêm từ điển để có nghĩa và cách đọc cho bài tập.
+
+### Đến khi có quá nhiều sổ
+
+Thử tạo nhóm **Công việc**, bên trong có hai nhóm con **Cơ khí** và **Email**. Trong cả Sổ tay và Thư viện, chạm vòng tròn trên bìa hoặc nhấn giữ để chọn nhiều sổ, bấm **Nhóm**, đặt tên, màu, mô tả và chọn nhóm cha. Chạm tên nhóm để mở hoặc thu gọn. Bạn có thể dùng tối đa hai cấp nhóm.
+
+- Trong Sổ tay, kéo tay nắm bên phải để đổi chỗ các sổ cùng nhóm và cùng cấp. Các nhóm đứng trước sổ riêng lẻ.
+- Nhấn giữ tên nhóm để di chuyển, gộp hoặc xóa nhóm. Gộp hai nhóm vẫn giữ từng cuốn riêng. Xóa nhóm đưa nội dung lên cấp gần nhất còn lại. Nhóm đã có nhóm con cần ở cấp ngoài cùng.
+
+<a name="tan-suat"></a>
+
+### “Từ này người Nhật có hay nói không?”
+
+Tối nay bạn định đọc báo. Sáng mai bạn muốn kể lại bản tin cho đồng nghiệp. Vẫn cuốn sổ ấy, thử mở toàn màn hình rồi chọn **Sắp xếp → Tần suất** hai lần.
+
+| Bạn đang chuẩn bị cho việc gì? | Chọn nguồn nào? |
+|---|---|
+| Đọc báo, sách hoặc luyện đọc hiểu | **Văn viết** dùng [BCCWJ](https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html), kho ngữ liệu viết tiếng Nhật. |
+| Trò chuyện hằng ngày | **Văn nói** dùng [CEJC](https://www2.ninjal.ac.jp/conversation/cejc/cejc-wc.html), kho hội thoại thường ngày. |
+
+Chọn **Phổ biến trước** hoặc **Ít gặp trước** bằng mũi tên rồi bấm **Áp dụng**. Thử nhìn năm từ đầu mỗi lần. Có từ nào bạn đọc rất quen nhưng hiếm khi tự nói ra? Hãy lấy một câu ví dụ của từ ấy, bấm loa nghe rồi thử kể lại bằng lời mình.
+
+Hai bảng tần suất của NINJAL có sẵn ngoại tuyến trong bản học cá nhân v79. Himalaya ưu tiên khớp cả cách đọc. Khi chưa phân biệt được, ứng dụng cộng theo mục từ. Các từ đồng âm viết bằng kana có thể bị gộp. Một từ đứng cuối vì thiếu dữ liệu chưa chắc là từ hiếm. Thứ hạng cho biết mức độ xuất hiện trong từng nguồn, còn việc dùng có hợp hoàn cảnh hay không cần xem câu cụ thể.
+
+| Muốn tìm lại điều gì? | Chọn cách sắp xếp |
+|---|---|
+| Thứ tự giáo trình hoặc thứ tự âm đọc | **Mặc định** hoặc **Cách đọc** |
+| Từ thường gặp khi đọc hay khi nói | **Tần suất** |
+| Từ còn yếu hoặc hay trả lời sai | **Điểm số** hoặc **Số lần sai** |
+| Từ vừa gặp hoặc lâu chưa ôn | **Lần tra gần nhất** hoặc **Lần làm bài gần nhất** |
+| Những từ mình cứ phải tra đi tra lại | **Số lần tra** |
+
+Mỗi sổ nhớ lựa chọn riêng. Với tiêu chí dựa trên lịch sử hay tần suất, mục thiếu dữ liệu tương ứng nằm cuối ở cả hai chiều. Vòng cạnh từ hiện điểm **0–200** và đổi thành dấu tích khi chọn. Vòng trên bìa sổ cho biết tỷ lệ thành thạo chung.
+
 ### Chọn cả sổ để sao chép, xóa, tách hoặc ghép
 
 Ngày mới học, gom hết vào một sổ “N1” thật tiện. Đến khi sổ có năm trăm từ, mỗi tối mở ra lại thấy ngại. Bạn có thể sao chép để giữ bản gốc, rồi tách bản sao thành những sổ nhỏ, mỗi sổ vừa một buổi ôn.
 
-Trở ra danh sách **Sổ tay**. Tích ô bên trái hoặc nhấn giữ một thẻ sổ. Thanh thao tác hiện thành **một hàng ở đáy màn hình**. Chạm thêm các thẻ để đổi lựa chọn. Dùng **Bỏ chọn tất cả** để kết thúc. Muốn mở sổ, chạm dấu **›** bên phải.
+Trở ra danh sách **Sổ tay**. Chạm vòng tròn bên trái hoặc nhấn giữ thẻ sổ rồi chọn thêm những sổ bạn cần. Dùng **Bỏ chọn tất cả** để kết thúc. Khi không ở chế độ chọn, chạm thẻ để mở sổ. Nếu muốn giữ nguyên các sổ ban đầu, hãy sao chép trước khi tách hoặc ghép.
 
 | Thao tác | Khi nào dùng | Điều xảy ra |
 |---|---|---|
 | **Sao chép** | Chọn một hoặc nhiều sổ | Tạo bản sao riêng cho từng sổ, với tên mới để tránh trùng. |
 | **Xóa** | Chọn một hoặc nhiều sổ | Xem lại tên và số từ, sau đó chọn **Xóa** hoặc **Hủy**. Những sổ khác vẫn giữ thẻ của chúng. Sổ hệ thống **Luyện tập** được làm trống và giữ lại. |
-| **Tách** | Chọn đúng một sổ có ít nhất hai mục | Nhập số từ mỗi sổ, từ 1 đến ít hơn tổng số mục. Sổ cuối chứa phần còn lại. Sổ gốc được giữ nguyên. |
-| **Ghép** | Chọn **từ hai sổ** | Xem số thẻ sau khi loại trùng, đặt tên mới và xác nhận. Các sổ nguồn vẫn còn. |
+| **Tách** | Chọn đúng một sổ có ít nhất hai mục | Nhập số từ mỗi sổ, từ 1 đến ít hơn tổng số mục. Sổ cuối chứa phần còn lại. Các sổ nhỏ thay thế sổ gốc. |
+| **Ghép** | Chọn **từ hai sổ** | Xem số thẻ sau khi loại trùng, đặt tên mới và xác nhận. Sổ mới thay thế các sổ nguồn. |
 
 **Chọn hai sổ để ghép**
 
@@ -1110,6 +1174,8 @@ Trở ra danh sách **Sổ tay**. Tích ô bên trái hoặc nhấn giữ một 
 ### Nhập từ hàng loạt
 
 Bạn đã bỏ cả tối đánh máy danh sách từ của lớp vào bảng tính. Đừng gõ lại từng từ trên điện thoại. Hãy xuất một tệp nhỏ với vài dòng trước để kiểm tra xem chữ và cách đọc có vào đúng chỗ không.
+
+Nếu đang xem tệp TXT UTF-8 trong trình quản lý tệp, chọn **Mở bằng → Himalaya**. Chọn cột đầu hoặc toàn bộ nội dung, rồi chọn từ vựng hay Kanji. Với TXT, CSV hoặc văn bản được chia sẻ, xem lại phạm vi nhập, lọc chữ Nhật nếu cần và sửa tên sổ ngay ở bước xem trước. Với ZIP, Himalaya nhận ra gói thư viện qua hai tệp manifest.json và groups.json ở thư mục gốc. Các ZIP khác được chuyển sang bước kiểm tra từ điển. Nếu máy tự giải nén, tìm **Mở bằng** trong menu tệp.
 
 - **Tạo sổ tay → Từ tệp CSV hoặc TXT** để bắt đầu sổ mới, hoặc mở sổ có sẵn rồi bấm **Nhập CSV / TXT**.
 - Nếu tệp đã có mỗi dòng một mục, để trống cả hai ô quét. Ứng dụng lấy cột đầu CSV hoặc từ đầu mỗi dòng TXT.
@@ -1231,7 +1297,7 @@ Mở một sổ bạn đã tạo rồi bấm **Kiểm tra**. Nếu dùng sổ c�
 | **Từ/Kanji – Cách đọc** | 学校 ↔ がっこう | Ẩn | Hiện |
 | **Từ/Kanji – Âm Hán Việt** | 学校 ↔ HỌC HIỆU | Hiện | Ẩn |
 
-“Hiện” áp dụng khi có dữ liệu. Từ chỉ có kana vẫn dùng được trong những kiểu bài có đáp án phù hợp. Khi kiểm tra âm Hán Việt, ứng dụng bỏ qua từ không có Kanji hoặc thiếu âm. Nếu cả nhóm không đủ dữ liệu, hãy chọn một kiểu khác.
+“Hiện” nghĩa là bạn đã bật gợi ý tương ứng và mục đang hỏi có dữ liệu. Từ chỉ có kana vẫn dùng được trong những kiểu bài có đáp án phù hợp. Khi kiểm tra âm Hán Việt, ứng dụng bỏ qua từ không có Kanji hoặc thiếu âm. Nếu cả nhóm không đủ dữ liệu, hãy chọn một kiểu khác.
 
 **Nối theo nghĩa, cách đọc và âm Hán Việt**
 
@@ -1241,7 +1307,9 @@ Mở một sổ bạn đã tạo rồi bấm **Kiểm tra**. Nếu dùng sổ c�
   <a href="docs/guide/Screenshot_20261219-181548.png"><img src="docs/guide/Screenshot_20261219-181548.png" width="252" alt="Nối âm Hán Việt với Kanji có cách đọc ở trên"></a>
 </p>
 
-**Công tắc Furigana.** Vào **⋮ → Furigana trong bài kiểm tra** để thay đổi thiết lập chung. Trong hai bài sổ tay ở bảng trên, quy tắc của kiểu bài được ưu tiên. Bạn vẫn thấy cách đọc khi kiểm tra nghĩa và không thấy gợi ý đọc khi được hỏi cách đọc.
+**Muốn tự nhớ thêm một chút?** Trong **Kiểm tra**, bật hoặc tắt riêng **Furigana** và **Âm Hán Việt**. Nếu đề hỏi cách đọc, Himalaya giấu cách đọc dù công tắc đang bật. Nếu đề hỏi âm Hán Việt, phần âm ấy cũng được giấu. Tùy chọn Hán Việt còn áp dụng cho thẻ ôn ngẫu nhiên, từ vừa tra và từ thường gặp trên báo.
+
+Trong bài điền Kanji, chỗ trống vẫn được che đến khi bạn trả lời. Chạm những chữ còn lại để xem cách đọc, nhấn giữ để tra tiếp. Riêng trên thẻ đáp án, chạm là chọn, giữ mới mở menu.
 
 ### Thử một lượt trên chính trang này
 
@@ -1282,6 +1350,19 @@ Giả sử bạn đã chọn **確認** trong khi câu mẫu dùng **点検**. T
 <p align="center">
   <a href="docs/guide/noitu.png"><img src="docs/guide/noitu.png" width="300" alt="Hai cột từ và nghĩa trong bài nối từ phiên bản cũ"></a>
 </p>
+
+<a name="luyen-them"></a>
+
+### Tàu đến rồi, mình vẫn còn ba câu chưa làm
+
+Cứ bấm **Đóng** hoặc **Quay lại**. Nếu đã trả lời, bạn có thể xem lại các câu đã làm cùng đáp án dù chưa hoàn tất cả lượt. Với **Nối từ**, chạm một thẻ rồi dừng chưa tính là một lần ghép. Nối sai rồi sửa lại là hai lượt. Vì thế đôi khi bạn thấy số lượt nhiều hơn số cặp trên màn hình.
+
+Khi có vài phút rảnh, hãy nhìn cuối trang chủ.
+
+- **Từ đã kiểm tra** giúp tìm lại từ từng được hỏi, kể cả khi bạn chưa kịp trả lời. Một từ có thể có ở đây dù chưa từng xuất hiện trong lịch sử tra cứu. Điểm học ảnh hưởng đến thứ tự và khả năng từ được chọn.
+- **Luyện tập thêm** dành cho những câu còn đủ dữ liệu mà lần trả lời gần nhất là sai. Nếu vừa sửa đúng, bạn sẽ hiểu vì sao câu ấy rời danh sách. Với bài nối, bạn ôn từng cặp dưới dạng chọn đáp án.
+
+Thử mở lại câu về chuyến tàu. Nếu lúc ấy bạn đã ngồi yên trong toa và mải đọc đến mức đi quá ga, bạn sẽ nhắn **乗り過ごした**. Còn nếu đứng ngoài sân ga nhìn cửa vừa khép lại, đó là **乗り遅れた**. Lần tới, hãy nhớ xem mình ở phía nào của cánh cửa.
 
 ### Sáu lựa chọn trên trang chủ
 
@@ -1360,12 +1441,27 @@ Mốc mặc định là **100**. Lần tra đầu tiên được ghi nhận thư
 
 **Tại sao hai lần đúng lại cộng khác nhau?** Điểm thay đổi theo loại câu hỏi, mức hiện tại và thời gian từ lần tương tác trước. Trả lời đúng ngay sau khi nhìn đáp án có trọng số nhỏ hơn việc nhớ lại sau vài ngày. Trả lời sai liên tiếp có thể bị trừ nhiều hơn. Thanh trượt cho phép tự điều chỉnh, thao tác đó được ghi riêng với lần tra và câu trả lời.
 
+<a name="so-thanh-thao"></a>
+
+### “Từ này thì cho mình nghỉ ôn được rồi”
+
+Bạn đã dùng **乗り遅れる** mấy lần trong tuần mà chẳng cần mở sổ. Riêng **乗り過ごす** thì vẫn phải nghĩ. Bạn có thể để hai từ cạnh nhau trong sổ và chỉ cho một từ nghỉ ôn.
+
+1. Chạm **dấu tích tròn** trên thẻ tra cứu của 乗り遅れる, hoặc thêm từ vào sổ **Thành thạo**. Nền trắng chuyển sang xanh. Điểm của từ lên **200**.
+2. Ở những bài tập thông thường, từ đang có đúng 200 điểm sẽ không được chọn làm đáp án đúng, dù đạt mốc đó do luyện tập, chỉnh tay hay đánh dấu. Bạn vẫn có thể thấy nó trong các phương án nhiễu. Kết quả làm bài vẫn được ghi lại.
+3. Muốn thử trí nhớ sau một thời gian, mở **Thành thạo → Kiểm tra ngẫu nhiên** hoặc chọn riêng vài từ để tạo bài. Các mục đủ dữ liệu có cơ hội như nhau, mỗi mục được hỏi một lần trong lượt. Cuối lượt, bạn có thể luyện lại những từ vừa sai.
+4. Nếu lỡ đánh dấu, chạm lại dấu tích hoặc bỏ từ khỏi sổ. Với nhiều từ, chọn **Khôi phục điểm cũ**. Điểm trở về đúng mức trước khi đánh dấu, kể cả khi bạn đã tra hoặc làm bài với từ ấy trong thời gian đó.
+
+Mức **160–200** trong bảng là một khoảng thống kê. Quy tắc cho từ nghỉ ôn chỉ áp dụng ở đúng **200**.
+
 ### Dùng số liệu để chọn việc tiếp theo
 
 1. Trên trang chủ, mở **Hành trình học → Chi tiết**. Trong **Thống kê học tập**, xem thời gian học và nhóm từ cần ôn.
 2. Chạm một ngày để vào [Lịch sử đã lọc](#lich-su). Nếu nhớ nội dung nhưng quên từ, chuyển sang **Bài đọc**. Nếu chỉ nhớ một chữ, thử **Kanji**.
 3. Mở nhóm **Cần ôn** trong **Vốn từ**. Chạm một từ để xem hồ sơ hoặc bấm hình sổ để tự chọn nơi lưu.
 4. Trong **Hồ sơ từ**, tìm **Ngữ cảnh đã gặp** và xem lại câu trả lời sai. Nếu bạn hiểu nghĩa nhưng đọc sai, tạo lượt kiểm tra **Cách đọc** cho đúng nhóm từ đó.
+
+**Vì sao cùng một ngày lại đổi màu khi bạn vuốt lịch?** Bản đồ nhiệt lấy ngày có tổng số mục từ, Kanji và bài đọc cao nhất trong khoảng đang xem làm mốc đậm nhất. Khi đổi khoảng ngày, thang màu cũng đổi theo. Muốn so hai tuần, hãy mở số liệu từng ngày. Thử đặt một mục tiêu nhỏ cho tuần tới, chẳng hạn kể lại được chuyện chuyến tàu mà không cần tra hai động từ ấy. Khi xem lại thành tích, hãy xem cả những câu mình đã sửa đúng.
 
 **Theo dõi tiến độ từ lịch học đến từng từ**
 
@@ -1430,6 +1526,8 @@ Các tên ở cột trái là ví dụ về trường bạn tự tạo trong Ank
 
 Dùng **Xuất có xem trước** cho những từ có nhiều nghĩa. Nếu thẻ đã đúng mẫu, **Xuất ngay** giúp bạn thêm từ trong lúc đọc mà không cần sửa từng trường. Với 点検, thử giữ duy nhất câu **作業を始める前に機械を点検します。** ở mặt sau.
 
+Khi học xen kẽ tiếng Anh và tiếng Nhật, hãy lưu hai cấu hình. Nhấn giữ nút thêm nhanh để chọn cấu hình cho chiều tra hiện tại. Kiểm tra bộ thẻ đích ngay khi đổi chiều, nhất là khi bạn vừa chuyển từ một câu trên web sang một mục trong từ điển.
+
 **Chọn cấu hình Anki riêng cho chiều Anh → Nhật**
 
 <p align="center">
@@ -1476,6 +1574,7 @@ Vào **⋮ → Nhập từ điển**. Chọn **Nhập từ tệp** để chọn 
 | Gói **Himalaya ZIP / DB** | Nhập bộ cơ bản hoặc từng gói chuyên sâu. Chỉ chọn cơ sở dữ liệu đúng định dạng của Himalaya. |
 | Từ điển **Yomitan ZIP** | Chọn tệp ZIP. Đọc danh sách bộ tìm thấy và đánh dấu bộ muốn cài. |
 | Từ điển **Lingoes LD2** | Chọn tệp LD2. Sau khi nhập, tra thử một từ đặc trưng để kiểm tra nội dung. |
+| Từ điển **EPWING** | Chọn ZIP EPWING dạng văn bản có CATALOGS và DATA/HONMON không nén nội bộ. Sau khi nhập, thử tra một mục bạn đã biết để kiểm tra cách hiển thị. |
 | ZIP chứa nhiều bộ | Đọc danh sách sau khi quét. Khi có bản trùng, kiểm tra từng bộ trước khi chọn **Thay thế**. |
 
 Nếu đã cài nhưng chưa thấy thẻ, kiểm tra công tắc, chiều tra và một từ chắc chắn có trong bộ. Có thể xem lại các bộ đã cài ở **Sắp xếp màn hình tra cứu → Dữ liệu cơ bản và gói cũ**.
@@ -1483,6 +1582,8 @@ Nếu đã cài nhưng chưa thấy thẻ, kiểm tra công tắc, chiều tra v
 ### Thêm một nguồn web riêng
 
 Có một trang chuyên ngành bạn tin dùng, nhưng cứ đến tên linh kiện là phải mở trình duyệt rồi gõ lại cả mã và tên tiếng Nhật. Nếu trang ấy đặt từ khóa trong địa chỉ tìm kiếm, bạn có thể đưa nó vào trang tra cứu của mình.
+
+Với từng nguồn, bạn có thể chọn mở trong trình duyệt Himalaya hoặc ngay trên trang tra từ. Hãy thử với **Kotobank**. Nếu muốn xem thêm **ALC**, **Mazii** hoặc **Weblio**, kiểm tra xem nguồn đã được bật chưa. Để nguồn ít dùng ở chế độ tải theo yêu cầu giúp bạn tự chọn lúc nào cần gửi từ khóa ra ngoài.
 
 Mở **Nhập từ điển → Thêm từ điển online**. Dùng **Chọn từ điển có sẵn** hoặc tự nhập tên và địa chỉ HTTPS.
 
@@ -1628,9 +1729,9 @@ Sau khi chấm, chọn một đáp án sai và chỉ ra đúng một từ trong 
 
 ## 22 · Đã dùng Yomigotae v52? Bắt đầu từ đây
 
-Nếu đã từng dùng Yomigotae, có lẽ bạn vẫn nhớ vị trí một vài nút bằng ngón tay. Bảng này giúp bạn tìm lại những việc quen thuộc trong Himalaya. Khi chuyển máy, hãy bắt đầu với [bản sao dữ liệu](#sao-luu) để mang theo cả những sổ đã dành công tạo.
+Hãy thử bắt đầu từ một việc bạn đã quen tay ở Yomigotae. Nếu vừa đổi máy, [sao lưu dữ liệu](#sao-luu) trước để mang theo những sổ bạn đã dành công tạo. Nếu vẫn dùng máy cũ, thử mở ngay một sổ quen, đổi từ **Văn viết** sang **Văn nói** rồi xem những từ nào lên đầu.
 
-| Điều bạn muốn làm | Cách làm trong Himalaya v64 |
+| Điều bạn muốn làm | Cách làm trong Himalaya v79 |
 |---|---|
 | Cài lại ứng dụng | [Cài APK và nhập gói cơ bản](#bat-dau). Có thể cài thêm từng bộ riêng. |
 | Tìm chữ chỉ nhớ âm Việt | [Chọn Hán Việt → Kanji](#tra-tu). |
@@ -1639,9 +1740,14 @@ Nếu đã từng dùng Yomigotae, có lẽ bạn vẫn nhớ vị trí một v�
 | Tăng tốc độ đọc | [Speed reader](#reader) tô theo nhịp bạn chọn. |
 | Tạo câu hỏi N1 | [Chọn đoạn hoặc liên kết](#bao-ai). Năm mẫu AI chỉnh riêng được. |
 | Tìm lại bài đã học hôm trước | [Chạm ngày trong Thống kê](#lich-su) rồi mở **Bài đọc**. |
-| Lưu vào sổ khác | [Chọn sổ tay](#so-tay) mỗi lần lưu, kể cả khi vừa dùng một sổ khác. |
+| Lưu vào sổ khác | Mở [hộp chọn sổ](#so-tay) để đổi nơi lưu. Dùng thêm nhanh khi muốn tiếp tục với sổ gần nhất. |
 | Chia sổ lớn hoặc gộp hai chủ đề | [Chọn các sổ](#so-tay) để hiện thanh thao tác ở đáy màn hình. |
 | Học từ vựng và Kanji cùng lượt | [Trắc nghiệm hoặc Nối từ](#luyen-tap), chọn nghĩa, cách đọc hoặc âm Hán Việt. |
+| Đọc ngay trong ứng dụng và lưu trang đang xem | [Trình duyệt Himalaya](#web70) hỗ trợ chọn chữ, tra tại chỗ và đánh dấu trang. |
+| Nhận một bộ tài liệu của lớp | [Mở ZIP thư viện](#thu-vien) rồi sao chép những từ muốn giữ. |
+| Chọn từ để luyện giao tiếp | [Sắp xếp theo tần suất văn nói](#tan-suat) trong sổ cá nhân hoặc thư viện. |
+| Tìm bài vừa làm sai hoặc đóng dở | [Xem lại và luyện tập thêm](#luyen-them). |
+| Tạm cho một từ nghỉ ôn | [Đánh dấu Thành thạo](#so-thanh-thao) và khôi phục điểm cũ khi cần. |
 
 <a name="su-co"></a>
 
@@ -1668,7 +1774,7 @@ Bạn có thể thử lại bằng **学校** trước. Nếu từ này hiện �
 Mở **⋮ → Chẩn đoán**. Khi báo lỗi, chỉ gửi ví dụ có thể chia sẻ. Che tên riêng, nội dung cá nhân và liên kết nội bộ trong ảnh.
 
 ```text
-Himalaya v64 · Android … · Máy …
+Himalaya v79 · Android … · Máy …
 Mở từ trang chủ / Search qua Chia sẻ / Reader …
 Từ hoặc câu thử …
 Các bước dẫn đến lỗi …
@@ -1701,4 +1807,4 @@ Lúc bắt đầu đọc, mình đi tìm nghĩa của **心残り**. Đến đâ
 
 Mình mong Himalaya có thể giúp bạn cả hai lần. Lần đầu, để hiểu điều người khác viết. Lần sau, để nói được điều mình đã để trong lòng từ lâu.
 
-[Quay lại đầu trang](#dau-trang)　·　[Mục lục](#muc-luc)　·　[Mã nguồn v64-r4](https://github.com/quyhoang/Yomigotae/tree/v64-r4)
+[Quay lại đầu trang](#dau-trang)　·　[Mục lục](#muc-luc)　·　[Mã nguồn v79](https://github.com/quyhoang/Yomigotae/tree/32789298a6e24830ec22288fc908884d0122886e)
