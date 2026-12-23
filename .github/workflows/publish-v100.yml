@@ -1,0 +1,48 @@
+name: Publish signed Himalaya v100
+on:
+  push:
+    branches: [publish-v100]
+    paths: ['.github/workflows/publish-v100.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'quyhoang/Himalaya' && github.ref == 'refs/heads/publish-v100'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHA: 5a7fb1cae1290e1c778108b398e2a87e16ac66752da2a08d5467153af092ef9d
+      TARGET: 5c8f15fa9ab826d336483bef9122c1b19ec02881
+    steps:
+      - name: Receive only the verified v100 release asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          trap 'rm -f recipient.key address.txt payload.der' EXIT
+          openssl req -x509 -newkey rsa:3072 -nodes -days 1 -subj '/CN=Himalaya-v100' -keyout recipient.key -out recipient.crt 2>/dev/null
+          base="repos/$GITHUB_REPOSITORY/contents"
+          gh api -X PUT "$base/recipient-$GITHUB_RUN_ID.crt" -f message="Public certificate for v100 publishing job $GITHUB_RUN_ID" -f branch=publish-v100 -f content="$(base64 -w0 recipient.crt)" >response.json || echo "Checking certificate commit"
+          for i in {1..150}; do
+            if gh api "$base/delivery-$GITHUB_RUN_ID.txt?ref=publish-v100" -H 'Accept: application/vnd.github.raw+json' >delivery.txt 2>/dev/null && grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt; then break; fi
+            sleep 5
+          done
+          base64 -d delivery.txt >payload.der
+          openssl cms -decrypt -binary -inform DER -in payload.der -recip recipient.crt -inkey recipient.key -out address.txt
+          grep -Eq '^https://release-assets\.githubusercontent\.com/github-production-release-asset/[0-9]+/' address.txt
+          curl --proto '=https' -fs --max-time 120 --output Himalaya.apk "$(cat address.txt)"
+          echo "$SHA  Himalaya.apk" | sha256sum -c -
+          gh release create v100 -R "$GITHUB_REPOSITORY" --target "$TARGET" --title 'Himalaya v100' --notes 'Bản cập nhật cho cả hai hồ sơ. Giữ định dạng hỗ trợ khi nhập LD2, Yomitan và EPWING. Chạm chữ trong bài tập để xem cách đọc, nhấn giữ để mở trình đơn, chạm khoảng trống để chọn đáp án. Điều chỉnh thứ tự từ điển mặc định và thời gian xem lại câu đúng. Với bộ đã nhập ở bản cũ, nhập lại tệp gốc nếu cần phục hồi định dạng.' --latest Himalaya.apk
+      - name: Verify public metadata and download
+        run: |
+          set -euo pipefail
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e --arg sha "sha256:$SHA" '.tag_name=="v100" and (.draft==false) and (.prerelease==false) and .assets[0].size<=268435456 and (.assets|length)==1 and .assets[0].name=="Himalaya.apk" and .assets[0].digest==$sha' &&
+              curl -fsSL --proto '=https' "https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk" -o public.apk && echo "$SHA  public.apk" | sha256sum -c -; then exit 0; fi
+            sleep 5
+          done
+          exit 1
+
+
