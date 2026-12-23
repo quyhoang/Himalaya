@@ -1,0 +1,49 @@
+name: Publish signed Himalaya v102
+on:
+  push:
+    branches: [publish-v102]
+    paths: ['.github/workflows/publish-v102.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'quyhoang/Himalaya' && github.ref == 'refs/heads/publish-v102'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHA: 9e60e39f4f24564a95f830771852d123c2b6db4716b271ee9fd7ab380f6d57a6
+      TARGET: 5c8f15fa9ab826d336483bef9122c1b19ec02881
+    steps:
+      - name: Receive only the verified v102 release asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          trap 'rm -f recipient.key address.txt payload.der' EXIT
+          openssl req -x509 -newkey rsa:3072 -nodes -days 1 -subj '/CN=Himalaya-v102' -keyout recipient.key -out recipient.crt 2>/dev/null
+          base="repos/$GITHUB_REPOSITORY/contents"
+          gh api -X PUT "$base/recipient-$GITHUB_RUN_ID.crt" -f message="Public certificate for v102 publishing job $GITHUB_RUN_ID" -f branch=publish-v102 -f content="$(base64 -w0 recipient.crt)" >response.json || echo "Checking certificate commit"
+          for i in {1..150}; do
+            if gh api "$base/delivery-$GITHUB_RUN_ID.txt?ref=publish-v102" -H 'Accept: application/vnd.github.raw+json' >delivery.txt 2>/dev/null && grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt; then break; fi
+            sleep 5
+          done
+          grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt || { echo 'No release file received'; exit 1; }
+          base64 -d delivery.txt >payload.der
+          openssl cms -decrypt -binary -inform DER -in payload.der -recip recipient.crt -inkey recipient.key -out address.txt
+          grep -Eq '^https://release-assets\.githubusercontent\.com/github-production-release-asset/[0-9]+/' address.txt
+          curl --proto '=https' -fs --max-time 120 --output Himalaya.apk "$(cat address.txt)"
+          echo "$SHA  Himalaya.apk" | sha256sum -c -
+          gh release create v102 -R "$GITHUB_REPOSITORY" --target "$TARGET" --title 'Himalaya v102' --notes 'Bấm bút chì để ghi chú. Nhấn giữ để hiện hoặc ẩn nút sửa nghĩa ở từng từ điển. Cài thời gian chờ sau khi trả lời đúng cho mọi dạng câu hỏi trong Cài đặt chung.' --latest Himalaya.apk
+      - name: Verify public metadata and download
+        run: |
+          set -euo pipefail
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e --arg sha "sha256:$SHA" '.tag_name=="v102" and (.draft==false) and (.prerelease==false) and .assets[0].size<=268435456 and (.assets|length)==1 and .assets[0].name=="Himalaya.apk" and .assets[0].digest==$sha' &&
+              curl -fsSL --proto '=https' "https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk" -o public.apk && echo "$SHA  public.apk" | sha256sum -c -; then exit 0; fi
+            sleep 5
+          done
+          exit 1
+
+
