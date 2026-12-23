@@ -29,6 +29,7 @@ jobs:
             if gh api "$base/delivery-$GITHUB_RUN_ID.txt?ref=publish-v100" -H 'Accept: application/vnd.github.raw+json' >delivery.txt 2>/dev/null && grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt; then break; fi
             sleep 5
           done
+          grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt || { echo 'No release file received'; exit 1; }
           base64 -d delivery.txt >payload.der
           openssl cms -decrypt -binary -inform DER -in payload.der -recip recipient.crt -inkey recipient.key -out address.txt
           grep -Eq '^https://release-assets\.githubusercontent\.com/github-production-release-asset/[0-9]+/' address.txt
