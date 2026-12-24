@@ -10,6 +10,10 @@
 
 Mở **Ước lượng vốn từ** trong hồ sơ bạn muốn xem. Bài tiếng Anh lấy mẫu theo tần suất tiếng Anh. Bài tiếng Nhật dùng dữ liệu tiếng Nhật. Khi chuyển từ một cuộc trò chuyện sang bài báo, hãy xem riêng phần văn nói và văn viết. Bạn có thể quen cách người ta kể chuyện lỡ tàu mà vẫn chưa quen lời thông báo của nhà ga.
 
+Từ v110, mở **Hành trình học** trên trang chủ để xem ước lượng cập nhật từ lịch sử trả lời của hồ sơ hiện tại. Mỗi từ có trong bảng tần suất chỉ được tính một lần ở dòng **Đã kiểm tra**, kể cả khi bạn luyện đi luyện lại. Câu trả lời cũ giảm dần ảnh hưởng theo thời gian. Bạn vẫn có thể làm bài **Ước lượng vốn từ** để hiệu chỉnh kết quả.
+
+Các số **7 ngày** và **30 ngày** cho biết mức thay đổi so với lần ghi nhận gần nhất vào hoặc trước mốc đó. Dấu **—** nghĩa là chưa có dữ liệu để so sánh. Tiếng Nhật dùng hai bảng tần suất riêng. Tiếng Anh dùng chung một bảng và đặt trọng số cao hơn cho câu nghe khi ước lượng văn nói. Chỉ số này phản ánh khả năng nhận biết từ, chưa đo khả năng tự nói.
+
 Hãy so kết quả sau một thời gian học trong cùng ngôn ngữ và cùng loại bài. Con số ước lượng không phải tổng số lần bạn mở từ điển. Muốn biết một từ riêng lẻ đang tiến bộ thế nào, hãy chạm vào vòng điểm của chính từ ấy.
 
 
