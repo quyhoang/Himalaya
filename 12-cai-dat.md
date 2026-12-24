@@ -4,6 +4,8 @@
 
 <a name="cai-dat"></a>
 
+Trong v109, vào **Câu hỏi và kiểm tra** để mở thư viện tài nguyên, đổi thời gian chờ và bật gợi ý khi làm bài. Với hồ sơ Nhật, bạn có thể chọn furigana và âm Hán Việt. Với hồ sơ Anh, bạn có thể chọn IPA và nghĩa sau khi trả lời. Chọn nguồn báo ở **Từ điển và tra cứu**. Mục **Nhập xuất dữ liệu** chứa các chức năng sao lưu và khôi phục.
+
 ## 18 · Tự sắp xếp trang tra cứu
 
 <a name="tra-online"></a>

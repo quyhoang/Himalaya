@@ -6,30 +6,28 @@
 
 ## 19 · Sao lưu, khôi phục và đổi điện thoại
 
-### Hai hồ sơ, hai tệp cần nhớ
+### Cả hai hồ sơ trong một ZIP
 
-Nếu học cả hai tiếng, hãy xuất riêng từng hồ sơ trong **⋮ → Nhập xuất dữ liệu**. Với tiếng Anh, giữ tệp **Himalaya-English.json**. Với tiếng Nhật, làm theo bảng ZIP bên dưới. Khi đổi máy, mở đúng hồ sơ trước khi nhập tệp tương ứng. Giữ riêng những bộ từ điển đã tải và thử mở một sổ ở mỗi bên trước khi xóa bất cứ thứ gì trên máy cũ.
+Mở **⋮ → Nhập xuất dữ liệu → Sao lưu và khôi phục**. Chọn **Sao lưu lên Google Drive**. Trong cửa sổ Android, mở danh sách vị trí, chọn Drive, tài khoản, thư mục rồi bấm **Lưu**. Nếu chưa thấy Drive, hãy cài và đăng nhập ứng dụng Google Drive. Bạn cũng có thể chọn thư mục trên điện thoại. Himalaya chỉ ghi tệp khi bạn yêu cầu. Hãy kiểm tra Drive đã tải xong trước khi đổi máy.
 
+ZIP lưu dữ liệu hai hồ sơ, thư viện TXT, các thiết lập và dữ liệu chỉnh sửa từ điển. Tích **Kèm từ điển nhập ngoài** nếu cần cả các bộ đã nhập. Tệp có thể lớn và không mã hóa. Chỉ lưu trong thư mục riêng. Giữ riêng gói dữ liệu cơ bản, sách gốc và bộ sưu tập AnkiDroid.
 
-Trước khi trao chiếc điện thoại cũ cho người khác, hãy thử mở trên máy mới một sổ bạn quý nhất. Chọn một từ từng tra nhiều lần, xem lại lịch sử và tìm một bài đọc đã lưu. Ba việc ấy giúp bạn biết dữ liệu mình cần thực sự đã sang máy mới.
+### Chuyển máy mà vẫn có bản dự phòng
 
-Nếu chưa bắt đầu chuyển, hãy giữ nguyên ứng dụng trên máy cũ và làm lần lượt theo phần dưới đây.
+1. Trên máy mới, cài Himalaya, nhập các gói cơ bản cần thiết và sao lưu dữ liệu đang có.
+2. Chọn **Khôi phục từ Google Drive** rồi chọn ZIP bạn đã tạo. Bạn có thể bỏ chọn các nhóm muốn giữ nguyên. Thư viện TXT là một nhóm chung cho hai hồ sơ.
+3. **Nhập gộp** giữ các khóa hoặc tệp đang có khi trùng và thêm các mục mới trong sổ, lịch sử, hoạt động và thư viện TXT. **Thay thế** xóa dữ liệu hiện tại thuộc các nhóm đã chọn rồi dùng dữ liệu trong ZIP.
+4. Sau khi ứng dụng đóng, mở lại để hoàn tất. Kiểm tra sổ tay, điểm học, ghi chú, bài đọc và một tệp TXT ở cả hai hồ sơ. Nếu cần, chọn **Hoàn tác lần khôi phục trước** trong phần sao lưu, chọn nhóm và bấm **Thay thế**. Bản dự phòng gần nhất chỉ nằm trên thiết bị này.
+
+### Bản sao cũ và trao đổi từng phần
+
+Với bản sao riêng từng hồ sơ, chuyển sang đúng hồ sơ trước khi nhập. Dùng mục nhập hồ sơ cũ trong **Nhập xuất dữ liệu** cho định dạng cũ.
 
 | Bạn cần mang theo | Xuất trên máy cũ | Nhập trên máy mới |
 |---|---|---|
 | Một danh sách từ | Trong sổ → **Xuất CSV / TXT** | Tạo sổ từ tệp hoặc **Nhập CSV / TXT** trong sổ |
 | Mọi sổ tay | **⋮ → Nhập xuất dữ liệu → Xuất tất cả sổ tay** | **⋮ → Nhập xuất dữ liệu → Nhập tất cả sổ tay**, chọn ZIP tương ứng |
 | Danh sách đã tra | **⋮ → Nhập xuất dữ liệu → Xuất lịch sử** hoặc **Xuất TXT** trong lịch sử | **⋮ → Nhập xuất dữ liệu → Nhập lịch sử**. Với TXT mỗi dòng một từ, dữ liệu ngày cũ không đầy đủ như bản sao có lịch sử. |
-| Hồ sơ, điểm, Reader, sổ, lịch sử, ví dụ đã lưu và thiết lập | **⋮ → Nhập xuất dữ liệu → Xuất toàn bộ dữ liệu** | **⋮ → Nhập xuất dữ liệu → Nhập toàn bộ dữ liệu**, chọn ZIP do Himalaya tạo |
-
-### Chuyển máy mà vẫn có bản dự phòng
-
-1. Trên máy cũ, **Xuất toàn bộ dữ liệu** và đặt tên có ngày. Đợi báo hoàn tất. Giữ bản sao ở nơi riêng tư, kiểm tra tệp có dung lượng khác 0.
-2. Giữ riêng gói cơ bản, tệp từ điển đã nhập, sách gốc và bộ sưu tập AnkiDroid. Xuất thêm **cấu hình từ điển** nếu muốn tái sử dụng bố cục.
-3. Trên máy mới, cài Himalaya và nhập dữ liệu cơ bản. Nếu máy mới đã có lịch sử hoặc sổ riêng, sao lưu máy đó trước.
-4. Chọn **⋮ → Nhập xuất dữ liệu → Nhập toàn bộ dữ liệu**, mở ZIP và xem số sổ, số mục đã tra, hoạt động. Chọn cách xử lý cho sổ tay và cho lịch sử, hồ sơ, Reader.
-5. Bấm **Tiếp tục**. Đọc lại **Xác nhận khôi phục** trước khi bấm **Khôi phục**. Chọn **Gộp** nếu cần giữ dữ liệu ở hai máy. **Thay thế** có thể xóa dữ liệu cũ thuộc nhóm đã chọn. Thiết lập có thể đổi theo tệp ngay cả khi gộp.
-6. Mở một sổ, một hồ sơ có điểm và một bài đọc. Nhập lại các từ điển còn thiếu, thử giọng đọc và xuất một thẻ Anki. Giữ máy cũ cho tới khi đã đối chiếu xong.
 
 **Ghép sổ** tạo một sổ mới từ các sổ đang có. **Gộp bản sao** dùng khi khôi phục dữ liệu từ tệp. Hai thao tác này có phạm vi khác nhau.
 
