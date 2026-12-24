@@ -16,6 +16,8 @@ Chạm **Tạo bài** nếu bạn muốn tự viết hoặc dán đoạn văn. G
 
 Nhấn giữ rồi kéo để chọn hơn 40 từ trong menu chọn văn bản của Himalaya. Chạm **＋TXT** để mở trình soạn với nội dung đã chọn. Nhập tên bài, sửa nếu cần và chạm **Lưu**.
 
+Trong **Văn bản của bạn**, chạm **Chọn bài từ thư viện tài nguyên**. Tìm theo tên rồi nhấn **Chọn bài**. Bạn cũng có thể đọc trước rồi nhấn **Chọn bài này**. Văn bản xuất hiện trong ô nhập để bạn sửa trước khi tạo câu hỏi. Nếu đã dán một đoạn khác, ứng dụng hỏi trước khi thay. Với bài dài hơn 100.000 ký tự, hãy rút gọn đoạn cần học. Nội dung gốc trong thư viện vẫn được giữ nguyên.
+
 Bạn cũng có thể chọn nguồn ngay khi mở bài tập.
 
 - **Điền 4 từ liên tiếp** dùng câu ví dụ trong thư viện, bài báo hoặc TXT. Chọn câu có ít nhất sáu từ, trong đó có bốn từ khác nhau liền nhau.
