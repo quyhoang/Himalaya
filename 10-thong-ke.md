@@ -6,6 +6,14 @@
 
 ## 16 · Điểm thành thạo, hồ sơ và thống kê
 
+### Theo dõi tiến bộ từ v111
+
+Chạm **Hành trình học** để xem tổng quan và bản đồ nhiệt. Bên dưới, chạm mục tiêu để sửa số từ văn viết bạn muốn đạt. Chọn 7, 30 hoặc 90 ngày rồi chạm vào biểu đồ để xem từng ngày. Biểu đồ tích lũy tính mỗi từ vào lần đầu bạn trả lời đúng. Dự báo vốn từ văn viết ngoại suy từ hai mốc cách nhau 30–90 ngày. Đây là ước tính theo xu hướng hiện tại.
+
+**Tiến lên nào** phối hợp ôn tập và câu hỏi mới. Bạn có thể bấm Dừng bất cứ lúc nào. **Thử thách chính mình** chọn các câu có đủ đáp án trong lịch sử tính đến mốc 7, 30 hoặc 90 ngày trước.
+
+Trong **Reader**, cuộn qua ô dán để xem bài đã tải trong phiên. Bộ nhớ tạm giữ tối đa 64 bài cho hai hồ sơ và có thể mất khi ứng dụng bị đóng. Gợi ý đọc lại dùng lịch sử đã lưu và ước tính số từ còn cần tra dựa trên điểm thành thạo.
+
 ### Mình biết mấy nghìn từ, sao bài này vẫn khó?
 
 Mở **Ước lượng vốn từ** trong hồ sơ bạn muốn xem. Bài tiếng Anh lấy mẫu theo tần suất tiếng Anh. Bài tiếng Nhật dùng dữ liệu tiếng Nhật. Khi chuyển từ một cuộc trò chuyện sang bài báo, hãy xem riêng phần văn nói và văn viết. Bạn có thể quen cách người ta kể chuyện lỡ tàu mà vẫn chưa quen lời thông báo của nhà ga.
