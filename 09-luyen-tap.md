@@ -10,7 +10,9 @@
 
 ### Tự chọn bài đọc để luyện tập
 
-Từ v108, mở **Menu → Thư viện tài nguyên câu hỏi → Nhập tệp TXT**. Mỗi tệp được lưu thành một bài trên máy trong hồ sơ đang dùng. Chạm **Mở bài** để đọc lại. Nếu hai bài trùng tên, bài nhập gần nhất nằm trên cùng.
+Từ v108, mở **Menu → Thư viện tài nguyên câu hỏi → Nhập TXT**. Mỗi tệp được lưu thành một bài trên máy trong hồ sơ đang dùng. Chạm **Đọc bài** để đọc lại. Nếu hai bài trùng tên, bài nhập gần nhất nằm trên cùng.
+
+Chạm **Tạo bài** nếu bạn muốn tự viết hoặc dán đoạn văn. Gõ tên vào ô tìm kiếm để lọc danh sách. Trên mỗi thẻ, bạn có thể đọc hai dòng đầu và chọn **Luyện tập** để bắt đầu. Nút **⋮** mở các lựa chọn sửa tên, sửa nội dung hoặc xóa bài. Khi xác nhận xóa, chỉ bản lưu trong thư viện bị xóa. Tệp TXT ban đầu trên máy vẫn còn.
 
 Bạn cũng có thể chọn nguồn ngay khi mở bài tập.
 
