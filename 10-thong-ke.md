@@ -10,7 +10,9 @@
 
 Chạm **Hành trình học** để xem tổng quan và bản đồ nhiệt. Bên dưới, chạm mục tiêu để sửa số từ văn viết bạn muốn đạt. Chọn 7, 30 hoặc 90 ngày rồi chạm vào biểu đồ để xem từng ngày. Biểu đồ tích lũy tính mỗi từ vào lần đầu bạn trả lời đúng. Dự báo vốn từ văn viết ngoại suy từ hai mốc cách nhau 30–90 ngày. Đây là ước tính theo xu hướng hiện tại.
 
-Trong v112, chọn **Những từ sắp quên** hoặc **Thử thách chính mình** ở lưới bên dưới thẻ ước lượng. Bạn có thể thử lại câu hỏi đã lưu đến mốc 7, 30 hoặc 90 ngày trước.
+Từ v113, chọn **Những từ sắp quên** ở lưới bên dưới thẻ ước lượng. Sau mỗi lần trả lời đúng liên tiếp, thời gian chờ tính từ lần trả lời gần nhất lần lượt là 1 ngày, 1 tuần, 1 tháng, 6 tháng và 1 năm. Từ lần đúng thứ năm trở đi, khoảng cách giữ ở 1 năm. Trả lời sai đưa từ về mốc 1 ngày.
+
+Trong **Thử thách chính mình**, bạn có thể thử lại câu hỏi đã lưu đến mốc 7, 30 hoặc 90 ngày trước.
 
 ### Reader ngoại tuyến từ v112
 
