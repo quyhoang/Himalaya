@@ -20,7 +20,12 @@ Trong ⚙, chọn số bài tải tự động mỗi ngày (mặc định 5, nh�
 
 ### Thư viện cho người mới
 
-Mỗi hồ sơ có 100 từ theo 10 chủ đề. Tiếng Anh có thêm 3.000 từ theo tần suất từ bảng sample của Himalaya. Mục Oxford 3000 riêng mở PDF của Oxford. Để nhập bản cá nhân, dán văn bản đã sao chép từ PDF hoặc danh sách mỗi từ một dòng, kiểm tra số mục và xác nhận lưu. Việc tách văn bản PDF có thể bỏ sót mục.
+Mỗi hồ sơ có 100 từ theo 10 chủ đề. Tiếng Anh có thêm hai danh sách độc lập.
+
+- 3.000 từ theo tần suất của Himalaya, lấy từ bảng sample lọc theo từ điển từ [wordfreq 3.1.1 của Robyn Speer](https://github.com/rspeer/wordfreq), chia thành các sổ theo thứ hạng.
+- [NGSL 1.2](https://www.newgeneralservicelist.com/new-general-service-list) của Charles Browne, Brent Culligan và Joseph Phillips, gồm 2.809 mục được xếp theo thứ hạng và chia thành các sổ tối đa 250 từ.
+
+Hai danh sách được điều chỉnh và phân phối theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Mình biết mấy nghìn từ, sao bài này vẫn khó?
 
