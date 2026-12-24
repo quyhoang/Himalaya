@@ -8,6 +8,21 @@
 
 <a name="lien-tuong"></a>
 
+### Tự chọn bài đọc để luyện tập
+
+Từ v108, mở **Menu → Thư viện tài nguyên câu hỏi → Nhập tệp TXT**. Mỗi tệp được lưu thành một bài trên máy trong hồ sơ đang dùng. Chạm **Mở bài** để đọc lại. Nếu hai bài trùng tên, bài nhập gần nhất nằm trên cùng.
+
+Bạn cũng có thể chọn nguồn ngay khi mở bài tập.
+
+- **Điền 4 từ liên tiếp** dùng câu ví dụ trong thư viện, bài báo hoặc TXT. Chọn câu có ít nhất sáu từ, trong đó có bốn từ khác nhau liền nhau.
+- **Sắp xếp câu** dùng bài báo hoặc TXT. Chọn một đoạn có ít nhất bốn câu liên tiếp, khác nhau và có dấu kết câu.
+
+Thử lưu đoạn sau thành tệp TXT rồi mở trong hồ sơ tiếng Anh.
+
+> I left home early this morning. I walked to the station. The train had just arrived. I found a seat by the window.
+
+Chạm vào thẻ theo thứ tự, chạm lại để bỏ chọn rồi bấm **Xác nhận**. Nếu không có câu phù hợp, chọn **Đổi nguồn**. Dùng tệp UTF-8 hoặc UTF-16 có BOM, tối đa 1 MB và 450.000 ký tự.
+
 ### Một chiếc ghế trống trên tàu
 
 Trước khi đọc tiếp, bạn thử làm một câu **Liên tưởng**.
