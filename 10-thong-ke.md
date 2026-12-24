@@ -6,13 +6,21 @@
 
 ## 16 · Điểm thành thạo, hồ sơ và thống kê
 
-### Theo dõi tiến bộ từ v111
+### Theo dõi tiến bộ
 
 Chạm **Hành trình học** để xem tổng quan và bản đồ nhiệt. Bên dưới, chạm mục tiêu để sửa số từ văn viết bạn muốn đạt. Chọn 7, 30 hoặc 90 ngày rồi chạm vào biểu đồ để xem từng ngày. Biểu đồ tích lũy tính mỗi từ vào lần đầu bạn trả lời đúng. Dự báo vốn từ văn viết ngoại suy từ hai mốc cách nhau 30–90 ngày. Đây là ước tính theo xu hướng hiện tại.
 
-**Tiến lên nào** phối hợp ôn tập và câu hỏi mới. Bạn có thể bấm Dừng bất cứ lúc nào. **Thử thách chính mình** chọn các câu có đủ đáp án trong lịch sử tính đến mốc 7, 30 hoặc 90 ngày trước.
+Trong v112, chọn **Những từ sắp quên** hoặc **Thử thách chính mình** ở lưới bên dưới thẻ ước lượng. Bạn có thể thử lại câu hỏi đã lưu đến mốc 7, 30 hoặc 90 ngày trước.
 
-Trong **Reader**, cuộn qua ô dán để xem bài đã tải trong phiên. Bộ nhớ tạm giữ tối đa 64 bài cho hai hồ sơ và có thể mất khi ứng dụng bị đóng. Gợi ý đọc lại dùng lịch sử đã lưu và ước tính số từ còn cần tra dựa trên điểm thành thạo.
+### Reader ngoại tuyến từ v112
+
+Cuộn qua ô dán để đến **Báo của tôi**. Chạm RSS để thêm địa chỉ nguồn HTTPS hoặc gán danh mục. Dùng ↻ để tải thủ công. Mỗi hồ sơ giữ mặc định 100 bài thông thường, tối đa 500. Dấu sao giữ bài riêng trong nhóm yêu thích. Nhấn giữ để chọn nhiều bài và xóa. Mở ⋮ để luyện điền từ hoặc sắp xếp câu từ chính bài đó.
+
+Trong ⚙, chọn số bài tải tự động mỗi ngày (mặc định 5, nhập 0 để tắt). Android bố trí lịch chạy nền khi có Wi-Fi. Số bài thực tế tùy kết nối và khả năng đọc nguồn. Bản sao lưu giữ bài yêu thích và lịch sử đọc. Kho tải tự động không đi kèm bản sao lưu.
+
+### Thư viện cho người mới
+
+Mỗi hồ sơ có 100 từ theo 10 chủ đề. Tiếng Anh có thêm 3.000 từ theo tần suất từ bảng sample của Himalaya. Mục Oxford 3000 riêng mở PDF của Oxford. Để nhập bản cá nhân, dán văn bản đã sao chép từ PDF hoặc danh sách mỗi từ một dòng, kiểm tra số mục và xác nhận lưu. Việc tách văn bản PDF có thể bỏ sót mục.
 
 ### Mình biết mấy nghìn từ, sao bài này vẫn khó?
 
