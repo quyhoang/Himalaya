@@ -1,0 +1,54 @@
+name: Enable in-app upgrade to 121
+on:
+  push:
+    branches: [delta121]
+    paths: [.github/workflows/upgrade121.yml]
+permissions:
+  contents: write
+jobs:
+  upgrade:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases"
+          test "$(gh api "$api/latest" --jq .tag_name)" = v120
+          mkdir tmp
+          gh release download v120 -p Himalaya.apk -D tmp
+          gh release download v121 -p v120-v121.patch -D tmp
+          cd tmp
+          echo 'e64753d97ce49c347bf1684084f0306f66fddec0f54bceac5f2e760de034ba9e  Himalaya.apk' | sha256sum -c -
+          echo 'dba4148295f46376e0f4559d6f58d218c52486b65ba699fdf4aecc948c58caee  v120-v121.patch' | sha256sum -c -
+          python3 - <<'PY'
+          import gzip,struct,hashlib
+          base=open('Himalaya.apk','rb').read()
+          with gzip.open('v120-v121.patch') as p, open('../Himalaya.apk','wb') as out:
+              assert p.read(36)==b'H118'+hashlib.sha256(base).digest()
+              def number():return struct.unpack('>i',p.read(4))[0]
+              while out.tell()<143069536:
+                  n=number()
+                  assert 0<abs(n)<=143069536-out.tell()
+                  if n>0:
+                      i=number()
+                      buf=base[i:i+n]
+                  else:buf=p.read(-n)
+                  assert len(buf)==abs(n)
+                  out.write(buf)
+              assert not p.read(1)
+          PY
+          cd ..
+          echo 'e15ae222eeb6a6f37614e06aa359f6579564e1552f26960900e53250f2acd615  Himalaya.apk' | sha256sum -c -
+          gh release upload v121 Himalaya.apk
+          check_assets(){
+            gh api "$1" | jq -e '.tag_name=="v121" and (.draft|not) and (.prerelease|not) and any(.assets[]; .name=="Himalaya.apk" and .size==143069536 and .digest=="sha256:e15ae222eeb6a6f37614e06aa359f6579564e1552f26960900e53250f2acd615") and any(.assets[]; .name=="v120-v121.patch" and .size==927435 and .digest=="sha256:dba4148295f46376e0f4559d6f58d218c52486b65ba699fdf4aecc948c58caee")'
+          }
+          check_assets "$api/tags/v121"
+          test "$(gh api "$api/latest" --jq .tag_name)" = v120
+          gh release edit v121 --latest --title 'Himalaya v121 · Chuyển dữ liệu sang điện thoại mới' --notes 'Trong ứng dụng, chọn Kiểm tra cập nhật. Từ v120 có thể tải bản vá delta. Để chuyển máy, vào Sao lưu và khôi phục, chọn Xuất toàn bộ trừ từ điển, sau đó Nhập toàn bộ từ ZIP chuyển máy trên máy mới. ZIP không mã hóa. Nhập sẽ thay thế dữ liệu cá nhân trên máy đích. Mở lại ứng dụng sau khi nhập.'
+          for i in {1..10}; do if check_assets "$api/latest"; then exit 0; fi; sleep 4; done
+          exit 1
