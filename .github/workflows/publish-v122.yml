@@ -1,0 +1,49 @@
+name: Publish signed Himalaya v122
+on:
+  push:
+    branches: [publish-v122]
+    paths: ['.github/workflows/publish-v122.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'quyhoang/Himalaya' && github.ref == 'refs/heads/publish-v122'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHA: dccd4178a914cc9b27dd2d3c6f544df047a406c032ee4b469965aa2398ada245
+      TARGET: 5c8f15fa9ab826d336483bef9122c1b19ec02881
+    steps:
+      - name: Receive only the verified v122 release asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          trap 'rm -f recipient.key address.txt payload.der' EXIT
+          openssl req -x509 -newkey rsa:3072 -nodes -days 1 -subj '/CN=Himalaya-v122' -keyout recipient.key -out recipient.crt 2>/dev/null
+          base="repos/$GITHUB_REPOSITORY/contents"
+          gh api -X PUT "$base/recipient-$GITHUB_RUN_ID.crt" -f message="Public certificate for v122 publishing job $GITHUB_RUN_ID" -f branch=publish-v122 -f content="$(base64 -w0 recipient.crt)" >response.json || echo "Checking certificate commit"
+          for i in {1..150}; do
+            if gh api "$base/delivery-$GITHUB_RUN_ID.txt?ref=publish-v122" -H 'Accept: application/vnd.github.raw+json' >delivery.txt 2>/dev/null && grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt; then break; fi
+            sleep 5
+          done
+          grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt || { echo 'No release file received'; exit 1; }
+          base64 -d delivery.txt >payload.der
+          openssl cms -decrypt -binary -inform DER -in payload.der -recip recipient.crt -inkey recipient.key -out address.txt
+          grep -Eq '^https://release-assets\.githubusercontent\.com/github-production-release-asset/[0-9]+/' address.txt
+          curl --proto '=https' -fs --max-time 122 --output Himalaya.apk "$(cat address.txt)"
+          echo "$SHA  Himalaya.apk" | sha256sum -c -
+          gh release create v122 -R "$GITHUB_REPOSITORY" --target "$TARGET" --title 'Himalaya v122' --notes 'Bản Java dựa trên v120. Tối ưu lọc từ, chuyển đổi kana và sắp xếp sổ tay. Không bao gồm tính năng sao lưu chuyển máy bổ sung của v121. Nếu cần dùng tính năng này, hãy giữ v121. Cập nhật bằng APK đầy đủ. NGSL 1.2 © Browne, Culligan, Phillips, https://www.newgeneralservicelist.com/new-general-service-list – grouped by frequency under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/' --latest Himalaya.apk
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name=="v122" and (.draft==false) and (.prerelease==false) and (.assets|length)==1 and .assets[0].digest=="sha256:dccd4178a914cc9b27dd2d3c6f544df047a406c032ee4b469965aa2398ada245"'; then
+              for f in Himalaya.apk; do
+                curl -fsSL --retry 3 --proto '=https' "https://github.com/quyhoang/Himalaya/releases/download/v122/$f" -o "public-$f"
+                cmp "$f" "public-$f"
+              done
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
