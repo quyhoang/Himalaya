@@ -1,0 +1,52 @@
+name: Publish signed Himalaya v119
+on:
+  push:
+    branches: [publish-v119]
+    paths: ['.github/workflows/publish-v119.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'quyhoang/Himalaya' && github.ref == 'refs/heads/publish-v119'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHA: c6a7f50643702e02e644f3306a7713851a71bce69e275b3a7d1c475f762c689e
+      TARGET: 5c8f15fa9ab826d336483bef9122c1b19ec02881
+    steps:
+      - name: Receive only the verified v119 release asset
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          cd "$RUNNER_TEMP"
+          trap 'rm -f recipient.key address.txt payload.der' EXIT
+          openssl req -x509 -newkey rsa:3072 -nodes -days 1 -subj '/CN=Himalaya-v119' -keyout recipient.key -out recipient.crt 2>/dev/null
+          base="repos/$GITHUB_REPOSITORY/contents"
+          gh api -X PUT "$base/recipient-$GITHUB_RUN_ID.crt" -f message="Public certificate for v119 publishing job $GITHUB_RUN_ID" -f branch=publish-v119 -f content="$(base64 -w0 recipient.crt)" >response.json || echo "Checking certificate commit"
+          for i in {1..150}; do
+            if gh api "$base/delivery-$GITHUB_RUN_ID.txt?ref=publish-v119" -H 'Accept: application/vnd.github.raw+json' >delivery.txt 2>/dev/null && grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt; then break; fi
+            sleep 5
+          done
+          grep -Eq "^[A-Za-z0-9+/=]{900,}$" delivery.txt || { echo 'No release file received'; exit 1; }
+          base64 -d delivery.txt >payload.der
+          openssl cms -decrypt -binary -inform DER -in payload.der -recip recipient.crt -inkey recipient.key -out address.txt
+          grep -Eq '^https://release-assets\.githubusercontent\.com/github-production-release-asset/[0-9]+/' address.txt
+          curl --proto '=https' -fs --max-time 120 --output release119.zip "$(cat address.txt)"
+          echo "$SHA  release119.zip" | sha256sum -c -
+          unzip -q release119.zip Himalaya.apk update.json v118-v119.patch
+          jq -e '.version==119 and .baseVersion==118' update.json
+          jq -r '.apk,.patch | .sha256+"  "+.name' update.json | sha256sum -c -
+          gh release create v119 -R "$GITHUB_REPOSITORY" --target "$TARGET" --title 'Himalaya v119' --notes 'Reader gọn hơn, tách nút Bài báo đã lưu khỏi hàng thao tác. Bài Liên tưởng hiển thị 3–5 gợi ý ban đầu, lọc đáp án nhiễu theo các gợi ý này, loại từ trong định nghĩa và xếp từ cùng xuất hiện trong ví dụ ở cuối. Nhấn ＋ để xem thêm. Từ v118, chọn Cập nhật ngay trong ứng dụng để dùng bản vá. Nếu cài thủ công, tải Himalaya.apk. NGSL 1.2 © Browne, Culligan, Phillips, https://www.newgeneralservicelist.com/new-general-service-list – grouped by frequency under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/' --latest Himalaya.apk update.json v118-v119.patch
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/releases/latest" | jq -e '.tag_name=="v119" and (.draft==false) and (.prerelease==false) and (.assets|length)==3'; then
+              for f in Himalaya.apk update.json v118-v119.patch; do
+                curl -fsSL --retry 3 --proto '=https' "https://github.com/quyhoang/Himalaya/releases/download/v119/$f" -o "public-$f"
+                cmp "$f" "public-$f"
+              done
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
