@@ -1,0 +1,15 @@
+{
+  "version": 125,
+  "baseVersion": 124,
+  "baseSha256": "7bf587b08c1394542f23c6854a130dd75f5c833dcfa67d4e4c4eca4977f0ee6c",
+  "apk": {
+    "name": "Himalaya.apk",
+    "size": 144257189,
+    "sha256": "3ae0bd5ad8b86e98e4b46b72e7e69314eb1525b904dd493ee2162ee683647382"
+  },
+  "patch": {
+    "name": "v124-v125.patch",
+    "size": 1175324,
+    "sha256": "46c3dd89447f9ecaee30305e7daaeeb527b8b497460bfde09943a295b5f63272"
+  }
+}

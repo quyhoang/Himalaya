@@ -1,0 +1,60 @@
+name: Publish Himalaya v125
+on:
+  push:
+    branches: [publish-v125]
+    paths: ['.github/workflows/publish125.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases"
+          gh api "$api/latest" --jq '[.tag_name,.assets[].name]'
+          test "$(gh api "$api/latest" --jq .tag_name)" = v124
+          gh release download v124 -p Himalaya.apk -D base
+          python3 - <<'PY'
+          import gzip,struct,hashlib,json,pathlib
+          meta=json.load(open('update.json'))
+          base=open('base/Himalaya.apk','rb').read()
+          assert hashlib.sha256(base).hexdigest()==meta['baseSha256']
+          def check(item):
+              data=pathlib.Path(item['name']).read_bytes()
+              assert len(data)==item['size'] and hashlib.sha256(data).hexdigest()==item['sha256']
+          check(meta['patch'])
+          with gzip.open('v124-v125.patch') as p, open('Himalaya.apk','wb') as out:
+              assert p.read(36)==b'H118'+hashlib.sha256(base).digest()
+              def number():return struct.unpack('>i',p.read(4))[0]
+              while out.tell()<meta['apk']['size']:
+                  n=number()
+                  assert 0<abs(n)<=meta['apk']['size']-out.tell()
+                  if n>0:
+                      i=number()
+                      buf=base[i:i+n]
+                  else:buf=p.read(-n)
+                  assert len(buf)==abs(n)
+                  out.write(buf)
+              assert not p.read(1)
+          check(meta['apk'])
+          PY
+          tools=$(find -L "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          echo "$tools"
+          "$tools" verify --print-certs Himalaya.apk | tee /tmp/cert
+          sed -n 's/^.*certificate SHA-256 digest: //p' /tmp/cert | grep -Fx '3ad77ea58a12c6e3a2bc0843fcda5e8e91056488712590df4aa10aa3a311ccbc'
+          gh release create v125 --draft --target "$GITHUB_SHA" --title 'Himalaya v125 · Tra thành ngữ và chỉnh cỡ chữ' --notes 'Đuổi hình bắt chữ: chạm nhanh để chọn, giữ từ 0,5 đến dưới 1 giây rồi thả để xem cách đọc, giữ 1 giây để mở menu. Có thể tra cứu cả sau khi trả lời. Furigana và Hán Việt theo cài đặt bài kiểm tra. Vào Cài đặt chung → Cỡ chữ để chọn 80–130%.' Himalaya.apk v124-v125.patch update.json
+          check(){
+            gh api "$1" | jq -e --slurpfile m update.json '.tag_name=="v125" and any(.assets[]; .name=="Himalaya.apk" and .digest==("sha256:"+$m[0].apk.sha256)) and any(.assets[]; .name=="v124-v125.patch" and .digest==("sha256:"+$m[0].patch.sha256))'
+          }
+          id=$(gh api "$api" --jq '.[]|select(.tag_name=="v125")|.id')
+          check "$api/$id"
+          test "$(gh api "$api/latest" --jq .tag_name)" = v124
+          gh release edit v125 --draft=false --latest
+          for i in {1..10}; do if check "$api/latest"; then exit 0; fi; sleep 4; done
+          exit 1
