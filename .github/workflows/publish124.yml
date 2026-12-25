@@ -47,7 +47,7 @@ jobs:
           tools=$(find -L "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
           echo "$tools"
           "$tools" verify --print-certs Himalaya.apk | tee /tmp/cert
-          cat /tmp/cert | grep -Fx 'Signer #1 certificate SHA-256 digest: 3ad77ea58a12c6e3a2bc0843fcda5e8e91056488712590df4aa10aa3a311ccbc'
+          sed -n 's/^.*certificate SHA-256 digest: //p' /tmp/cert | grep -Fx '3ad77ea58a12c6e3a2bc0843fcda5e8e91056488712590df4aa10aa3a311ccbc'
           gh release create v124 --draft --target "$GITHUB_SHA" --title 'Himalaya v124 · Đuổi hình bắt chữ' --notes 'Trong hồ sơ tiếng Nhật, chọn Đuổi hình bắt chữ ngay trên Mở sổ Luyện tập. Nhìn hình, chọn một trong bốn thành ngữ và xem đáp án. Cần có từ điển 四字熟語の百科事典 (Yoji57.db) hoặc gói từ điển mở rộng kèm minh họa. Có thể cập nhật trực tiếp từ ứng dụng.' Himalaya.apk v123-v124.patch update.json
           check(){
             gh api "$1" | jq -e --slurpfile m update.json '.tag_name=="v124" and any(.assets[]; .name=="Himalaya.apk" and .digest==("sha256:"+$m[0].apk.sha256)) and any(.assets[]; .name=="v123-v124.patch" and .digest==("sha256:"+$m[0].patch.sha256))'
