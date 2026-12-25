@@ -1,0 +1,21 @@
+name: Publish delta 121
+on:
+  push:
+    branches: [delta121]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          echo 'dba4148295f46376e0f4559d6f58d218c52486b65ba699fdf4aecc948c58caee  v120-v121.patch' | sha256sum -c -
+          test "$(gh api repos/quyhoang/Himalaya/releases/latest --jq .tag_name)" = v120
+          gh release create v121 --target "$GITHUB_SHA" --latest=false --title 'Himalaya v121 · Delta v120 → v121' --notes 'Chỉ dành cho Himalaya v120 chính thức. Bản vá thủ công, không cài trực tiếp như APK. Dùng Delta118 với APK v120 và kiểm tra SHA-256 đầu ra trong update.json. Trong Sao lưu và khôi phục, chọn Xuất toàn bộ trừ từ điển rồi Nhập toàn bộ từ ZIP chuyển máy. ZIP chứa dữ liệu cá nhân không mã hóa. Nhập sẽ thay thế dữ liệu cá nhân trên máy đích. Mở lại sau khi nhập.' v120-v121.patch update.json
+          gh api repos/quyhoang/Himalaya/releases/tags/v121 | jq -e '(.assets|length)==2 and any(.assets[]; .name=="v120-v121.patch" and .digest=="sha256:dba4148295f46376e0f4559d6f58d218c52486b65ba699fdf4aecc948c58caee")'
