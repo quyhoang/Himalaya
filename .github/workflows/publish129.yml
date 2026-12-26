@@ -1,0 +1,72 @@
+name: Publish Himalaya v129
+on:
+  push:
+    branches: [publish-v129]
+    paths: ['.github/workflows/publish129.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases"
+          gh api "$api/latest" --jq '[.tag_name,.assets[].name]'
+          test "$(gh api "$api/latest" --jq .tag_name)" = v128
+          gh release download v127 -p Himalaya.apk -D base
+          gh release download v128 -p v127-v128.patch -D base
+          python3 - <<'PY'
+          import gzip,struct,hashlib,json,pathlib
+          meta=json.load(open('update.json'))
+          base=open('base/Himalaya.apk','rb').read()
+          assert hashlib.sha256(base).hexdigest()=='2ebe27c7a4ca5a54cbb767d530d8d5d5f3aaab957bc11fdb108df1245dd3b5a7'
+          def check(item):
+              data=pathlib.Path(item['name']).read_bytes()
+              assert len(data)==item['size'] and hashlib.sha256(data).hexdigest()==item['sha256']
+          check(meta['patch'])
+          def rebuild(source,target,size):
+              with gzip.open(source) as p, open(target,'wb') as out:
+                  assert p.read(36)==b'H118'+hashlib.sha256(base).digest()
+                  def number():return struct.unpack('>i',p.read(4))[0]
+                  while out.tell()<size:
+                      n=number()
+                      assert 0<abs(n)<=size-out.tell()
+                      if n>0:
+                          i=number()
+                          buf=base[i:i+n]
+                      else:buf=p.read(-n)
+                      assert len(buf)==abs(n)
+                      out.write(buf)
+                  assert not p.read(1)
+          rebuild('base/v127-v128.patch','base128.apk',144380205)
+          base=open('base128.apk','rb').read()
+          assert hashlib.sha256(base).hexdigest()==meta['baseSha256']=='e8902ca1d12540dd9c9f975ea107d6bb7c5d0f1c7cfb1b510f5770f7ee7d2b1b'
+          rebuild('v128-v129.patch','Himalaya.apk',meta['apk']['size'])
+          check(meta['apk'])
+          PY
+          tools=$(find -L "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          echo "$tools"
+          "$tools" verify --print-certs Himalaya.apk | tee /tmp/cert
+          sed -n 's/^.*certificate SHA-256 digest: //p' /tmp/cert | grep -Fx '3ad77ea58a12c6e3a2bc0843fcda5e8e91056488712590df4aa10aa3a311ccbc'
+          gh release create v129 --draft --target "$GITHUB_SHA" --title 'Himalaya v129 · Tìm từ khác loại' --notes 'Cập nhật từ v128. Thêm Tìm từ khác loại cho tiếng Nhật và tiếng Anh, sắp xếp tám thẻ bài tập, chọn câu ngẫu nhiên theo trình độ và bổ sung lịch sử luyện tập. Vuốt dọc để đóng thẻ tra nhanh.' v128-v129.patch
+          check(){
+            gh api "$1" | jq -e --slurpfile m update.json '.tag_name=="v129" and (.assets|length)==1 and any(.assets[]; .name=="v128-v129.patch" and .digest==("sha256:"+$m[0].patch.sha256))'
+          }
+          for i in {1..10}; do
+            id=$(gh api "$api?per_page=100" --jq '.[]|select(.draft and .tag_name=="v129")|.id')
+            if [[ "$id" =~ ^[0-9]+$ ]]; then break; fi
+            sleep 4
+          done
+          [[ "$id" =~ ^[0-9]+$ ]]
+          check "$api/$id"
+          test "$(gh api "$api/latest" --jq .tag_name)" = v128
+          gh release edit v129 --draft=false --latest
+          for i in {1..10}; do if check "$api/latest"; then exit 0; fi; sleep 4; done
+          exit 1
+
