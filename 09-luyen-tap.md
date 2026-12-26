@@ -17,7 +17,7 @@ Trước khi đọc tiếp, bạn thử làm một câu **Liên tưởng**.
 
 Bạn có thể nhìn thấy *window* trên tàu, cất *ticket* trong *pocket*. Nhưng từ nào giải thích được cả bốn gợi ý? Mình chọn **B. train**. Khi học tiếng Nhật, bạn thử tự đặt một câu với **駅・切符・車両・線路** và nghĩ xem từ nào nên nằm ở giữa bản đồ.
 
-Mở **Liên tưởng** trên trang chủ. Nếu chưa thấy, vào **⋮ → Cài đặt chung → Thẻ trang chủ** và bật lại. Mỗi câu có **3–8 từ gợi ý** và **4 lựa chọn**. Hai nút **Câu trước** và **Câu sau** nằm ngay phía trên đề.
+Mở **Liên tưởng** trên trang chủ. Nếu chưa thấy, vào **⋮ → Cài đặt chung → Thẻ trang chủ** và bật lại. Ban đầu bạn thấy **3–5 gợi ý** và **4 lựa chọn**. Bấm **＋** để mở thêm từng gợi ý. Nếu có âm Hán Việt, âm này hiện ngay dưới từ cùng lúc với từ mới. Hai nút **Câu trước** và **Câu sau** nằm ngay phía trên đề.
 
 - **Chọn đúng** thì bạn có mặc định 2 giây xem lời giải trước khi chuyển câu.
 - **Chọn sai** thì câu dừng lại. Bạn có thể mở bản đồ để tìm mối liên hệ vừa bỏ sót, rồi bấm **Câu sau** khi sẵn sàng.
@@ -150,6 +150,12 @@ Khi có vài phút rảnh, hãy nhìn cuối trang chủ.
 - **Luyện tập thêm** dành cho những câu còn đủ dữ liệu mà lần trả lời gần nhất là sai. Nếu vừa sửa đúng, bạn sẽ hiểu vì sao câu ấy rời danh sách. Với bài nối, bạn ôn từng cặp dưới dạng chọn đáp án.
 
 Thử mở lại câu về chuyến tàu. Nếu lúc ấy bạn đã ngồi yên trong toa và mải đọc đến mức đi quá ga, bạn sẽ nhắn **乗り過ごした**. Còn nếu đứng ngoài sân ga nhìn cửa vừa khép lại, đó là **乗り遅れた**. Lần tới, hãy nhớ xem mình ở phía nào của cánh cửa.
+
+### Sắp xếp câu và nghe lại
+
+Kéo biểu tượng ở đầu mỗi thẻ để đổi vị trí. Chạm phần chữ để nghe phát âm hoặc nhấn giữ để mở menu tra cứu. Thử nghe từng mảnh trước khi kéo, rồi đọc liền cả câu để kiểm tra xem trật tự đã tự nhiên chưa.
+
+Khi ôn theo tần suất, dùng **Range** để giới hạn khoảng từ cho lượt này và **Display** để đổi phần thông tin hiển thị. Nếu câu hỏi quá dễ, thử ẩn bớt gợi ý trước khi tăng độ khó.
 
 ### Sáu lựa chọn trên trang chủ
 

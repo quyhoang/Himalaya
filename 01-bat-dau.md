@@ -58,15 +58,15 @@ Lần này, người nói quyết định tạm hoãn việc khởi hành vì th
 
 ## 02 · Cài Himalaya và thử tra từ đầu tiên
 
-**[Mở trang tải Himalaya trên Notion](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link)**
+**[Tải APK mới nhất](https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk)** · [Chọn gói từ điển trên Notion](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link)
 
-Bạn có thể tải **tệp cài đặt APK và toàn bộ các gói dữ liệu từ điển** ngay trên trang này. Nếu mới bắt đầu, hãy tải APK và gói dữ liệu cơ bản trước. Khi muốn đọc thêm ví dụ, tra từ liên tưởng hay học cả tiếng Anh, bạn cứ quay lại đường dẫn trên để lấy thêm bộ từ điển mình cần.
+APK dùng để cài Himalaya. Gói ZIP cung cấp dữ liệu tra cứu. Nếu mở ứng dụng mà chưa có nghĩa từ, hãy kiểm tra gói đã nhập trước khi cài lại ứng dụng.
 
 **Himalaya là tên mới của Yomigotae.** Nếu đang chuyển sang điện thoại mới, hãy [sao lưu](13-sao-luu.md#sao-luu) trên máy cũ trước.
 
 ### Nếu bạn đã có bản cũ
 
-1. Vào **⋮ → Nhập xuất dữ liệu → Xuất toàn bộ dữ liệu**. Giữ tệp ZIP ở nơi khác với thư mục ứng dụng. Giữ cả các tệp từ điển đã nhập.
+1. Vào **⋮ → Cài đặt chung → Sao lưu** và chọn **toàn bộ dữ liệu cần giữ**. Giữ tệp ZIP ở nơi khác với thư mục ứng dụng. Giữ cả các tệp từ điển đã nhập.
 2. [Tải APK mới nhất](https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk), mở tệp trên Android rồi chọn **Cập nhật** nếu được hỏi.
 3. Mở một sổ quen thuộc và một bài từng đọc. Kiểm tra các thẻ từ điển. Nếu máy báo xung đột chữ ký, **dừng trước khi gỡ ứng dụng** để tránh mất dữ liệu.
 

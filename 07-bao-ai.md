@@ -65,6 +65,10 @@ Trong **Đọc báo**, phần tiêu đề trong 24 giờ cho bạn một điểm
 
 Trong **Bài đọc cá nhân**, thử chủ đề **Công nghệ · Sản xuất**, mục tiêu **Vừa sức** và thời lượng **5 phút**. Có các mức **Thư giãn**, **Vừa sức**, **Thử thách**, **Ôn từ yếu** và thời lượng 3, 5, 10 hoặc 15 phút. Dùng **Đổi bài gợi ý** để xem lựa chọn khác.
 
+### Tự kiểm tra trước khi nhờ AI
+
+Đọc một bài rồi thử tóm tắt trong một câu. Nếu muốn ôn từ, chọn điền từ hoặc chọn nghĩa ngay trên máy. Nếu muốn luyện suy luận, chọn trình độ đọc hiểu phù hợp trong phần AI. Khi xem đáp án, hãy tìm câu trong bài làm bằng chứng. Ảnh ở dưới minh họa trường hợp chọn N1.
+
 ### Chọn đúng công cụ AI
 
 Bạn hiểu hết từng câu trong bài đọc N1 mà vẫn chọn sai. Điều bạn muốn hỏi lúc này là “Chi tiết nào trong bài khiến đáp án mình chọn nghe rất xuôi tai mà vẫn sai?”. Hãy chọn bài đọc hiểu rồi quay lại đối chiếu lời giải với chính câu văn ấy.
@@ -81,7 +85,7 @@ Khi đã hiểu từng chữ mà vẫn băn khoăn, hãy nói rõ chỗ khiến 
 | Phân tích câu | Chọn **Cả cụm / câu** hoặc nhấn giữ đoạn rồi chọn **AI** | Ô tra hoặc phần bạn chọn |
 | Đọc điểm tin | Mở **Tin tức AI** | Yêu cầu tổng hợp tin 24 giờ |
 | Tự luyện từ đoạn đang đọc | **Reader → Tạo bài kiểm tra → AI Quizzes** | Văn bản, tối đa khoảng 1.350 ký tự quanh vị trí đọc khi bài dài |
-| Luyện đọc N1 theo bài báo | Ở cuối bài có URL, chọn **Luyện đọc hiểu N1 với Google AI** | Liên kết bài báo kèm yêu cầu |
+| Luyện đọc N1 theo bài báo | Ở cuối bài có URL, mở luyện đọc hiểu với Google AI và chọn **N1** | Liên kết bài báo kèm yêu cầu |
 
 **Từ cuối bài báo đến câu hỏi đọc hiểu N1**
 

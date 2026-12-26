@@ -6,6 +6,12 @@
 
 ## 10 · Reader, từ đoạn tin nhắn đến một chương sách
 
+### Thích một bài và lưu một bài khác nhau thế nào?
+
+- **Thích** khi bạn muốn đánh dấu chủ đề mình quan tâm. Tìm lại trong danh sách bài đã thích.
+- **Lưu** khi muốn đọc lại lúc không có mạng. Mở **Bài báo đã lưu** ở màn hình đầu Reader. Trước chuyến đi, thử mở bài khi đã tắt mạng.
+- Muốn biết một tờ báo khác kể câu chuyện ấy ra sao? Mở **⋮ → Tìm bài cùng sự kiện** ở thanh dưới. Chọn hai tiêu đề và so sánh cách mỗi báo gọi cùng một sự việc.
+
 ### Khi người bạn gửi một đường dẫn thay vì cả đoạn văn
 
 Dán liên kết vào Reader rồi chạm **Tải và đọc bài báo**, hoặc mở bài được gợi ý ngay trong Himalaya. Nếu sau khoảng **3 giây** Reader vẫn chưa mở được phần bài đọc, Himalaya chuyển liên kết hợp lệ sang trình duyệt trong ứng dụng. Bạn có thể đọc trang gốc ở đó. Khi trang yêu cầu đăng nhập, hãy làm theo điều kiện của tờ báo.

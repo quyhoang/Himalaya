@@ -6,28 +6,22 @@
 
 ## 19 · Sao lưu, khôi phục và đổi điện thoại
 
-### Hai hồ sơ, hai tệp cần nhớ
+### Chọn dữ liệu theo mục đích
 
-Nếu học cả hai tiếng, hãy xuất riêng từng hồ sơ trong **⋮ → Nhập xuất dữ liệu**. Với tiếng Anh, giữ tệp **Himalaya-English.json**. Với tiếng Nhật, làm theo bảng ZIP bên dưới. Khi đổi máy, mở đúng hồ sơ trước khi nhập tệp tương ứng. Giữ riêng những bộ từ điển đã tải và thử mở một sổ ở mỗi bên trước khi xóa bất cứ thứ gì trên máy cũ.
+Trong **⋮ → Cài đặt chung → Sao lưu**, đánh dấu các nhóm muốn mang theo. Nếu học hai tiếng, kiểm tra các mục của cả tiếng Nhật và tiếng Anh trước khi xuất.
 
-
-Trước khi trao chiếc điện thoại cũ cho người khác, hãy thử mở trên máy mới một sổ bạn quý nhất. Chọn một từ từng tra nhiều lần, xem lại lịch sử và tìm một bài đọc đã lưu. Ba việc ấy giúp bạn biết dữ liệu mình cần thực sự đã sang máy mới.
-
-Nếu chưa bắt đầu chuyển, hãy giữ nguyên ứng dụng trên máy cũ và làm lần lượt theo phần dưới đây.
-
-| Bạn cần mang theo | Xuất trên máy cũ | Nhập trên máy mới |
-|---|---|---|
-| Một danh sách từ | Trong sổ → **Xuất CSV / TXT** | Tạo sổ từ tệp hoặc **Nhập CSV / TXT** trong sổ |
-| Mọi sổ tay | **⋮ → Nhập xuất dữ liệu → Xuất tất cả sổ tay** | **⋮ → Nhập xuất dữ liệu → Nhập tất cả sổ tay**, chọn ZIP tương ứng |
-| Danh sách đã tra | **⋮ → Nhập xuất dữ liệu → Xuất lịch sử** hoặc **Xuất TXT** trong lịch sử | **⋮ → Nhập xuất dữ liệu → Nhập lịch sử**. Với TXT mỗi dòng một từ, dữ liệu ngày cũ không đầy đủ như bản sao có lịch sử. |
-| Hồ sơ, điểm, Reader, sổ, lịch sử, ví dụ đã lưu và thiết lập | **⋮ → Nhập xuất dữ liệu → Xuất toàn bộ dữ liệu** | **⋮ → Nhập xuất dữ liệu → Nhập toàn bộ dữ liệu**, chọn ZIP do Himalaya tạo |
+| Bạn cần gì? | Nên chọn gì? |
+|---|---|
+| Đổi điện thoại | Chọn toàn bộ các nhóm cần giữ, gồm cả sổ tay, lịch sử, dữ liệu học tập, Reader và cài đặt. |
+| Giữ hành trình học | Chọn cả lịch sử và dữ liệu học tập của từng ngôn ngữ để giữ thông tin về điểm và thời gian. Danh sách từ dạng TXT không chứa đủ các dữ liệu này. |
+| Chia sẻ một danh sách từ | Mở riêng sổ đó và chọn **Xuất CSV / TXT**. Giữ bản sao cá nhân cho riêng mình. |
 
 ### Chuyển máy mà vẫn có bản dự phòng
 
-1. Trên máy cũ, **Xuất toàn bộ dữ liệu** và đặt tên có ngày. Đợi báo hoàn tất. Giữ bản sao ở nơi riêng tư, kiểm tra tệp có dung lượng khác 0.
+1. Trên máy cũ, mở **Sao lưu**, chọn các nhóm cần giữ, xuất tệp ZIP và đặt tên có ngày. Đợi báo hoàn tất. Giữ bản sao ở nơi riêng tư, kiểm tra tệp có dung lượng khác 0.
 2. Giữ riêng gói cơ bản, tệp từ điển đã nhập, sách gốc và bộ sưu tập AnkiDroid. Xuất thêm **cấu hình từ điển** nếu muốn tái sử dụng bố cục.
 3. Trên máy mới, cài Himalaya và nhập dữ liệu cơ bản. Nếu máy mới đã có lịch sử hoặc sổ riêng, sao lưu máy đó trước.
-4. Chọn **⋮ → Nhập xuất dữ liệu → Nhập toàn bộ dữ liệu**, mở ZIP và xem số sổ, số mục đã tra, hoạt động. Chọn cách xử lý cho sổ tay và cho lịch sử, hồ sơ, Reader.
+4. Chọn chức năng khôi phục trong **Cài đặt chung → Sao lưu**, mở ZIP và xem số sổ, số mục đã tra, hoạt động. Chọn cách xử lý cho sổ tay và cho lịch sử, hồ sơ, Reader.
 5. Bấm **Tiếp tục**. Đọc lại **Xác nhận khôi phục** trước khi bấm **Khôi phục**. Chọn **Gộp** nếu cần giữ dữ liệu ở hai máy. **Thay thế** có thể xóa dữ liệu cũ thuộc nhóm đã chọn. Thiết lập có thể đổi theo tệp ngay cả khi gộp.
 6. Mở một sổ, một hồ sơ có điểm và một bài đọc. Nhập lại các từ điển còn thiếu, thử giọng đọc và xuất một thẻ Anki. Giữ máy cũ cho tới khi đã đối chiếu xong.
 

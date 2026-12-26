@@ -1,10 +1,95 @@
 <a name="dau-trang"></a>
 
-# Himalaya · Từ những chữ bạn tra đến những câu chuyện bạn nhớ
+# Himalaya · Học tiếng Nhật và tiếng Anh từ những gì bạn thích đọc
 
-*Hướng dẫn sử dụng Himalaya · Android 11 trở lên · Giao diện tiếng Việt*
+**Đọc báo, tra từ ngay trong câu và biến bài vừa đọc thành bài ôn.** Himalaya kết hợp từ điển, trình đọc sách và công cụ luyện tập trên Android 11 trở lên. Bạn có thể học cả hai tiếng với giao diện tiếng Việt.
 
-**[Tải trực tiếp Himalaya.apk](https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk)**　·　**[Tải các gói dữ liệu từ điển](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link)**　·　[Hướng dẫn cài đặt](01-bat-dau.md#bat-dau)
+**[Tải Himalaya.apk cho Android](https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk)** · [Tải dữ liệu từ điển](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link) · [Cài lần đầu](01-bat-dau.md#bat-dau) · [Mục lục](index.md#muc-luc)
+
+> **Lần đầu cài?** Tải cả APK và gói từ điển cơ bản. Mở APK để cài ứng dụng, sau đó chọn tệp ZIP ngay trong Himalaya. Giữ nguyên tệp ZIP, đừng giải nén.
+
+## Bạn sẽ học được gì từ một dòng tin?
+
+> 大雪のため、始発が遅れています。  
+> The **first train** is **running late** because of heavy snow.
+
+Bạn có thể dịch cả câu là “Chuyến tàu đầu tiên trong ngày đang trễ vì tuyết rơi dày”. Nhưng sáng mai, khi cần báo trễ cho đồng nghiệp, bạn có nhớ cách nói **running late**? Nếu nhìn bảng điện tử ở ga, bạn có đọc được **始発**（しはつ）?
+
+Đó là lúc Himalaya hữu ích hơn việc chỉ dịch cả câu. Bạn có thể tra ngay chỗ mình vướng, nghe cách đọc, lưu cụm từ và thử nhớ lại khi một phần câu bị che đi.
+
+| Khi bạn muốn… | Thử cách này trong Himalaya |
+|---|---|
+| **Đọc liền mạch** | Dán bài báo hoặc mở EPUB, PDF, MOBI không DRM trong [Reader](06-reader.md#reader). Chạm để xem cách đọc, nhấn giữ để tra sâu rồi quay về câu đang đọc. |
+| **Biết từ nào dùng tự nhiên** | [Đối chiếu nhiều từ điển](03-tu-dien.md#nguon-du-lieu) ngay trên cùng màn hình. Xem ví dụ, cụm từ đi kèm và từ liên quan tùy bộ dữ liệu đã nhập. |
+| **Phân biệt hai chữ gần giống** | [Đặt hai Kanji cạnh nhau](05-kanji.md#so-sanh), xem thành phần, âm Hán Việt và thứ tự nét. |
+| **Tự kiểm tra sau khi đọc** | Làm bài điền từ ngay từ bài đọc. Khi muốn đổi cách ôn, thử [Liên tưởng](09-luyen-tap.md#lien-tuong) để đoán từ qua những từ thường đi cùng nó. |
+| **Ôn đúng những từ của mình** | Gom từ vào [sổ tay](08-so-tay.md#so-tay), theo dõi [điểm thành thạo](10-thong-ke.md#diem) hoặc [tạo thẻ AnkiDroid kèm câu ví dụ](11-anki.md#anki) để khỏi chép lại. |
+
+## Thử ngay với bài bạn đang đọc
+
+<p align="center">
+<a href="docs/guide/Screenshot_20261219-181658.png"><img src="docs/guide/Screenshot_20261219-181658.png" width="30%" alt="Bước 1. Chọn sách hoặc dán văn bản trong Reader"></a>
+<a href="docs/guide/reader.png"><img src="docs/guide/reader.png" width="30%" alt="Bước 2. Chạm vào từ được gạch chân trong bài"></a>
+<a href="docs/guide/reader-quiz.png"><img src="docs/guide/reader-quiz.png" width="30%" alt="Bước 3. Chọn bài kiểm tra từ nội dung vừa đọc"></a>
+</p>
+
+1. **Mở Reader.** Dán một đoạn báo bạn thích hoặc thử câu tiếng Nhật ở trên.
+2. **Chọn một từ đáng nhớ.** Nhấn giữ **始発**, chọn **Tra tiếp** rồi lưu vào sổ bằng nút ★.
+3. **Thử nhớ lại.** Với một bài đủ dài, mở mục kiểm tra và chọn điền từ. Với câu ngắn ở trên, thử tự điền vào “大雪のため、＿＿が遅れています。”
+
+[Tra từ ngoại tuyến](13-sao-luu.md#ngoai-tuyen) sau khi nhập dữ liệu. Tải tin mới và [luyện đọc hiểu với AI](07-bao-ai.md#bao-ai) cần mạng. Khi dùng AI, nội dung hoặc liên kết có thể được gửi đến dịch vụ bên ngoài.
+
+**[Tải bản mới nhất](https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk)** · [Chọn ngôn ngữ học](01-bat-dau.md#hai-ngon-ngu) · [Chuyển từ máy cũ](13-sao-luu.md#sao-luu)
+
+<a name="muc-luc"></a>
+
+## Mục lục · Bạn muốn làm gì hôm nay?
+
+Chạm vào ảnh để xem ở kích thước lớn hơn. Một số ảnh chụp từ phiên bản trước vẫn mang tên **Yomigotae** và có thể khác đôi chút về vị trí nút.
+
+| Việc bạn muốn làm | Mở nhanh |
+|---|---|
+| Học tiếng Anh và tiếng Nhật | [Chọn hồ sơ](01-bat-dau.md#hai-ngon-ngu) · [Tra cả câu](02-tra-tu.md#giu-cau) · [Chọn báo](07-bao-ai.md#chon-bao) · [Liên tưởng](09-luyen-tap.md#lien-tuong) · [Cambridge và Mazii](12-cai-dat.md#tra-online) |
+| Bắt đầu | [01 Thử đọc](01-bat-dau.md#triet-ly) · [02 Cài đặt](01-bat-dau.md#bat-dau) · [03 Điều hướng](01-bat-dau.md#dieu-huong) |
+| Tra một từ hoặc cả cụm | [04 Chiều tra](02-tra-tu.md#tra-tu) · [05 Nguồn dữ liệu](03-tu-dien.md#nguon-du-lieu) · [06 Cử chỉ](04-chia-se.md#cu-chi) · [07 Chia sẻ Android](04-chia-se.md#moi-man-hinh) |
+| Học chữ Hán | [08 Hồ sơ](05-kanji.md#kanji) · [09 Nét và cấu tạo](05-kanji.md#so-sanh) |
+| Đọc hằng ngày | [10 Reader và sách](06-reader.md#reader) · [11 Báo và AI](07-bao-ai.md#bao-ai) · [12 Lịch sử theo ngày](08-so-tay.md#lich-su) |
+| Ôn tập | [13 Quản lý sổ](08-so-tay.md#so-tay) · [14 Chọn nhiều thẻ](08-so-tay.md#chon-nhieu) · [15 Bài kiểm tra](09-luyen-tap.md#luyen-tap) · [16 Điểm và thống kê](10-thong-ke.md#diem) |
+| Khám phá Himalaya | [Trình duyệt](07-bao-ai.md#web70) · [Thư viện](08-so-tay.md#thu-vien) · [Văn nói hay văn viết](08-so-tay.md#tan-suat) · [Luyện lại câu sai](09-luyen-tap.md#luyen-them) · [Sổ Thành thạo](10-thong-ke.md#so-thanh-thao) |
+| Cá nhân hóa | [17 AnkiDroid](11-anki.md#anki) · [18 Cài từ điển](12-cai-dat.md#cai-dat) · [19 Sao lưu](13-sao-luu.md#sao-luu) · [20 Ngoại tuyến](13-sao-luu.md#ngoai-tuyen) |
+| Tìm thêm | [21 Lịch học gợi ý](14-goi-y.md#quy-trinh) · [22 Từ Yomigotae đến Himalaya](14-goi-y.md#doi-chieu) · [23 Xử lý sự cố](14-goi-y.md#su-co) |
+
+## Đọc theo từng chương
+
+<a id="triet-ly"></a><a id="bat-dau"></a><a id="dieu-huong"></a><a id="hai-ngon-ngu"></a> [01 · Bắt đầu và chọn ngôn ngữ](01-bat-dau.md)
+
+<a id="tra-tu"></a><a id="giu-cau"></a> [02 · Tra từ và đọc cả câu](02-tra-tu.md)
+
+<a id="nguon-du-lieu"></a><a id="tim-loi"></a> [03 · Tìm đúng nghĩa](03-tu-dien.md)
+
+<a id="cu-chi"></a><a id="moi-man-hinh"></a> [04 · Cử chỉ và chia sẻ Android](04-chia-se.md)
+
+<a id="kanji"></a><a id="so-sanh"></a> [05 · Học và so sánh Kanji](05-kanji.md)
+
+<a id="reader"></a> [06 · Reader và sách](06-reader.md)
+
+<a id="bao-ai"></a><a id="chon-bao"></a><a id="web70"></a> [07 · Báo, trình duyệt và AI](07-bao-ai.md)
+
+<a id="lich-su"></a><a id="so-tay"></a><a id="thu-vien"></a><a id="tan-suat"></a><a id="chon-nhieu"></a> [08 · Lịch sử, sổ tay và thư viện](08-so-tay.md)
+
+<a id="luyen-tap"></a><a id="lien-tuong"></a><a id="luyen-them"></a> [09 · Liên tưởng và luyện tập](09-luyen-tap.md)
+
+<a id="diem"></a><a id="so-thanh-thao"></a> [10 · Điểm và hành trình học](10-thong-ke.md)
+
+<a id="anki"></a> [11 · AnkiDroid](11-anki.md)
+
+<a id="cai-dat"></a><a id="tra-online"></a> [12 · Cài đặt và từ điển](12-cai-dat.md)
+
+<a id="sao-luu"></a><a id="ngoai-tuyen"></a> [13 · Đổi máy và ngoại tuyến](13-sao-luu.md)
+
+<a id="quy-trinh"></a><a id="doi-chieu"></a><a id="su-co"></a> [14 · Lịch học và xử lý sự cố](14-goi-y.md)
+
+## Đọc thêm · Khi một nghĩa tiếng Việt chưa đủ
 
 ![Một chuyến tàu băng qua những nếp gấp của cuốn sách mở dưới dãy Himalaya](docs/guide/himalaya-v64.jpg)
 
@@ -141,51 +226,4 @@ Hôm qua mình học **乗り遅れる**. Sáng nay đứng trên sân ga, mình
 
 Nếu đang cầm điện thoại, bạn thử [chuyển sang học tiếng Anh](01-bat-dau.md#hai-ngon-ngu), [tra cả câu mà vẫn giữ được câu](02-tra-tu.md#giu-cau), rồi [tìm từ nối các gợi ý](09-luyen-tap.md#lien-tuong). Khi quay về học tiếng Nhật, thử kể lại chuyện sáng nay bằng một câu của bạn.
 
-
-<a name="muc-luc"></a>
-
-## Mục lục · Bạn muốn làm gì hôm nay?
-
-Chạm vào ảnh để xem ở kích thước lớn hơn. Một số ảnh chụp từ phiên bản trước vẫn mang tên **Yomigotae** và có thể khác đôi chút về vị trí nút.
-
-| Việc bạn muốn làm | Mở nhanh |
-|---|---|
-| Học tiếng Anh và tiếng Nhật | [Chọn hồ sơ](01-bat-dau.md#hai-ngon-ngu) · [Tra cả câu](02-tra-tu.md#giu-cau) · [Chọn báo](07-bao-ai.md#chon-bao) · [Liên tưởng](09-luyen-tap.md#lien-tuong) · [Cambridge và Mazii](12-cai-dat.md#tra-online) |
-| Bắt đầu | [01 Thử đọc](01-bat-dau.md#triet-ly) · [02 Cài đặt](01-bat-dau.md#bat-dau) · [03 Điều hướng](01-bat-dau.md#dieu-huong) |
-| Tra một từ hoặc cả cụm | [04 Chiều tra](02-tra-tu.md#tra-tu) · [05 Nguồn dữ liệu](03-tu-dien.md#nguon-du-lieu) · [06 Cử chỉ](04-chia-se.md#cu-chi) · [07 Chia sẻ Android](04-chia-se.md#moi-man-hinh) |
-| Học chữ Hán | [08 Hồ sơ](05-kanji.md#kanji) · [09 Nét và cấu tạo](05-kanji.md#so-sanh) |
-| Đọc hằng ngày | [10 Reader và sách](06-reader.md#reader) · [11 Báo và AI](07-bao-ai.md#bao-ai) · [12 Lịch sử theo ngày](08-so-tay.md#lich-su) |
-| Ôn tập | [13 Quản lý sổ](08-so-tay.md#so-tay) · [14 Chọn nhiều thẻ](08-so-tay.md#chon-nhieu) · [15 Bài kiểm tra](09-luyen-tap.md#luyen-tap) · [16 Điểm và thống kê](10-thong-ke.md#diem) |
-| Khám phá Himalaya | [Trình duyệt](07-bao-ai.md#web70) · [Thư viện](08-so-tay.md#thu-vien) · [Văn nói hay văn viết](08-so-tay.md#tan-suat) · [Luyện lại câu sai](09-luyen-tap.md#luyen-them) · [Sổ Thành thạo](10-thong-ke.md#so-thanh-thao) |
-| Cá nhân hóa | [17 AnkiDroid](11-anki.md#anki) · [18 Cài từ điển](12-cai-dat.md#cai-dat) · [19 Sao lưu](13-sao-luu.md#sao-luu) · [20 Ngoại tuyến](13-sao-luu.md#ngoai-tuyen) |
-| Tìm thêm | [21 Lịch học gợi ý](14-goi-y.md#quy-trinh) · [22 Từ Yomigotae đến Himalaya](14-goi-y.md#doi-chieu) · [23 Xử lý sự cố](14-goi-y.md#su-co) |
-
-## Đọc theo từng chương
-
-<a id="triet-ly"></a><a id="bat-dau"></a><a id="dieu-huong"></a><a id="hai-ngon-ngu"></a> [01 · Bắt đầu và chọn ngôn ngữ](01-bat-dau.md)
-
-<a id="tra-tu"></a><a id="giu-cau"></a> [02 · Tra từ và đọc cả câu](02-tra-tu.md)
-
-<a id="nguon-du-lieu"></a><a id="tim-loi"></a> [03 · Tìm đúng nghĩa](03-tu-dien.md)
-
-<a id="cu-chi"></a><a id="moi-man-hinh"></a> [04 · Cử chỉ và chia sẻ Android](04-chia-se.md)
-
-<a id="kanji"></a><a id="so-sanh"></a> [05 · Học và so sánh Kanji](05-kanji.md)
-
-<a id="reader"></a> [06 · Reader và sách](06-reader.md)
-
-<a id="bao-ai"></a><a id="chon-bao"></a><a id="web70"></a> [07 · Báo, trình duyệt và AI](07-bao-ai.md)
-
-<a id="lich-su"></a><a id="so-tay"></a><a id="thu-vien"></a><a id="tan-suat"></a><a id="chon-nhieu"></a> [08 · Lịch sử, sổ tay và thư viện](08-so-tay.md)
-
-<a id="luyen-tap"></a><a id="lien-tuong"></a><a id="luyen-them"></a> [09 · Liên tưởng và luyện tập](09-luyen-tap.md)
-
-<a id="diem"></a><a id="so-thanh-thao"></a> [10 · Điểm và hành trình học](10-thong-ke.md)
-
-<a id="anki"></a> [11 · AnkiDroid](11-anki.md)
-
-<a id="cai-dat"></a><a id="tra-online"></a> [12 · Cài đặt và từ điển](12-cai-dat.md)
-
-<a id="sao-luu"></a><a id="ngoai-tuyen"></a> [13 · Đổi máy và ngoại tuyến](13-sao-luu.md)
-
-<a id="quy-trinh"></a><a id="doi-chieu"></a><a id="su-co"></a> [14 · Lịch học và xử lý sự cố](14-goi-y.md)
+[Về mục lục](#muc-luc)
