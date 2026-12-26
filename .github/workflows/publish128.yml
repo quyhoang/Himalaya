@@ -48,11 +48,15 @@ jobs:
           echo "$tools"
           "$tools" verify --print-certs Himalaya.apk | tee /tmp/cert
           sed -n 's/^.*certificate SHA-256 digest: //p' /tmp/cert | grep -Fx '3ad77ea58a12c6e3a2bc0843fcda5e8e91056488712590df4aa10aa3a311ccbc'
-          gh release create v128 --draft --target "$GITHUB_SHA" --title 'Himalaya v128 · Luyện tập' --notes 'Bản vá dành cho v127. Vuốt trái để tiến và vuốt phải để quay lại. Bài phát âm tiếng Anh đọc cả bốn từ. Chọn câu đúng trong hai câu. Hai thẻ bài tập chuyển lên trên Tài nguyên online.' v127-v128.patch
           check(){
             gh api "$1" | jq -e --slurpfile m update.json '.tag_name=="v128" and (.assets|length)==1 and any(.assets[]; .name=="v127-v128.patch" and .digest==("sha256:"+$m[0].patch.sha256))'
           }
-          id=$(gh api "$api" --jq '.[]|select(.tag_name=="v128")|.id')
+          for i in {1..10}; do
+            id=$(gh api "$api?per_page=100" --jq '.[]|select(.draft and .tag_name=="v128")|.id')
+            if [[ "$id" =~ ^[0-9]+$ ]]; then break; fi
+            sleep 4
+          done
+          [[ "$id" =~ ^[0-9]+$ ]]
           check "$api/$id"
           test "$(gh api "$api/latest" --jq .tag_name)" = v127
           gh release edit v128 --draft=false --latest
