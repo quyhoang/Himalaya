@@ -30,6 +30,7 @@ jobs:
           def check(item):
               data=pathlib.Path(item['name']).read_bytes()
               assert len(data)==item['size'] and hashlib.sha256(data).hexdigest()==item['sha256']
+          # Require a byte-identical copy of the signed build's patch.
           check(meta['patch'])
           def rebuild(source,target,size):
               with gzip.open(source) as p, open(target,'wb') as out:
