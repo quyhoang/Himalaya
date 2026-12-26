@@ -1,0 +1,76 @@
+name: Publish Himalaya v130
+on:
+  push:
+    branches: [publish-v130]
+    paths: ['.github/workflows/publish130.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases"
+          gh api "$api/latest" --jq '[.tag_name,.assets[].name]'
+          test "$(gh api "$api/latest" --jq .tag_name)" = v129
+          gh release download v127 -p Himalaya.apk -D base
+          gh release download v128 -p v127-v128.patch -D base
+          gh release download v129 -p v128-v129.patch -D base
+          python3 - <<'PY'
+          import gzip,struct,hashlib,json,pathlib
+          meta=json.load(open('update.json'))
+          base=open('base/Himalaya.apk','rb').read()
+          assert hashlib.sha256(base).hexdigest()=='2ebe27c7a4ca5a54cbb767d530d8d5d5f3aaab957bc11fdb108df1245dd3b5a7'
+          def check(item):
+              data=pathlib.Path(item['name']).read_bytes()
+              assert len(data)==item['size'] and hashlib.sha256(data).hexdigest()==item['sha256']
+          check(meta['patch'])
+          def rebuild(source,target,size):
+              with gzip.open(source) as p, open(target,'wb') as out:
+                  assert p.read(36)==b'H118'+hashlib.sha256(base).digest()
+                  def number():return struct.unpack('>i',p.read(4))[0]
+                  while out.tell()<size:
+                      n=number()
+                      assert 0<abs(n)<=size-out.tell()
+                      if n>0:
+                          i=number()
+                          buf=base[i:i+n]
+                      else:buf=p.read(-n)
+                      assert len(buf)==abs(n)
+                      out.write(buf)
+                  assert not p.read(1)
+          rebuild('base/v127-v128.patch','base128.apk',144380205)
+          base=open('base128.apk','rb').read()
+          assert hashlib.sha256(base).hexdigest()=='e8902ca1d12540dd9c9f975ea107d6bb7c5d0f1c7cfb1b510f5770f7ee7d2b1b'
+          rebuild('base/v128-v129.patch','base129.apk',144425261)
+          base=open('base129.apk','rb').read()
+          assert hashlib.sha256(base).hexdigest()==meta['baseSha256']=='3599046b89e8c2dcedd6e8c73aab28ea28d3116080547a50f5c419b3dc35a1fd'
+          rebuild('v129-v130.patch','Himalaya.apk',meta['apk']['size'])
+          check(meta['apk'])
+          PY
+          tools=$(find -L "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          echo "$tools"
+          "$tools" verify --print-certs Himalaya.apk | tee /tmp/cert
+          sed -n 's/^.*certificate SHA-256 digest: //p' /tmp/cert | grep -Fx '3ad77ea58a12c6e3a2bc0843fcda5e8e91056488712590df4aa10aa3a311ccbc'
+          gh release create v130 --draft --target "$GITHUB_SHA" --title 'Himalaya v130 · Chọn độ khó và cải tiến Reader' --notes 'Chọn khoảng tần suất theo từng lượt, đổi nhanh hiển thị câu hỏi, cải tiến danh sách từ, tách bài đã thích và bài lưu ngoại tuyến, chọn trình độ đọc hiểu AI. Máy v129 ưu tiên bản vá. Máy cũ có thể tải Himalaya.apk.' Himalaya.apk v129-v130.patch
+          check(){
+            gh api "$1" | jq -e --slurpfile m update.json '.tag_name=="v130" and (.assets|length)==2 and any(.assets[]; .name=="Himalaya.apk" and .digest==("sha256:"+$m[0].apk.sha256)) and any(.assets[]; .name=="v129-v130.patch" and .digest==("sha256:"+$m[0].patch.sha256))'
+          }
+          for i in {1..10}; do
+            id=$(gh api "$api?per_page=100" --jq '.[]|select(.draft and .tag_name=="v130")|.id')
+            if [[ "$id" =~ ^[0-9]+$ ]]; then break; fi
+            sleep 4
+          done
+          [[ "$id" =~ ^[0-9]+$ ]]
+          check "$api/$id"
+          test "$(gh api "$api/latest" --jq .tag_name)" = v129
+          gh release edit v130 --draft=false --latest
+          for i in {1..10}; do if check "$api/latest"; then exit 0; fi; sleep 4; done
+          exit 1
+
