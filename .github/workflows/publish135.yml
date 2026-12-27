@@ -1,0 +1,74 @@
+name: Publish Himalaya v135
+on:
+  push:
+    branches: [publish-v135]
+    paths: ['.github/workflows/publish135.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases"
+          gh api "$api/latest" --jq '[.tag_name,.assets[].name]'
+          test "$(gh api "$api/latest" --jq .tag_name)" = v134
+          gh release download v134 -p Himalaya.apk -D base
+          python3 - <<'PY'
+          import gzip,struct,hashlib,json,pathlib
+          meta=json.load(open('update.json'))
+          base=open('base/Himalaya.apk','rb').read()
+          assert hashlib.sha256(base).hexdigest()==meta['baseSha256']
+          def check(item):
+              data=pathlib.Path(item['name']).read_bytes()
+              assert len(data)==item['size'] and hashlib.sha256(data).hexdigest()==item['sha256']
+          # Require a byte-identical copy of the signed build's patch.
+          check(meta['patch'])
+          def rebuild(source,target,size):
+              with gzip.open(source) as p, open(target,'wb') as out:
+                  assert p.read(36)==b'H118'+hashlib.sha256(base).digest()
+                  def number():return struct.unpack('>i',p.read(4))[0]
+                  while out.tell()<size:
+                      n=number()
+                      assert 0<abs(n)<=size-out.tell()
+                      if n>0:
+                          i=number()
+                          buf=base[i:i+n]
+                      else:buf=p.read(-n)
+                      assert len(buf)==abs(n)
+                      out.write(buf)
+                  assert not p.read(1)
+          rebuild('v134-v135.patch','Himalaya.apk',meta['apk']['size'])
+          check(meta['apk'])
+          PY
+          tools=$(find -L "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          echo "$tools"
+          "$tools" verify --print-certs Himalaya.apk | tee /tmp/cert
+          sed -n 's/^.*certificate SHA-256 digest: //p' /tmp/cert | grep -Fx '3ad77ea58a12c6e3a2bc0843fcda5e8e91056488712590df4aa10aa3a311ccbc'
+          gh release create v135 --draft --target "$GITHUB_SHA" --title 'Himalaya v135 · 500 từ khởi đầu và từ điển Kanji' --notes 'Hồ sơ Nhật và Anh có tối đa 500 từ khởi đầu theo tần suất để kiểm tra nhanh, nối từ và luyện tập khi ít lịch sử. Mỗi từ tra mới thay thế một từ, ưu tiên loại từ thông dụng nhất trước. Không tạo lịch sử tra giả. Thêm nút Nhập từ điển Kanji trong phần nhập từ điển tiếng Nhật. Có thể kéo từ điển ra khỏi nhóm Kanji hoặc đưa trở lại. Hướng dẫn nhanh trong Về Himalaya và tại https://quyhoang.github.io/Himalaya/huong-dan-nhanh.html . Bản vá dành cho v134. Nguồn và giấy phép dữ liệu Kanji có trong ứng dụng và tại https://github.com/quyhoang/Himalaya/releases/tag/v132.' Himalaya.apk v134-v135.patch
+          check(){
+            gh api "$1" | jq -e --slurpfile m update.json '.tag_name=="v135" and (.assets|length)==2 and any(.assets[]; .name=="Himalaya.apk" and .digest==("sha256:"+$m[0].apk.sha256)) and any(.assets[]; .name=="v134-v135.patch" and .digest==("sha256:"+$m[0].patch.sha256))'
+          }
+          for i in {1..10}; do
+            id=$(gh api "$api?per_page=100" --jq '.[]|select(.draft and .tag_name=="v135")|.id')
+            if [[ "$id" =~ ^[0-9]+$ ]]; then break; fi
+            sleep 4
+          done
+          [[ "$id" =~ ^[0-9]+$ ]]
+          check "$api/$id"
+          test "$(gh api "$api/latest" --jq .tag_name)" = v134
+          gh release edit v135 --draft=false --latest
+          for i in {1..10}; do if check "$api/latest"; then break; fi; sleep 4; done
+          check "$api/latest"
+          gh api "$api/latest" --jq '[.tag_name, .html_url, .assets[] | if type == "object" then [.browser_download_url,.size,.digest] else . end]'
+          gh release download v135 -D verify
+          cmp verify/Himalaya.apk Himalaya.apk
+          cmp verify/v134-v135.patch v134-v135.patch
+          sha256sum verify/*
+
