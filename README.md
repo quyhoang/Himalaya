@@ -2,6 +2,8 @@
 
 **Đọc báo, tra từ ngay trong câu và biến bài vừa đọc thành bài ôn.** Himalaya kết hợp từ điển, trình đọc sách và công cụ luyện tập trên Android 11 trở lên. Bạn có thể học cả hai tiếng với giao diện tiếng Việt.
 
+**[Hướng dẫn nhanh · 2 trang](https://quyhoang.github.io/Himalaya/huong-dan-nhanh.html)** · [Tra từ và cử chỉ](04-chia-se.md#cu-chi) · [Luyện tập](09-luyen-tap.md#luyen-tap)
+
 **[Tải Himalaya.apk cho Android](https://github.com/quyhoang/Himalaya/releases/latest/download/Himalaya.apk)** · [Tải dữ liệu từ điển](https://smk-toyama.notion.site/Himalaya-43b4cc8491b7808e9795dd338a96eb46?source=copy_link) · [Cài lần đầu](01-bat-dau.md#bat-dau) · [Mục lục](index.md#muc-luc)
 
 > **Lần đầu cài?** Tải cả APK và gói từ điển cơ bản. Mở APK để cài ứng dụng, sau đó chọn tệp ZIP ngay trong Himalaya. Giữ nguyên tệp ZIP, đừng giải nén.
